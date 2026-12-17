@@ -1,8 +1,10 @@
 # Ahmadreza Samadi
 
+I build AI products around real business problems.
+
 Ahmadreza Samadi is a Dubai-based technology entrepreneur who builds AI as Co-Founder & Technical Lead of Appraiva and runs a business that has to live with it as Co-Founder & CEO of Royal Abraj Group.
 
-I build AI, and I run a business that has to live with it. I write about where AI earns its place in a business: the decision it improves, where a person must check it, and what it really costs. **Read why: [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html).**
+I write about where AI earns its place in a business: the decision it improves, where a person must check it, and what it really costs. **Read why: [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html).**
 
 Also known as **Ahmad Samadi**.
 
@@ -35,6 +37,8 @@ Co-Founder & CEO, Royal Abraj Group, Dubai. The group covers property brokerage 
 
 ## Selected work
 
+- [When AI flags conflicting documents](https://a-samadi.com/studies/ai-document-conflicts/) · A test of three models on short fictional records, with [60 public cases](https://github.com/ahmadreza-smdi/ai-document-conflicts).
+- [AI agent cost calculator](https://a-samadi.com/tools/ai-agent-cost-calculator/) · Include retries and review time in the cost of each accepted result.
 - [My work at Appraiva: AI real estate intelligence](https://a-samadi.com/work/appraiva.html)
 - [My work at Royal Abraj Group: digital strategy and technology](https://a-samadi.com/work/royal-abraj.html)
 - [Oxfam Novib: a data foundation for CRM and analytics](https://a-samadi.com/work/oxfam-novib.html)
