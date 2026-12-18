@@ -1,90 +1,80 @@
 # Ahmadreza Samadi
 
-I build AI products around real business problems.
+**I build AI products around real business problems.**
 
-Ahmadreza Samadi is a Dubai-based technology entrepreneur who builds AI as Co-Founder & Technical Lead of Appraiva and runs a business that has to live with it as Co-Founder & CEO of Royal Abraj Group.
+I’m a technology entrepreneur based in Dubai. As Co-Founder & Technical Lead at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
 
-I write about where AI earns its place in a business: the decision it improves, where a person must check it, and what it really costs. **Read why: [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html).**
+## Does the photo show the right house?
 
-Also known as **Ahmad Samadi**.
+An AI assistant spots roof damage. What if the photo shows the house next door?
 
-<a href="https://a-samadi.com/about.html"><img src="docs/images/ahmadreza-samadi-portrait.jpg" alt="Ahmadreza Samadi (Ahmad Samadi)" width="180"></a>
+Try this fictional case in my [offline decision checker](https://github.com/ahmadreza-smdi/ai-decision-check). Link a photo to listing 14 only when the verified source is property 14. Send other photos for review.
 
-**Start with the decision.**
+```jsonl
+["A","LINK","14","14/14"]
+["B","CHECK","14","14/41"]
+```
 
-## Signature ideas
+[Download the ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/archive/refs/heads/main.zip), extract it and open `check.en.html`. Choose **Test your own cases**, paste both lines and run the check.
 
-[Definitions, diagrams and practical checklists](https://a-samadi.com/ideas.html) for the three ideas below.
-
-**Start with the Decision** is the series for these ideas and essays:
-
-- **[Start with the decision.](https://a-samadi.com/writing/start-with-the-decision.html)** Name the decision, who makes it, the evidence needed and the next action before choosing a model or tool.
-- **[Where the AI must stop.](https://a-samadi.com/writing/ai-human-review-real-estate.html)** AI prepares; a professional verifies and advises; the client decides.
-- **[Cost per accepted result.](https://a-samadi.com/writing/ai-cost-per-verified-result.html)** Count retries, review and failures against results accepted under a defined rule. With no accepted results, unit cost is undefined.
-
-## Current Focus
-
-Co-Founder & Technical Lead, Appraiva. Appraiva is a US company in Cleveland, Ohio; I work remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
-
-Co-Founder & CEO, Royal Abraj Group, Dubai. The group covers property brokerage and documents-clearing services; I lead its digital strategy and technology.
-
-## Background
-
-- Enterprise data engineering and machine learning.
-- Azure data infrastructure for CRM migration and analytics at Oxfam Novib.
-- Predictive customer segmentation at MCI.
-- Education: Shahid Beheshti University.
+The third field gives just the listing number. A fixed rule can match at most one decision. The fourth adds the source. In `14/41`, the photo is from property 41 but the listing is for 14. Now both decisions are possible. No AI model was scored.
 
 ## Selected work
 
-- [When AI flags conflicting documents](https://a-samadi.com/studies/ai-document-conflicts/) · A test of three models on short fictional records, with [60 public cases](https://github.com/ahmadreza-smdi/ai-document-conflicts).
-- [AI agent cost calculator](https://a-samadi.com/tools/ai-agent-cost-calculator/) · Include retries and review time in the cost of each accepted result.
-- [My work at Appraiva: AI real estate intelligence](https://a-samadi.com/work/appraiva.html)
-- [My work at Royal Abraj Group: digital strategy and technology](https://a-samadi.com/work/royal-abraj.html)
-- [Oxfam Novib: a data foundation for CRM and analytics](https://a-samadi.com/work/oxfam-novib.html)
+[Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate).
+
+- **Did the assistant see the instruction?** [Eight fictional jobs](https://a-samadi.com/studies/ai-instruction-test/) show how a score can reward guessing.
+- **Did it flag conflicting records?** [Three models](https://a-samadi.com/studies/ai-document-conflicts/) gave clear warnings in 81 of 144 replies to ordinary requests and 135 of 144 with a three-step prompt that allowed them to stop. One provider supplied the models and AI judges. No human verified the scores. [Inspect 60 public cases](https://github.com/ahmadreza-smdi/ai-document-conflicts).
+- **Do the sources change?** Only four of [24 answer pairs](https://a-samadi.com/studies/ai-citation-stability/) cited identical sets of links. A changed source can still support the same claim. [Compare the citations](https://github.com/ahmadreza-smdi/ai-citation-stability).
+
+[Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) with retries and review time. I prepared these examples and studies with AI assistance. They include no company results.
+
+## Signature ideas
+
+[Definitions, diagrams and checklists](https://a-samadi.com/ideas.html)
+
+- [Start with the decision](https://a-samadi.com/writing/start-with-the-decision.html). Who decides and what evidence do they need?
+- [Where the AI must stop](https://a-samadi.com/writing/ai-human-review-real-estate.html). What must a person verify?
+- [Cost per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html). Include failures and review time. Without accepted results, unit cost is undefined.
+
+## Current Focus
+
+<a href="https://a-samadi.com/about.html"><img src="docs/images/ahmadreza-samadi-portrait.jpg" alt="Ahmadreza Samadi (Ahmad Samadi)" width="180"></a>
+
+I also go by **Ahmad Samadi**. I work remotely from Dubai for Appraiva in Cleveland, Ohio, on property research tools for investors and developers.
+
+At Royal Abraj Group in Dubai, I oversee websites, CRM workflows, a customer portal and internal tools for property brokerage and documents clearing.
+
+[Why I build AI and run a business](https://a-samadi.com/writing/build-ai-run-a-business.html)
+
+## Background
+
+I built Azure data infrastructure for [CRM migration and analytics at Oxfam Novib](https://a-samadi.com/work/oxfam-novib.html) and worked on customer segmentation at MCI. I studied computer software engineering at Shahid Beheshti University.
 
 ## Selected tools and writing
 
-[**Property Decision Data**](https://a-samadi.com/studies/) brings together the studies and practical tools below. **Tech, explained** covers the plain-language technology explainers in [my writing](https://a-samadi.com/writing/).
+[Property Decision Data](https://a-samadi.com/studies/) · [Tech, explained and other writing](https://a-samadi.com/writing/) · [Reading guide](docs/reading/start-with-the-question.txt) · [Selected public work (PDF)](https://github.com/ahmadreza-smdi/ahmadreza-smdi/raw/refs/heads/main/docs/Ahmadreza-Samadi-Selected-Public-Work.pdf)
 
-[Start with the question — resource guide (English TXT)](docs/reading/start-with-the-question.txt). Choose among eight published resource groups by the question you need to answer, with a key limit for each.
-
-[Selected public work — one-page PDF (English)](https://github.com/ahmadreza-smdi/ahmadreza-smdi/raw/refs/heads/main/docs/Ahmadreza-Samadi-Selected-Public-Work.pdf). Four selected resources with source links and method limits.
-
-- [Rent and ownership scenarios](https://a-samadi.com/studies/rent-own-2026/): illustrative cash-budget scenarios across 393 metros, using ACS 2024 and HUD FY 2027 inputs. Renter and owner populations differ; these are not observed investment returns.
-- [Metro rent burden: ACS 2024](https://a-samadi.com/studies/rent-burden/): reproducible point estimates for 386 US metropolitan areas, with raw Census data, CSV, chart and citation metadata. Not-computed units are excluded from the percentage denominator and reported separately; derived percentage margins of error are not calculated. [Reproducible source release](https://github.com/ahmadreza-smdi/metro-rent-burden/releases/tag/v1.1.1). [Excel companion](https://github.com/ahmadreza-smdi/metro-rent-burden/releases/download/v1.1.0/Metro-Rent-Burden-2024.xlsx) contains the same data in a filterable workbook.
-- [Before You Build the AI](https://a-samadi.com/tools/before-you-build-ai.html): an interactive field guide for defining a useful decision, reviewing risks and planning a first test.
-- [AI cost per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html): evaluating a workflow beyond its model-token price.
-- [AI workflow cost ledger](https://github.com/ahmadreza-smdi/ai-workflow-cost): an offline Python tool that includes retries, failed attempts and review costs, with explicit acceptance criteria and unknown-cost checks. [Three fictional worked examples (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.2/AI-Cost-Worked-Examples.zip) cover paid failures, no accepted results and explicitly known zero costs.
-- [Jev: an AI decision model](https://a-samadi.com/writing/jev-ai-decision-model.html): what typed decisions offer and how I would test them.
-
-- [Evidence Note](https://github.com/ahmadreza-smdi/evidence-note): an offline editor for recording a claim, its source and an unresolved decision. Export a note as HTML, Markdown or JSON, or restore a saved JSON note. Recording a source does not verify the claim. [Download v0.1.1 (ZIP)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip).
-
-Research in progress: [Price growth and rent benchmarks — working methods](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/research/price-and-rent-study-methods.md). The primary duration is five calendar years; exact dates, eligible metros and comparison results remain unresolved.
-
-## Links
-
-- Instagram: [@ahmadreza.samadi](https://www.instagram.com/ahmadreza.samadi/)
-- Website: [a-samadi.com](https://a-samadi.com/)
-- [Essay: why I build AI and run a business](https://a-samadi.com/writing/build-ai-run-a-business.html)
-- [Writing on AI products and business decisions](https://a-samadi.com/writing/)
-- [English biography](https://a-samadi.com/about.html) · [Persian biography](https://a-samadi.com/fa/about.html) · [Arabic biography](https://a-samadi.com/ar/about.html)
-- LinkedIn: [linkedin.com/in/ahmadreza-samadi](https://www.linkedin.com/in/ahmadreza-samadi/)
-- Appraiva: [appraiva.com](https://appraiva.com/)
-- Royal Abraj Group: [royalabrajgroup.com](https://royalabrajgroup.com/en)
-- YouTube: [@ahmadreza-samadi](https://www.youtube.com/@ahmadreza-samadi)
-- Crunchbase: [Ahmadreza Samadi](https://www.crunchbase.com/person/ahmadreza-samadi)
-
-[Persian biography](https://a-samadi.com/fa/about.html).
-
-## About this repository and citation
-
-This profile is a reading guide for people evaluating Ahmadreza Samadi’s public work. By [Ahmadreza Samadi](https://a-samadi.com/about.html).
-
-To cite this profile, use: Samadi, Ahmadreza. “Ahmadreza Samadi — public work and professional profile.” GitHub, `ahmadreza-smdi/ahmadreza-smdi`, accessed YYYY-MM-DD, with the exact commit permalink used. Cite individual studies and software using their own citation files and source-data references.
-
-Original biography, selected portrait and AS mark are not assigned a blanket reuse licence; see [LICENSE](LICENSE). Existing research-code licences retain their stated scope.
+- [Before You Build the AI](https://a-samadi.com/tools/before-you-build-ai.html) helps define the decision, review risks and plan a first test.
+- [AI workflow cost ledger](https://github.com/ahmadreza-smdi/ai-workflow-cost) accounts for retries, failures and unknown costs. [Three fictional examples (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.2/AI-Cost-Worked-Examples.zip)
+- [Evidence Note](https://github.com/ahmadreza-smdi/evidence-note) records a claim, source and open decision offline. Recording a source does not establish that it supports a claim. [Download v0.1.1 (ZIP)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip)
+- [Jev](https://a-samadi.com/writing/jev-ai-decision-model.html) explores typed AI decisions and how I would test them.
+- [Rent and ownership scenarios](https://a-samadi.com/studies/rent-own-2026/) compares illustrative budgets across 393 metros using ACS 2024 and HUD FY 2027 inputs. The populations differ. The study does not estimate investment returns.
+- [Metro rent burden](https://a-samadi.com/studies/rent-burden/) covers 386 US metros using ACS 2024. The percentages exclude units without a computed burden. The study gives point estimates without derived margins of error. [Source release](https://github.com/ahmadreza-smdi/metro-rent-burden/releases/tag/v1.1.1) · [Excel workbook](https://github.com/ahmadreza-smdi/metro-rent-burden/releases/download/v1.1.0/Metro-Rent-Burden-2024.xlsx)
+- [Price growth and rent benchmarks](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/research/price-and-rent-study-methods.md) is a working method for a five-year comparison. The dates, eligible metros and results remain open.
 
 ![Public valuation-range checker with an explicitly fictional example](docs/valuation-range-preview.png)
 
-The tool describes entered estimates; it does not verify a property value. [Open the valuation range checker](https://a-samadi.com/tools/valuation-range.html).
+The [valuation range checker](https://a-samadi.com/tools/valuation-range.html) summarizes your estimates. Property values need separate verification.
+
+## Links
+
+[Website](https://a-samadi.com/) · [Writing](https://a-samadi.com/writing/) · [English biography](https://a-samadi.com/about.html) · [Persian biography](https://a-samadi.com/fa/about.html) · [Arabic biography](https://a-samadi.com/ar/about.html)
+
+[Appraiva](https://appraiva.com/) · [Royal Abraj Group](https://royalabrajgroup.com/en) · [LinkedIn](https://www.linkedin.com/in/ahmadreza-samadi/) · [YouTube](https://www.youtube.com/@ahmadreza-samadi) · [Instagram](https://www.instagram.com/ahmadreza.samadi/) · [Crunchbase](https://www.crunchbase.com/person/ahmadreza-samadi)
+
+## About this repository and citation
+
+For a study or tool, cite its own citation file and data sources. For this profile, cite [Ahmadreza Samadi](https://a-samadi.com/about.html), “Ahmadreza Samadi — public work and professional profile,” GitHub, with a link to the exact commit you read and your access date.
+
+Original biography, selected portrait and AS mark are not assigned a blanket reuse licence. See [LICENSE](LICENSE). Existing research-code licences retain their stated scope.
