@@ -26,8 +26,11 @@ The third field gives just the listing number. A fixed rule can match at most on
 - **Did the assistant see the instruction?** [Eight fictional jobs](https://a-samadi.com/studies/ai-instruction-test/) show how a score can reward guessing.
 - **Did it flag conflicting records?** [Three models](https://a-samadi.com/studies/ai-document-conflicts/) gave clear warnings in 81 of 144 replies to ordinary requests and 135 of 144 with a three-step prompt that allowed them to stop. One provider supplied the models and AI judges. No human verified the scores. [Inspect 60 public cases](https://github.com/ahmadreza-smdi/ai-document-conflicts).
 - **Do the sources change?** Only four of [24 answer pairs](https://a-samadi.com/studies/ai-citation-stability/) cited identical sets of links. A changed source can still support the same claim. [Compare the citations](https://github.com/ahmadreza-smdi/ai-citation-stability).
+- **Did the same invoices pass?** In a fictional batch of 100 invoices, two workflows each accept 80 at $0.625 per accepted result. They can still disagree on 40 invoices. [Try the offline example in English, فارسی or العربية](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.2.0/Samadi-Acceptance-Overlap.html) or [check the data and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0).
 
-[Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) with retries and review time. I prepared these examples and studies with AI assistance. They include no company results.
+[Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) with retries and review time, or [compare two offers in Arabic](https://a-samadi.com/ar/tools/compare-ai-offers/).
+
+I prepared these examples and studies with AI assistance. They include no company results.
 
 ## Signature ideas
 
