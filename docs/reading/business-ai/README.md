@@ -2,7 +2,7 @@
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · 21 December 2026 · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-Choose the edition you read. These nine works have 22 language editions. A translation describes the same work, so counting translations as separate studies would overstate the evidence.
+The library has 22 website references for nine works, plus one English report with guides in three languages. Use one citation per work when counting evidence. A translated guide describes the same test.
 
 ## Can I say that AI answers change their sources?
 
@@ -12,7 +12,17 @@ The comparison counted links. It cannot tell you whether the answers were correc
 
 **For the counts, cite** [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/)
 
-## Import the references
+## Can I use a priority queue to estimate the AI error rate?
+
+The 308 closest calls in a support routing test contained 206 disagreements with the published categories (66.9%). Across all 3,080 English BANKING77 requests, the count was 619 (20.1%). A reviewer who sees only the closest calls cannot infer that second number. The categories can contain mistakes.
+
+[Read the review study](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit) · [Download the offline calculator](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-audit-v1.0.0/Samadi-Review-Audit.html)
+
+The report has one reference across all three guides. Import it separately in the format you use.
+
+[BibTeX](Samadi-Review-Audit.bib) · [CSL-JSON](Samadi-Review-Audit.csl.json) · [RIS](Samadi-Review-Audit.ris)
+
+## Import the website references
 
 [BibTeX](Samadi-2026-en.bib) · [CSL-JSON](Samadi-2026-en.json) · [RIS](Samadi-2026-en.ris)
 
