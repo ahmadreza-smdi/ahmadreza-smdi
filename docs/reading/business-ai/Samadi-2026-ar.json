@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Samadi2026BuyAR",
+    "type": "webpage",
+    "title": "دليل شراء الذكاء الاصطناعي للشركات",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "ar",
+    "URL": "https://a-samadi.com/ar/studies/business-ai/",
+    "note": "مقارنة افتراضية للتكلفة. احسب وقت المراجعة البشرية واقتصر على النتائج المقبولة."
+  },
+  {
+    "id": "Samadi2026InstructionAR",
+    "type": "webpage",
+    "title": "اختبار نسيان التعليمات في المحادثات",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "ar",
+    "URL": "https://a-samadi.com/ar/studies/ai-instruction-test/",
+    "note": "تقارن ثماني حالات افتراضية بين قواعد ثابتة. لم يُقيّم أي نموذج للذكاء الاصطناعي."
+  },
+  {
+    "id": "Samadi2026LinksAR",
+    "type": "webpage",
+    "title": "هل تتكرر الروابط في إجابات الذكاء الاصطناعي؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "ar",
+    "URL": "https://a-samadi.com/ar/studies/ai-citation-stability/",
+    "note": "فُحص 24 زوجاً من الإجابات بالإنجليزية والفارسية بإعداد بحث واحد. تكرار الروابط لا يثبت صحة الإجابة."
+  },
+  {
+    "id": "Samadi2026BookingAR",
+    "type": "webpage",
+    "title": "موعد معاينة واحد وتأكيدان؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "ar",
+    "URL": "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
+    "note": "تخص الأعداد سيناريو افتراضيًا. لم نختبر أي نموذج ذكاء اصطناعي أو منتج لمورّد. وقد تختلف احتمالات هذه الترتيبات السبعين في الواقع."
+  }
+]

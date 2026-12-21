@@ -1,0 +1,191 @@
+[
+  {
+    "id": "Samadi2026BuyEN",
+    "type": "webpage",
+    "title": "Business AI research and tools",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/studies/business-ai/",
+    "note": "Fictional cost comparison. Include human review time and count only accepted results."
+  },
+  {
+    "id": "Samadi2026CostEN",
+    "type": "webpage",
+    "title": "AI agent cost calculator for accepted results",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/tools/ai-agent-cost-calculator/",
+    "note": "The result depends on the prices, retries and review time supplied by the user."
+  },
+  {
+    "id": "Samadi2026ConflictEN",
+    "type": "webpage",
+    "title": "When do AI assistants flag conflicting documents?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/studies/ai-document-conflicts/",
+    "note": "Three models answered fictional English requests. The AI judges came from the same provider. No independent human scoring."
+  },
+  {
+    "id": "Samadi2026ClauseEN",
+    "type": "webpage",
+    "title": "Why did the AI summary miss a key clause?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/studies/ai-summary-missing-clauses/",
+    "note": "The exercise checks whether the required evidence is available in 60 fictional cases. It does not measure model accuracy."
+  },
+  {
+    "id": "Samadi2026UseEN",
+    "type": "webpage",
+    "title": "Business AI in Europe · 2026",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/studies/business-ai-adoption/",
+    "note": "Eurostat enterprise surveys cover selected industries and firms with at least ten people. Adoption does not establish financial returns."
+  },
+  {
+    "id": "Samadi2026GapEN",
+    "type": "webpage",
+    "title": "Are small firms catching up on AI in Europe?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/studies/ai-adoption-gap/",
+    "note": "The comparison uses 26 EU countries with four unflagged estimates each. Relative growth and a percentage-point gap answer different questions."
+  },
+  {
+    "id": "Samadi2026InstructionEN",
+    "type": "webpage",
+    "title": "How to test missed AI instructions",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/studies/ai-instruction-test/",
+    "note": "Eight fictional jobs compare fixed rules. No AI model was scored."
+  },
+  {
+    "id": "Samadi2026LinksEN",
+    "type": "webpage",
+    "title": "Do AI answers cite the same links twice?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/studies/ai-citation-stability/",
+    "note": "One search setup, 24 pairs of answers in English and Persian. Shared links do not establish accuracy."
+  },
+  {
+    "id": "Samadi2026BookingEN",
+    "type": "webpage",
+    "title": "One viewing, two confirmations?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://a-samadi.com/studies/ai-booking-confirmations/",
+    "note": "The counts describe a fictional workflow. No AI model or vendor was tested. The 70 sequences need not be equally likely in practice."
+  }
+]

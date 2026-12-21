@@ -23,6 +23,8 @@ The third field gives just the listing number. A fixed rule can match at most on
 
 [Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate).
 
+[Find a study to cite](https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai) · [Download 22 references in BibTeX, CSL-JSON and RIS (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip)
+
 - **Did the assistant see the instruction?** [Eight fictional jobs](https://a-samadi.com/studies/ai-instruction-test/) show how a score can reward guessing.
 - **Which searches got worse?** In my [multilingual search test](https://github.com/ahmadreza-smdi/multilingual-search-evaluation), scores rose in English, Persian and Arabic while a question about a card stuck in an ATM went to the cash page. [Try the fictional example offline](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/v1.0.0/Samadi-Search-Review.html).
 - **Did it flag conflicting records?** [Three models](https://a-samadi.com/studies/ai-document-conflicts/) gave clear warnings in 81 of 144 replies to ordinary requests and 135 of 144 with a three-step prompt that allowed them to stop. One provider supplied the models and AI judges. No human verified the scores. [Inspect 60 public cases](https://github.com/ahmadreza-smdi/ai-document-conflicts).

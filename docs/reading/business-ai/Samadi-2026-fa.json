@@ -1,0 +1,191 @@
+[
+  {
+    "id": "Samadi2026BuyFA",
+    "type": "webpage",
+    "title": "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/business-ai/",
+    "note": "مقایسهٔ هزینه‌ها فرضی است. زمان بازبینی انسان را حساب کنید و فقط نتیجه‌های پذیرفته‌شده را بشمارید."
+  },
+  {
+    "id": "Samadi2026CostFA",
+    "type": "webpage",
+    "title": "ماشین حساب هزینه ایجنت هوش مصنوعی برای هر نتیجه",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+    "note": "نتیجه به قیمت، تعداد تلاش‌های دوباره و زمان بازبینی واردشده بستگی دارد."
+  },
+  {
+    "id": "Samadi2026ConflictFA",
+    "type": "webpage",
+    "title": "هوش مصنوعی چه وقت اختلاف سندها را گزارش می‌دهد؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-document-conflicts/",
+    "note": "سه مدل به درخواست‌های فرضی انگلیسی پاسخ دادند. داورهای هوش مصنوعی از همان ارائه‌دهنده بودند. داوری انسانی مستقل انجام نشد."
+  },
+  {
+    "id": "Samadi2026ClauseFA",
+    "type": "webpage",
+    "title": "چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
+    "note": "تمرین بررسی می‌کند که در ۶۰ پروندهٔ فرضی مدرک لازم در دسترس بوده است یا نه. دقت مدل را نمی‌سنجد."
+  },
+  {
+    "id": "Samadi2026UseFA",
+    "type": "webpage",
+    "title": "هوش مصنوعی در کسب‌وکارهای اروپا · ۲۰۲۶",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/business-ai-adoption/",
+    "note": "پیمایش‌های یورواستات صنایع منتخب و بنگاه‌های دارای دست‌کم ده شاغل را پوشش می‌دهند. میزان استفاده نشان‌دهندهٔ بازده مالی نیست."
+  },
+  {
+    "id": "Samadi2026GapFA",
+    "type": "webpage",
+    "title": "آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-adoption-gap/",
+    "note": "مقایسه روی ۲۶ کشور اتحادیهٔ اروپا انجام شد که هرکدام چهار برآورد بدون علامت هشدار داشتند. رشد نسبی با فاصله بر حسب واحد درصد فرق دارد."
+  },
+  {
+    "id": "Samadi2026InstructionFA",
+    "type": "webpage",
+    "title": "آزمون فراموشی دستور در هوش مصنوعی",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-instruction-test/",
+    "note": "هشت سفارش فرضی برای مقایسهٔ قواعد ثابت به کار رفته‌اند. به هیچ مدل هوش مصنوعی امتیاز داده نشده است."
+  },
+  {
+    "id": "Samadi2026LinksFA",
+    "type": "webpage",
+    "title": "آیا هوش مصنوعی همان لینک‌ها را تکرار می‌کند؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-citation-stability/",
+    "note": "۲۴ جفت پاسخ انگلیسی و فارسی با یک تنظیم جست‌وجو بررسی شدند. تکرار لینک درستی پاسخ را ثابت نمی‌کند."
+  },
+  {
+    "id": "Samadi2026BookingFA",
+    "type": "webpage",
+    "title": "یک نوبت بازدید، دو پیام تأیید؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
+    "note": "این اعداد به یک فرایند فرضی مربوط‌اند. هیچ مدل هوش مصنوعی یا محصول فروشنده‌ای آزمایش نشد. احتمال وقوع این ۷۰ ترتیب در عمل لزوماً یکسان نیست."
+  }
+]
