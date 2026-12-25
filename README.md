@@ -2,7 +2,7 @@
 
 **I build AI products around real business problems.**
 
-I’m a technology entrepreneur based in Dubai. As Co-Founder & Technical Lead at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
+I’m a technology entrepreneur based in Dubai. As Co-Founder & CTO at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
 
 ## Does the photo show the right house?
 
