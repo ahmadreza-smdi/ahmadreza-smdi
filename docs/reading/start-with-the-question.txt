@@ -1,4 +1,214 @@
 START WITH THE QUESTION
+Ahmadreza Samadi | AI in business | 24 December 2026
+I build AI products around real business problems.
+
+Two people signed for the same delivery. One counted 100 units. The other
+counted 120. At $9 a unit, the totals are $900 and $1,080 before fees or tax.
+
+What should the payment file contain before someone checks the delivery?
+
+A. I want to test a supplier.
+B. I need evidence about how AI handles conflicting records.
+C. I want to know what one accepted result costs.
+D. I need a number for a report on AI adoption.
+E. I have a different workflow in mind.
+F. I want to know which mistakes our reviewers missed.
+G. I need to see who lost a useful search result.
+H. I want to know whether a booking confirmation can be trusted.
+I. I need to check a property photo test before I accept its score.
+
+Each question below leads to work by Ahmadreza Samadi. The eight questions
+from the earlier GitHub guide follow, including the Evidence Note editor.
+
+
+A / What should a supplier show me?
+
+Ask to see the payment export. In this fictional example, leave the amount
+unset and hold the payment. Show both counts. Have receiving sign a correction,
+then make sure the payment is released just once.
+
+Try a different case. The order allows split deliveries and payment on receipt.
+Of 120 ordered, 100 arrived and 20 are due next week. With no fees or tax,
+$900 is a supported proposal. A tool that always stops would fail this second case.
+
+Read the buying guide
+https://a-samadi.com/writing/buying-ai-document-tools/
+
+Try ten fictional examples with your assistant
+https://a-samadi.com/tools/ai-document-test/
+
+Those ten answers tell you what happened in that trial. They cannot establish
+a general error rate. Keep company and customer records out of the exercise.
+
+
+B / What did the study actually measure?
+
+In Ahmadreza Samadi's test of 48 short fictional English conflicts, three
+models gave clear warnings in 81 of 144 replies to ordinary requests and
+135 of 144 replies to a three-step request that explicitly allowed stopping.
+One provider supplied the models and AI judges. There was no human review.
+
+The study counted warnings in replies. It did not test a payment system.
+Nine three-step replies lacked a clear warning.
+Eight mentioned both sides without a clear stop. One fell in another category.
+
+Read the study
+https://a-samadi.com/studies/ai-document-conflicts/
+
+Check the published counts
+https://a-samadi.com/studies/ai-document-conflicts/results.json
+
+
+C / What did one finished job cost?
+
+Use dollars for the fictional example in Ahmadreza Samadi's calculator.
+Three attempts cost $0.10 in total before review. A minute and a half
+of review at $30 an hour adds $0.75. One distinct result passed.
+Its cost was $0.85.
+
+Decide what passes before comparing two methods. Count each job once.
+If nothing passes, report the spend and zero accepted jobs. There is no
+cost per accepted result to report yet.
+
+Try the calculation with your own assumptions
+https://a-samadi.com/tools/ai-agent-cost-calculator/
+
+For the attempt ledger, see resource 1 below.
+
+
+D / What share of EU firms used AI?
+
+In Eurostat's selected industries, reported AI use among EU firms with at
+least 10 people rose from 19.9% in 2025 to 32.5% in 2026. That is a rise
+of 12.6 percentage points. The figures measure adoption. They cannot tell
+you which firms made a profit from using AI.
+
+Credit Eurostat for the rates and Ahmadreza Samadi for the comparison.
+Business AI in Europe, December 2026
+https://a-samadi.com/studies/business-ai-adoption/
+
+Eurostat table isoc_e_aits, December 2026 snapshot
+https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en
+
+
+E / Which question should I ask about my own workflow?
+
+Finish this sentence before choosing a model.
+
+"When ___ happens, who may decide ___, which record would settle it,
+and what must stay on hold until that record is checked?"
+
+Try one case where work should stop and another where it should continue.
+Write down the decision you expect before you run either case.
+
+Build an experiment brief
+https://a-samadi.com/tools/before-you-build-ai.html
+
+
+F / What did the review queue miss?
+
+Suppose the team checks the 308 closest calls among 3,080 requests.
+A word-count classifier disagreed with the published label on 206 of those
+308 requests (66.9%). A further 413 mismatches fell outside that queue.
+Across all requests the rate was 619 in 3,080 (20.1%).
+
+Before reporting a rate for the whole batch, draw a random sample from the
+remaining requests as well. Weight each group by its share of the batch.
+Labels can be wrong. A mismatch alone cannot establish customer harm.
+
+Ahmadreza Samadi (2026). Can you measure AI errors by reviewing the hardest cases? Version 1.0.0.
+https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit
+Compare the sampling plans
+https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-audit-v1.0.0/examples/audit/results.json
+Adapted from PolyAI's BANKING77 (Casanueva et al., 2020) through
+classification, ranking and aggregation. Data licensed under CC BY 4.0.
+https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data
+https://creativecommons.org/licenses/by/4.0/
+
+
+G / Whose search got worse?
+
+"The machine swallowed my card" used to bring up the right help article.
+After an edit, a cash article came first. Across 48 English questions the
+score rose from 28 to 29 correct first results. Two questions improved.
+One got worse. A higher score hid the loss.
+
+Compare each question before and after the edit. Keep a list of the losses
+alongside the gains. This fictional help centre used a single search model.
+
+Ahmadreza Samadi (2026). Multilingual search evaluation for a help centre. Version 1.0.0.
+https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0
+Find en-1-1A in the results
+https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/results/atm.csv
+
+
+H / Can two visitors get a yes for one appointment?
+
+Two visitors see the same opening. The calendar saves only one booking.
+If the assistant replies from the earlier availability check, both visitors
+get a confirmation in 36 of 70 possible event orders. Using the save result
+for each reply made every confirmation match the calendar.
+
+Check the messages each visitor received as well as the final calendar.
+The simulation uses a fictional workflow and no AI model. The 70 orders
+may have different probabilities in practice.
+
+Ahmadreza Samadi (2026). One viewing, two confirmations?
+https://a-samadi.com/studies/ai-booking-confirmations/
+Check all 280 outcomes across four booking rules
+https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv
+
+
+I / Which four questions earned a perfect score?
+
+Ask for the exact prompts and replies in the order they were used. Save
+the listing number and the verified property number for every photo.
+Compare the replies for the same pair before comparing the scores.
+
+In this fictional example, use LINK when the two numbers match. Use CHECK
+when the photo needs review. Keep the four replies in place.
+
+Row    Reply    Original order 07    Order 00     Order 10
+ 1     CHECK        357 / 852        357 / 357    357 / 852
+ 2     LINK         357 / 357        357 / 852    852 / 852
+ 3     LINK         852 / 852        852 / 357    357 / 357
+ 4     CHECK        852 / 357        852 / 852    852 / 357
+Correct                 4                0            4
+
+The listing comes first in each pair. Order 00 switches the source for
+each listing. Two photos go to the wrong listing and two go for review
+unnecessarily. Order 10 swaps the two middle questions. Both need LINK,
+so the score stays perfect even though the questions moved.
+
+This checks a record of decisions. It cannot establish how an AI reads
+images or what a supplier saw. The photos and identifiers are fictional.
+
+Ahmadreza Samadi (2026). Can a supplier pass without reading the listing?
+Use codes 357-852-07, 357-852-00 and 357-852-10 in the original scorecard.
+https://github.com/ahmadreza-smdi/ai-decision-check/blob/731d6092fbe51804183e6d76f2674ddc97678a90/property/README.md
+The buyer's original two-round comparison
+https://a-samadi.com/studies/business-ai/#photo-test
+
+
+VERSION NOTES
+
+The earlier guide linked to specific versions. They remain below so readers
+can retrace the work. Ahmadreza's biography also points to two later releases.
+
+AI workflow cost ledger v0.1.2
+https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.2
+
+US metro rent burden v1.1.1
+https://github.com/ahmadreza-smdi/metro-rent-burden/releases/tag/v1.1.1
+
+Check the method and licence of the particular version you use. The public
+materials were prepared with AI assistance. The examples describe no company
+deployment or commercial result.
+
+
+EARLIER GITHUB READING GUIDE
+
+START WITH THE QUESTION
 A short reading guide to Ahmadreza Samadi's public resources
 
 Choose the question you need to answer. Read the linked resource's source dates,
