@@ -1,0 +1,551 @@
+[
+  {
+    "id": "samadi2026invoicehold",
+    "type": "report",
+    "title": "Did the AI invoice workflow wait for approval?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice",
+    "publisher": "GitHub",
+    "version": "1.0",
+    "note": "Version 1.0. Simulated invoice approval histories and offline reader."
+  },
+  {
+    "id": "samadi2026routingtarget",
+    "type": "report",
+    "title": "When 90.0% falls short in an AI support trial",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
+    "publisher": "GitHub",
+    "version": "1.0",
+    "note": "Version 1.0. Research note and offline calculator. English BANKING77 data."
+  },
+  {
+    "id": "samadi2026photoreferences",
+    "type": "report",
+    "title": "One property photo delivery, two results",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md",
+    "publisher": "GitHub",
+    "version": "1.0",
+    "note": "Fictional file assignments for listings 304 and 403. Reference comparison, six trials. Version 1.0."
+  },
+  {
+    "id": "samadi2026listingfiles",
+    "type": "report",
+    "title": "A batch can have the right files in the wrong places",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/STUDY.md",
+    "publisher": "GitHub",
+    "version": "1.0",
+    "note": "Version 1.0. Simulated exchanges of saved preview files on one website."
+  },
+  {
+    "id": "Samadi2026BuyFA",
+    "type": "webpage",
+    "title": "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/business-ai/",
+    "note": "مقایسهٔ هزینه‌ها فرضی است. زمان بازبینی انسان را حساب کنید و فقط نتیجه‌های پذیرفته‌شده را بشمارید."
+  },
+  {
+    "id": "Samadi2026CostFA",
+    "type": "webpage",
+    "title": "ماشین حساب هزینه ایجنت هوش مصنوعی برای هر نتیجه",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+    "note": "نتیجه به قیمت، تعداد تلاش‌های دوباره و زمان بازبینی واردشده بستگی دارد."
+  },
+  {
+    "id": "Samadi2026ConflictFA",
+    "type": "webpage",
+    "title": "هوش مصنوعی چه وقت اختلاف سندها را گزارش می‌دهد؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-document-conflicts/",
+    "note": "سه مدل به درخواست‌های فرضی انگلیسی پاسخ دادند. داورهای هوش مصنوعی از همان ارائه‌دهنده بودند. داوری انسانی مستقل انجام نشد."
+  },
+  {
+    "id": "Samadi2026ClauseFA",
+    "type": "webpage",
+    "title": "چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
+    "note": "تمرین بررسی می‌کند که در ۶۰ پروندهٔ فرضی مدرک لازم در دسترس بوده است یا نه. دقت مدل را نمی‌سنجد."
+  },
+  {
+    "id": "Samadi2026UseFA",
+    "type": "webpage",
+    "title": "هوش مصنوعی در کسب‌وکارهای اروپا · ۲۰۲۶",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/business-ai-adoption/",
+    "note": "پیمایش‌های یورواستات صنایع منتخب و بنگاه‌های دارای دست‌کم ده شاغل را پوشش می‌دهند. میزان استفاده نشان‌دهندهٔ بازده مالی نیست."
+  },
+  {
+    "id": "Samadi2026GapFA",
+    "type": "webpage",
+    "title": "آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-adoption-gap/",
+    "note": "مقایسه روی ۲۶ کشور اتحادیهٔ اروپا انجام شد که هرکدام چهار برآورد بدون علامت هشدار داشتند. رشد نسبی با فاصله بر حسب واحد درصد فرق دارد."
+  },
+  {
+    "id": "Samadi2026InstructionFA",
+    "type": "webpage",
+    "title": "آزمون فراموشی دستور در هوش مصنوعی",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-instruction-test/",
+    "note": "هشت سفارش فرضی برای مقایسهٔ قواعد ثابت به کار رفته‌اند. به هیچ مدل هوش مصنوعی امتیاز داده نشده است."
+  },
+  {
+    "id": "Samadi2026LinksFA",
+    "type": "webpage",
+    "title": "آیا هوش مصنوعی همان لینک‌ها را تکرار می‌کند؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-citation-stability/",
+    "note": "۲۴ جفت پاسخ انگلیسی و فارسی با یک تنظیم جست‌وجو بررسی شدند. تکرار لینک درستی پاسخ را ثابت نمی‌کند."
+  },
+  {
+    "id": "Samadi2026BookingFA",
+    "type": "webpage",
+    "title": "یک نوبت بازدید، دو پیام تأیید؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
+    "note": "این اعداد به یک فرایند فرضی مربوط‌اند. هیچ مدل هوش مصنوعی یا محصول فروشنده‌ای آزمایش نشد. احتمال وقوع این ۷۰ ترتیب در عمل لزوماً یکسان نیست."
+  },
+  {
+    "id": "samadi2026reviewaudit",
+    "type": "report",
+    "title": "Can you measure AI errors by reviewing the hardest cases?",
+    "author": [
+      {
+        "given": "Ahmadreza",
+        "family": "Samadi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit",
+    "language": "en",
+    "note": "Review audit 1.0.0. Secondary analysis of BANKING77 by Casanueva et al. (2020)."
+  },
+  {
+    "id": "samadi2026retest",
+    "type": "report",
+    "title": "What does a second test buy for an AI support agent?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "0.3.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/v0.3.0/examples/retest",
+    "language": "en",
+    "note": "AI workflow cost ledger, version 0.3.0. Secondary analysis of simulated telecom calls from Barres et al. (arXiv 2506.07982)."
+  },
+  {
+    "id": "samadi2026search",
+    "type": "software",
+    "title": "Multilingual search evaluation for a help centre",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0",
+    "language": "en",
+    "note": "Version 1.0.0. One search model, a fictional help centre and 144 questions in English, Persian and Arabic."
+  },
+  {
+    "id": "Samadi2026PropertySearchFA",
+    "type": "webpage",
+    "title": "چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-property-id-search/",
+    "note": "یک مدل متنی عبارت‌های فرضی را رتبه‌بندی کرد و هیچ عکسی ندید. این اعداد نشان نمی‌دهند در عمل چند عکس به ملک اشتباه وصل می‌شوند."
+  },
+  {
+    "id": "Samadi2026DisplayLimit",
+    "type": "software",
+    "title": "Search results at the display limit",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0",
+    "language": "en",
+    "note": "Version 1.0.0. Edit 281, wording 0, query q095, cutoff 3. One model and 144 fictional questions."
+  },
+  {
+    "id": "Samadi2026PricePages",
+    "type": "dataset",
+    "title": "How much did ranking add after matching both prices?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/price-pages-v1.0.0",
+    "language": "en",
+    "note": "Version 1.0.0. Thirteen price pairs from worked examples. Only three included a misleading alternative after filtering."
+  },
+  {
+    "id": "samadi-ai-purposes-2026",
+    "type": "dataset",
+    "title": "Is AI marketing more common in small firms or large firms?",
+    "version": "1.0.0",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "abstract": "In 2026 the order of small and large firms reversed in 11 of 126 usable national comparisons across 18 EU countries when the base changed from all covered firms to firms already using AI. Sixty-three comparisons were excluded. Ten reversals exceeded the rounding margin on both differences.",
+    "URL": "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/tag/purposes-v1.0.0",
+    "language": "en",
+    "publisher": "GitHub",
+    "note": "In 2026 the order of small and large firms reversed in 11 of 126 usable national comparisons across 18 EU countries when the base changed from all covered firms to firms already using AI. Sixty-three comparisons were excluded. Ten reversals exceeded the rounding margin on both differences."
+  },
+  {
+    "id": "samadi-2026-ai-real-estate-eu-fa",
+    "type": "webpage",
+    "title": "هوش مصنوعی در بازاریابی املاک اروپا",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
+    "note": "در سال ۲۰۲۶، ۱۳٫۶٪ از شرکت‌های املاک اتحادیهٔ اروپا با دست‌کم ۱۰ شاغل گفتند برای بازاریابی یا فروش از هوش مصنوعی استفاده می‌کنند. در میان شرکت‌های املاک کاربر هوش مصنوعی این سهم ۳۶٫۷٪ بود."
+  },
+  {
+    "id": "samadi-2026-ai-construction-eu-fa",
+    "type": "webpage",
+    "title": "هوش مصنوعی در ادارهٔ پروژه‌های ساختمانی",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-construction-eu/",
+    "note": "در سال ۲۰۲۶، ۸٫۷٪ از شرکت‌های ساختمانی اتحادیهٔ اروپا با حداقل ۱۰ شاغل گفتند برای امور اداری یا مدیریت از هوش مصنوعی استفاده می‌کنند. این سهم در میان شرکت‌های ساختمانی کاربر هوش مصنوعی ۳۶٫۶٪ بود."
+  },
+  {
+    "id": "samadi-2026-ai-transport-storage-eu-fa",
+    "type": "webpage",
+    "title": "هوش مصنوعی در لجستیک و حمل‌ونقل اروپا",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "fa",
+    "URL": "https://a-samadi.com/fa/studies/ai-transport-storage-eu/",
+    "note": "در سال ۲۰۲۶، ۴٫۰٪ از شرکت‌های حمل‌ونقل و انبارداری اتحادیهٔ اروپا با دست‌کم ۱۰ شاغل گفتند برای لجستیک از هوش مصنوعی استفاده می‌کنند. میان شرکت‌های همین بخش که کاربر هوش مصنوعی بودند این سهم به ۱۸٫۱٪ رسید."
+  },
+  {
+    "id": "Samadi2026SectionLinks",
+    "type": "dataset",
+    "title": "How to test citation links before an AI system reads a page",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/section-links-v1.0.0",
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "note": "One archived website and two text extraction tools. With full addresses, Trafilatura 2.3.1 retained 12 of 156 section destinations. All 12 were correct."
+  }
+]

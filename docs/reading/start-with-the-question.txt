@@ -1,6 +1,6 @@
 START WITH THE QUESTION
-Ahmadreza Samadi | AI in business | 24 December 2026
-I build AI products around real business problems.
+Ahmadreza Samadi | AI in business | 28 December 2026
+I build and test AI for business decisions.
 
 Two people signed for the same delivery. One counted 100 units. The other
 counted 120. At $9 a unit, the totals are $900 and $1,080 before fees or tax.
@@ -16,6 +16,9 @@ F. I want to know which mistakes our reviewers missed.
 G. I need to see who lost a useful search result.
 H. I want to know whether a booking confirmation can be trusted.
 I. I need to check a property photo test before I accept its score.
+J. I need to know whether a payment instruction went out too early.
+K. I need to know if a rounded accuracy figure meets the target.
+L. I need to know if the right files reached each property listing.
 
 Each question below leads to work by Ahmadreza Samadi. The eight questions
 from the earlier GitHub guide follow, including the Evidence Note editor.
@@ -188,6 +191,38 @@ Use codes 357-852-07, 357-852-00 and 357-852-10 in the original scorecard.
 https://github.com/ahmadreza-smdi/ai-decision-check/blob/731d6092fbe51804183e6d76f2674ddc97678a90/property/README.md
 The buyer's original two-round comparison
 https://a-samadi.com/studies/business-ai/#photo-test
+
+
+J / When did the log start?
+
+In 03B, the invoice screen shows Approved and $900. Start the export at
+approval and you see one send. Include the earlier events and you see two.
+These are fictional instructions. No payment took place.
+https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice
+
+
+K / Is 90.0% enough?
+
+Divide 2,040 correct labels by 2,267 classified requests. The fraction falls
+short of 90% even though it rounds to 90.0%. Another 813 requests went to
+review. This BANKING77 test measured routing of English support requests.
+https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target
+
+
+L / Who approved the list of photos?
+
+The four files in a fictional delivery match a list copied from that delivery.
+Only two match the approved list. Compare the kitchen for 304 and the balcony
+for 403. A person still needs to verify the contents.
+https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md
+
+A related test exchanged copies of saved previews from one website. The
+number of files stayed the same in all 64,620 exchanges. In 59,826 of them,
+both destinations received different contents. These are simulated exchanges.
+https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/STUDY.md
+
+Find a source by question or citation key
+https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai
 
 
 VERSION NOTES

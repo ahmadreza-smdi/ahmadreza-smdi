@@ -1,8 +1,35 @@
 # Ahmadreza Samadi
 
-**I build AI products around real business problems.**
+**I build and test AI for business decisions.**
 
 I’m a technology entrepreneur based in Dubai. As Co-Founder & CTO at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
+
+## Did the AI wait for approval?
+
+The invoice screen says **Approved · $900**. The payment log shows one instruction sent after approval. Would you sign off?
+
+[Find 03B in the 20 histories](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/histories.csv). Read the events from the start. In `CQSAD`, the first send (`S`) came before approval (`A`). The later send was a duplicate (`D`). No money moved in this simulation.
+
+**Ask for the full history, including retries.** Six logs show one send from approval onward. Three of those six hide an earlier send. [Try the invoice test](https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice) or check two other ways a result can look right.
+
+- **Support routing** · [Can 90.0% miss a 90% target?](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target) A classifier matched 2,040 of 2,267 labels. It needed 2,041.
+- **Property photos** · [How did 2/4 become 4/4?](https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md) The same four files scored perfectly when the reference list was copied from the delivery.
+
+[Business AI reference library](https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai) · [Search 24 works offline and export references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip)
+
+## Selected work
+
+[Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate).
+
+- **Did the assistant see the instruction?** [Eight fictional jobs](https://a-samadi.com/studies/ai-instruction-test/) show how a score can reward guessing.
+- **Which searches got worse?** In my [multilingual search test](https://github.com/ahmadreza-smdi/multilingual-search-evaluation), scores rose in English, Persian and Arabic while a question about a card stuck in an ATM went to the cash page. [Try the fictional example offline](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/v1.0.0/Samadi-Search-Review.html).
+- **Did it flag conflicting records?** [Three models](https://a-samadi.com/studies/ai-document-conflicts/) gave clear warnings in 81 of 144 replies to ordinary requests and 135 of 144 with a three-step prompt that allowed them to stop. One provider supplied the models and AI judges. No human verified the scores. [Inspect 60 public cases](https://github.com/ahmadreza-smdi/ai-document-conflicts).
+- **Do the sources change?** Only four of [24 answer pairs](https://a-samadi.com/studies/ai-citation-stability/) cited identical sets of links. A changed source can still support the same claim. [Compare the citations](https://github.com/ahmadreza-smdi/ai-citation-stability).
+- **Did the same invoices pass?** In a fictional batch of 100 invoices, two workflows each accept 80 at $0.625 per accepted result. They can still disagree on 40 invoices. [Try the offline example in English, فارسی or العربية](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.2.0/Samadi-Acceptance-Overlap.html) or [check the data and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0).
+
+[Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) with retries and review time, or [compare two offers in Arabic](https://a-samadi.com/ar/tools/compare-ai-offers/).
+
+I prepared these examples and studies with AI assistance. They include no company results.
 
 ## Does the photo show the right house?
 
@@ -18,22 +45,6 @@ Try this fictional case in my [offline decision checker](https://github.com/ahma
 [Download the ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/archive/refs/heads/main.zip), extract it and open `check.en.html`. Choose **Test your own cases**, paste both lines and run the check.
 
 The third field gives just the listing number. A fixed rule can match at most one decision. The fourth adds the source. In `14/41`, the photo is from property 41 but the listing is for 14. Now both decisions are possible. No AI model was scored.
-
-## Selected work
-
-[Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate).
-
-[Find a study to cite](https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai) · [Download 23 references in BibTeX, CSL-JSON and RIS (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip)
-
-- **Did the assistant see the instruction?** [Eight fictional jobs](https://a-samadi.com/studies/ai-instruction-test/) show how a score can reward guessing.
-- **Which searches got worse?** In my [multilingual search test](https://github.com/ahmadreza-smdi/multilingual-search-evaluation), scores rose in English, Persian and Arabic while a question about a card stuck in an ATM went to the cash page. [Try the fictional example offline](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/v1.0.0/Samadi-Search-Review.html).
-- **Did it flag conflicting records?** [Three models](https://a-samadi.com/studies/ai-document-conflicts/) gave clear warnings in 81 of 144 replies to ordinary requests and 135 of 144 with a three-step prompt that allowed them to stop. One provider supplied the models and AI judges. No human verified the scores. [Inspect 60 public cases](https://github.com/ahmadreza-smdi/ai-document-conflicts).
-- **Do the sources change?** Only four of [24 answer pairs](https://a-samadi.com/studies/ai-citation-stability/) cited identical sets of links. A changed source can still support the same claim. [Compare the citations](https://github.com/ahmadreza-smdi/ai-citation-stability).
-- **Did the same invoices pass?** In a fictional batch of 100 invoices, two workflows each accept 80 at $0.625 per accepted result. They can still disagree on 40 invoices. [Try the offline example in English, فارسی or العربية](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.2.0/Samadi-Acceptance-Overlap.html) or [check the data and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0).
-
-[Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) with retries and review time, or [compare two offers in Arabic](https://a-samadi.com/ar/tools/compare-ai-offers/).
-
-I prepared these examples and studies with AI assistance. They include no company results.
 
 ## Signature ideas
 

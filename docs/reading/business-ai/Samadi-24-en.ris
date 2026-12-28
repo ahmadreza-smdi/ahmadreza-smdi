@@ -1,0 +1,253 @@
+TY  - RPRT
+AU  - Samadi, Ahmadreza
+TI  - Did the AI invoice workflow wait for approval?
+PY  - 2026
+DA  - 2026/12/28
+ET  - 1.0
+PB  - GitHub
+LA  - en
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice
+N1  - Version 1.0. Simulated invoice approval histories and offline reader.
+ER  -
+
+TY  - RPRT
+AU  - Samadi, Ahmadreza
+TI  - When 90.0% falls short in an AI support trial
+PY  - 2026
+DA  - 2026/12/27
+ET  - 1.0
+PB  - GitHub
+LA  - en
+UR  - https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target
+N1  - Version 1.0. Research note and offline calculator. English BANKING77 data.
+ER  -
+
+TY  - RPRT
+AU  - Samadi, Ahmadreza
+TI  - One property photo delivery, two results
+PY  - 2026
+DA  - 2026/12/28
+ET  - 1.0
+PB  - GitHub
+LA  - en
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md
+N1  - Fictional file assignments for listings 304 and 403. Reference comparison, six trials. Version 1.0.
+ER  -
+
+TY  - RPRT
+AU  - Samadi, Ahmadreza
+TI  - A batch can have the right files in the wrong places
+PY  - 2026
+DA  - 2026/12/28
+ET  - 1.0
+PB  - GitHub
+LA  - en
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/STUDY.md
+N1  - Version 1.0. Simulated exchanges of saved preview files on one website.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - Business AI research and tools
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/business-ai/
+N1  - Fictional cost comparison. Include human review time and count only accepted results.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - AI agent cost calculator for accepted results
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/tools/ai-agent-cost-calculator/
+N1  - The result depends on the prices, retries and review time supplied by the user.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - When do AI assistants flag conflicting documents?
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-document-conflicts/
+N1  - Three models answered fictional English requests. The AI judges came from the same provider. No independent human scoring.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - Why did the AI summary miss a key clause?
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-summary-missing-clauses/
+N1  - The exercise checks whether the required evidence is available in 60 fictional cases. It does not measure model accuracy.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - Business AI in Europe · 2026
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/business-ai-adoption/
+N1  - Eurostat enterprise surveys cover selected industries and firms with at least ten people. Adoption does not establish financial returns.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - Are small firms catching up on AI in Europe?
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-adoption-gap/
+N1  - The comparison uses 26 EU countries with four unflagged estimates each. Relative growth and a percentage-point gap answer different questions.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - How to test missed AI instructions
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-instruction-test/
+N1  - Eight fictional jobs compare fixed rules. No AI model was scored.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - Do AI answers cite the same links twice?
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-citation-stability/
+N1  - One search setup, 24 pairs of answers in English and Persian. Shared links do not establish accuracy.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - One viewing, two confirmations?
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-booking-confirmations/
+N1  - The counts describe a fictional workflow. No AI model or vendor was tested. The 70 sequences need not be equally likely in practice.
+ER  -
+
+TY  - RPRT
+AU  - Samadi, Ahmadreza
+TI  - Can you measure AI errors by reviewing the hardest cases?
+T2  - Review audit
+PB  - GitHub
+PY  - 2026
+DA  - 2026/12/21
+UR  - https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit
+LA  - en
+KW  - AI evaluation
+KW  - Stratified sampling
+KW  - Customer support
+N1  - Review audit 1.0.0. Secondary analysis of BANKING77 by Casanueva et al. (2020).
+ER  -
+
+TY  - RPRT
+AU  - Samadi, Ahmadreza
+TI  - What does a second test buy for an AI support agent?
+T2  - AI workflow cost ledger
+PB  - GitHub
+PY  - 2026
+DA  - 2026/12/21
+UR  - https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/v0.3.0/examples/retest
+LA  - en
+KW  - AI evaluation
+KW  - Customer support
+KW  - Retesting
+N1  - AI workflow cost ledger, version 0.3.0. Secondary analysis of simulated telecom calls from Barres et al. (arXiv 2506.07982).
+ER  -
+
+TY  - COMP
+AU  - Samadi, Ahmadreza
+TI  - Multilingual search evaluation for a help centre
+PB  - GitHub
+PY  - 2026
+DA  - 2026/12/21
+UR  - https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0
+LA  - en
+N1  - Version 1.0.0. One search model, a fictional help centre and 144 questions in English, Persian and Arabic.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - Can AI search miss the same property ID?
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-property-id-search/
+N1  - One text model ranked fictional labels. It saw no images. These counts cannot establish how often a real system links a photo to the wrong property.
+ER  -
+
+TY  - COMP
+AU  - Samadi, Ahmadreza
+TI  - Search results at the display limit
+PY  - 2026
+DA  - 2026/12/25
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0
+LA  - en
+N1  - Version 1.0.0. Edit 281, wording 0, query q095, cutoff 3. One model and 144 fictional questions.
+ER  -
+
+TY  - DATA
+AU  - Samadi, Ahmadreza
+TI  - How much did ranking add after matching both prices?
+PY  - 2026
+DA  - 2026/12/21
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/price-pages-v1.0.0
+LA  - en
+N1  - Version 1.0.0. Thirteen price pairs from worked examples. Only three included a misleading alternative after filtering.
+ER  -
+
+TY  - DATA
+AU  - Samadi, Ahmadreza
+TI  - Is AI marketing more common in small firms or large firms?
+PY  - 2026
+DA  - 2026/12/26
+ET  - 1.0.0
+PB  - GitHub
+LA  - en
+UR  - https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/tag/purposes-v1.0.0
+N1  - In 2026 the order of small and large firms reversed in 11 of 126 usable national comparisons across 18 EU countries when the base changed from all covered firms to firms already using AI. Sixty-three comparisons were excluded. Ten reversals exceeded the rounding margin on both differences.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - AI in EU real estate marketing in 2026
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-real-estate-eu/
+N1  - In 2026, 13.6% of EU real estate firms with at least 10 people reported using AI for marketing or sales. Among real estate firms already using AI, the share was 36.7%.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - AI in EU construction offices in 2026
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-construction-eu/
+N1  - In 2026, 8.7% of EU construction firms with at least 10 people reported using AI for administration or management. The rate reached 36.6% among construction firms using AI.
+ER  -
+
+TY  - ELEC
+AU  - Samadi, Ahmadreza
+TI  - AI in EU transport and logistics in 2026
+PY  - 2026
+LA  - en
+UR  - https://a-samadi.com/studies/ai-transport-storage-eu/
+N1  - In 2026, 4.0% of EU transport and storage firms with at least 10 people reported using AI for logistics. Among firms in that sector using AI, the share was 18.1%.
+ER  -
+
+TY  - DATA
+AU  - Samadi, Ahmadreza
+TI  - How to test citation links before an AI system reads a page
+PY  - 2026
+DA  - 2026/12/26
+ET  - 1.0.0
+PB  - GitHub
+LA  - en
+UR  - https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/section-links-v1.0.0
+N1  - One archived website and two text extraction tools. With full addresses, Trafilatura 2.3.1 retained 12 of 156 section destinations. All 12 were correct.
+ER  -
