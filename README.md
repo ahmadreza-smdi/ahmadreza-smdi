@@ -17,6 +17,10 @@ The invoice screen says **Approved · $900**. The payment log shows one instruct
 
 [Business AI reference library](https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai) · [Search 24 works offline and export references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip)
 
+**Follow my business AI research** · [English](https://a-samadi.com/studies/business-ai/feed.xml) · [فارسی](https://a-samadi.com/fa/studies/business-ai/feed.xml) · [العربية](https://a-samadi.com/ar/studies/business-ai/feed.xml)
+
+Copy one feed link into your reader, or [save the four-feed list (OPML)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/Ahmadreza-Samadi.opml) and import it to include all three languages and my English articles.
+
 ## Selected work
 
 [Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate).

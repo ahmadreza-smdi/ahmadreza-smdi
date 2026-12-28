@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Ahmadreza Samadi · Business AI studies and writing</title>
+  </head>
+  <body>
+    <outline text="Business AI research · Ahmadreza Samadi" title="Business AI research · Ahmadreza Samadi" type="rss" xmlUrl="https://a-samadi.com/studies/business-ai/feed.xml" htmlUrl="https://a-samadi.com/studies/business-ai/" />
+    <outline text="پژوهش‌های هوش مصنوعی در کسب‌وکار · احمدرضا صمدی" title="پژوهش‌های هوش مصنوعی در کسب‌وکار · احمدرضا صمدی" type="rss" xmlUrl="https://a-samadi.com/fa/studies/business-ai/feed.xml" htmlUrl="https://a-samadi.com/fa/studies/business-ai/" />
+    <outline text="أبحاث الذكاء الاصطناعي في الأعمال · أحمدرضا صمدي" title="أبحاث الذكاء الاصطناعي في الأعمال · أحمدرضا صمدي" type="rss" xmlUrl="https://a-samadi.com/ar/studies/business-ai/feed.xml" htmlUrl="https://a-samadi.com/ar/studies/business-ai/" />
+    <outline text="AI products, property data and business | Ahmadreza Samadi" title="AI products, property data and business | Ahmadreza Samadi" type="rss" xmlUrl="https://a-samadi.com/writing/feed.xml" htmlUrl="https://a-samadi.com/writing/" />
+  </body>
+</opml>
