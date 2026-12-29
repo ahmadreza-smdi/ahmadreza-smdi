@@ -29,6 +29,10 @@ The invoice screen says **Approved · $900**. The payment log shows one instruct
 - **Do the sources change?** Only four of [24 answer pairs](https://a-samadi.com/studies/ai-citation-stability/) cited identical sets of links. A changed source can still support the same claim. [Compare the citations](https://github.com/ahmadreza-smdi/ai-citation-stability).
 - **Did the same invoices pass?** In a fictional batch of 100 invoices, two workflows each accept 80 at $0.625 per accepted result. They can still disagree on 40 invoices. [Try the offline example in English, فارسی or العربية](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.2.0/Samadi-Acceptance-Overlap.html) or [check the data and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0).
 
+**[When can a $7.50 AI fix cost more than an $8 manual job?](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.md)** In my fictional example, changing one of ten successful retries from a photo to a floor plan turns an $11 loss into a $1 saving.
+
+[محاسبه هزینه تلاش دوباره هوش مصنوعی](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.fa.md) · [حاسبة تكلفة الذكاء الاصطناعي مع إعادة المحاولة](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.ar.md)
+
 [Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) with retries and review time, or [compare two offers in Arabic](https://a-samadi.com/ar/tools/compare-ai-offers/).
 
 **Buying AI?** [Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate) or [take seven questions to a pilot review](https://a-samadi.com/tools/ai-pilot-checklist/#files).
