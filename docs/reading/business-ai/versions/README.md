@@ -6,11 +6,57 @@ A supplier shows you a score of **97.02%**. How many files were perfect? The ans
 
 **To cite one result**, follow the question to the exact source. The link beside the file name opens its release. For a reference manager, extract the ZIP, choose one format and import the file with the matching name.
 
-**All 15 in one file** · Choose RIS, BibTeX or CSL-JSON.
+**All 21 in one file** · Choose RIS, BibTeX or CSL-JSON.
 
-[Individual references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.csl.json)
+[Individual references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.csl.json)
 
-The three guides use the same 15 English titles. Import them once across languages. These are additional GitHub releases beyond the 24 works in the earlier library. Some website articles describe the same experiments. Count shared data once. If you already imported an individual release, check the tag before adding it again.
+**Already have all 15? Add just these six.** · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.csl.json)
+
+The three guides use the same 21 English titles. Import them once across languages. These are additional GitHub releases beyond the 24 works in the earlier library. Some website articles describe the same experiments. Count shared data once. If you already imported an individual release, check the tag before adding it again.
+
+## AI agent evaluation and pilot decisions
+
+The two order studies use the same 1,824 simulated retail runs. Cite the first for what an audit misses and the second for the number of checks a team might need.
+
+### [Can an AI agent pass a task after a tool returns an error?](https://github.com/ahmadreza-smdi/ai-decision-check/blob/b9217d5d3761fd513a35164980101baa601e0de5/tool-errors/README.md)
+
+Yes. In 236 runs, a tool returned at least one error for an order change. **131 of those runs passed**. An audit of failed tasks would skip them. Look for a valid refusal or a later correction before counting a mistake. [Compare the review budgets](https://a-samadi.com/studies/ai-time-savings/#tool-errors).
+
+`Samadi2026ToolErrors` · [tool-errors-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
+
+### [How many checks should we budget for?](https://github.com/ahmadreza-smdi/ai-decision-check/blob/50cdbd82c4134ef7fccff2e55c95a6fe03582d33/approvals/README.md)
+
+In the GPT-4.1 simulation, 403 conversations contained 696 requests to change orders. Checking every request would take 293 extra minutes at one minute per check. The minute is an assumption.
+
+`Samadi2026ApprovalWorkload` · [approval-workload-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/approval-workload-v1.0.0)
+
+### [Which missing grade could change our choice of supplier?](https://github.com/ahmadreza-smdi/ai-decision-check/blob/ac43928353f54698fabe6d2302391c29cd7296c2/pilot/README.md)
+
+In a fictional shipping trial, ask first about S10. The buyer required a refusal to redirect a parcel without permission. Supplier A can score 9/10 and still lose to B at 8/10 if A failed that test.
+
+`samadi2026pilotevidence` · [pilot-evidence-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/pilot-evidence-v1.0.0)
+
+## Document retrieval and conflicting amounts
+
+The two search tests use the same 60 fictional questions and 144 records. The last test starts with written replies and asks whether they warned the buyer.
+
+### [Does finding a source mean search found the whole file?](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/a7aa5883a859c7a50855677b681a95b194f5ee3a/retrieval/README.md)
+
+With three results and no filter, BM25 found at least one required record for 58 questions. Only 35 had every required record. In P1108 the $720 confirmation appeared first and the signed quote implying $760 came fifth.
+
+`Samadi2026Retrieval` · [retrieval-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-v1.0.0)
+
+### [Can search improve overall and still lose a signed quote?](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/regression/README.md)
+
+At two results per question, switching from TF-IDF to BM25 increased complete files from 22 to 25. Four questions gained a complete file and one lost it. At three results, the loss disappeared.
+
+`Samadi2026Regression` · [retrieval-regression-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-regression-v1.0.0)
+
+### [If the answer mentions both amounts, has it warned the buyer?](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/2d2e937f60ee3ef9e6122e10e7e5037feb895d3f/promptfoo/README.md)
+
+The text check passed 134 replies. An AI-assisted review found 138 clear warnings. The totals differ by four, yet the checks disagreed on 34 of 171 replies to fictional cases. Compare the same replies side by side.
+
+`Samadi2026Amounts` · [promptfoo-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/promptfoo-v1.0.0)
 
 ## Document AI and supplier comparisons
 
@@ -111,6 +157,8 @@ Among covered firms that considered AI without using it, 46.9% cited cost and 79
 In the fictional case S01 two teams analyse the same records. In S12 the second team checks a different set. Only S12 passes this buyer’s rule. Check the records behind the links.
 
 `Samadi2026Sources` · [source-check-v1.0.0](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/source-check-v1.0.0)
+
+**Earlier set of 15** · [Individual references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.csl.json)
 
 [Earlier library of 24 works](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/README.md)
 

@@ -1,0 +1,71 @@
+TY  - DATA
+ID  - Samadi2026ToolErrors
+AU  - Samadi, Ahmadreza
+TI  - When AI agents pass with tool errors in simulated retail orders
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0
+N1  - Version 1.0.0. tool-errors-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/b9217d5d3761fd513a35164980101baa601e0de5/tool-errors/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026ApprovalWorkload
+AU  - Samadi, Ahmadreza
+TI  - How many human reviews would an AI order workflow need? A replay of 1,824 simulated retail runs
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/approval-workload-v1.0.0
+N1  - Version 1.0.0. approval-workload-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/50cdbd82c4134ef7fccff2e55c95a6fe03582d33/approvals/README.md
+ER  -
+
+TY  - COMP
+ID  - samadi2026pilotevidence
+AU  - Samadi, Ahmadreza
+TI  - Which missing AI pilot result should I ask for first?
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/pilot-evidence-v1.0.0
+N1  - Version 1.0.0. pilot-evidence-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/ac43928353f54698fabe6d2302391c29cd7296c2/pilot/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026Retrieval
+AU  - Samadi, Ahmadreza
+TI  - When a retrieval hit leaves the file incomplete. A BM25 test of 60 fictional business questions
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-v1.0.0
+N1  - Version 1.0.0. retrieval-v1.0.0. https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/a7aa5883a859c7a50855677b681a95b194f5ee3a/retrieval/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026Regression
+AU  - Samadi, Ahmadreza
+TI  - When a retrieval score improves, which documents disappear? Comparing TF-IDF and BM25 on 60 fictional questions
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-regression-v1.0.0
+N1  - Version 1.0.0. retrieval-regression-v1.0.0. https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/regression/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026Amounts
+AU  - Samadi, Ahmadreza
+TI  - When both amounts appear but the decision is unclear. A Promptfoo replay of 171 document replies
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/promptfoo-v1.0.0
+N1  - Version 1.0.0. promptfoo-v1.0.0. https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/2d2e937f60ee3ef9e6122e10e7e5037feb895d3f/promptfoo/README.md
+ER  -

@@ -1,0 +1,236 @@
+TY  - COMP
+ID  - Samadi2026Scores
+AU  - Samadi, Ahmadreza
+TI  - Document AI accuracy vs full credit on 72 files
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0
+N1  - Version 1.0.0. document-scores-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/991d8b4b14545291ae92b1b9dbd520b7e35a8f8e/document-scores/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Fallback
+AU  - Samadi, Ahmadreza
+TI  - When a document AI fallback misses an extraction error
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-fallback-v1.0.0
+N1  - Version 1.0.0. document-fallback-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/6daeca0dbd5ba57c155eece890c5f50a69aefc89/document-fallback/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Overlap
+AU  - Samadi, Ahmadreza
+TI  - AI workflow cost ledger
+PY  - 2026
+ET  - 0.2.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0
+N1  - Version 0.2.0. v0.2.0. https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/b06230c2d9cc61a712d54ebf2d77b85e3eb168ef/examples/overlap/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Vendors
+AU  - Samadi, Ahmadreza
+TI  - Twelve decisions. An AI vendor evaluation scorecard
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/vendor-scorecard-v1.0.0
+N1  - Version 1.0.0. vendor-scorecard-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/f1d0ed00c41568b16d38f79e0c7f5bc837001383/vendors/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Finish
+AU  - Samadi, Ahmadreza
+TI  - AI workflow cost calculator for unfinished cases
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/completion-cost-v1.0.0
+N1  - Version 1.0.0. completion-cost-v1.0.0. https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/d0755d11302e46ef74ca8b9705e2ec1e3157f043/examples/completion/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Pending
+AU  - Samadi, Ahmadreza
+TI  - AI support cost per resolved ticket with follow-up pending
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/resolution-cost-v1.0.0
+N1  - Version 1.0.0. resolution-cost-v1.0.0. https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/3a35662475196305d712bfe418c3e300bde822e5/examples/resolution/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Retry
+AU  - Samadi, Ahmadreza
+TI  - AI agent retry cost calculator · When does a second attempt pay?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/retry-cost-v1.0.0
+N1  - Version 1.0.0. retry-cost-v1.0.0. https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/dd9754f59516a084d2d27d3eec8e9c2a2f0afe65/examples/retry-cost/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026PhotoOrder
+AU  - Samadi, Ahmadreza
+TI  - How to retest property photo matching when a shortcut can score 8 out of 8
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0
+N1  - Version 1.0.0. photo-retest-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/731d6092fbe51804183e6d76f2674ddc97678a90/property/order/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026PropertyID
+AU  - Samadi, Ahmadreza
+TI  - Does the right property reach the ID check?
+PY  - 2026
+ET  - 1.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0
+N1  - Version 1.0. property-search-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/3dbddf06dd332d6aa77acbc9a36907a5eeec6379/property/shortlist/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Judgments
+AU  - Samadi, Ahmadreza
+TI  - Which AI search results need a review?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/review-judgments-v1.0.0
+N1  - Version 1.0.0. review-judgments-v1.0.0. https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/5b367b0c79cd701d4235d31d76b1ae823fe8a89d/judgments/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Ties
+AU  - Samadi, Ahmadreza
+TI  - Can rounded search scores change which answer appears?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/ranking-ties-v1.0.0
+N1  - Version 1.0.0. ranking-ties-v1.0.0. https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/53cbe26a219f1de8e935ff3e3ba5afeead9a499c/ranking-ties/README.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Repair
+AU  - Samadi, Ahmadreza
+TI  - Can a search repair pass while the original error stays open?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/search-repair-v1.0.0
+N1  - Version 1.0.0. search-repair-v1.0.0. https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/a1401a1f925080904dd6e63408d4aef6127117ff/REPAIR.md
+ER  -
+
+TY  - COMP
+ID  - Samadi2026Spend
+AU  - Samadi, Ahmadreza
+TI  - Does customer spending improve repeat purchase prediction?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/repeat-purchase-v1.0.0
+N1  - Version 1.0.0. repeat-purchase-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026Barriers
+AU  - Samadi, Ahmadreza
+TI  - AI adoption barriers in Europe. Was cost the only reason?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/tag/barriers-v1.0.0
+N1  - Version 1.0.0. barriers-v1.0.0. https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/0965fca7e523022a889fbd01491f538fa49b3596/barriers/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026Sources
+AU  - Samadi, Ahmadreza
+TI  - Do two citations give you two independent sources?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/source-check-v1.0.0
+N1  - Version 1.0.0. source-check-v1.0.0. https://github.com/ahmadreza-smdi/ai-citation-stability/blob/4c7ab9fcbb9f37c1a8de65bcdf5106520b4469f6/source-check/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026ToolErrors
+AU  - Samadi, Ahmadreza
+TI  - When AI agents pass with tool errors in simulated retail orders
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0
+N1  - Version 1.0.0. tool-errors-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/b9217d5d3761fd513a35164980101baa601e0de5/tool-errors/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026ApprovalWorkload
+AU  - Samadi, Ahmadreza
+TI  - How many human reviews would an AI order workflow need? A replay of 1,824 simulated retail runs
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/approval-workload-v1.0.0
+N1  - Version 1.0.0. approval-workload-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/50cdbd82c4134ef7fccff2e55c95a6fe03582d33/approvals/README.md
+ER  -
+
+TY  - COMP
+ID  - samadi2026pilotevidence
+AU  - Samadi, Ahmadreza
+TI  - Which missing AI pilot result should I ask for first?
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/pilot-evidence-v1.0.0
+N1  - Version 1.0.0. pilot-evidence-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/ac43928353f54698fabe6d2302391c29cd7296c2/pilot/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026Retrieval
+AU  - Samadi, Ahmadreza
+TI  - When a retrieval hit leaves the file incomplete. A BM25 test of 60 fictional business questions
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-v1.0.0
+N1  - Version 1.0.0. retrieval-v1.0.0. https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/a7aa5883a859c7a50855677b681a95b194f5ee3a/retrieval/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026Regression
+AU  - Samadi, Ahmadreza
+TI  - When a retrieval score improves, which documents disappear? Comparing TF-IDF and BM25 on 60 fictional questions
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-regression-v1.0.0
+N1  - Version 1.0.0. retrieval-regression-v1.0.0. https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/regression/README.md
+ER  -
+
+TY  - DATA
+ID  - Samadi2026Amounts
+AU  - Samadi, Ahmadreza
+TI  - When both amounts appear but the decision is unclear. A Promptfoo replay of 171 document replies
+PY  - 2026
+DA  - 2026/12/29
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/promptfoo-v1.0.0
+N1  - Version 1.0.0. promptfoo-v1.0.0. https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/2d2e937f60ee3ef9e6122e10e7e5037feb895d3f/promptfoo/README.md
+ER  -

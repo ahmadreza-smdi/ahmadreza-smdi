@@ -6,7 +6,7 @@ I’m a technology entrepreneur based in Dubai. As Co-Founder & CTO at [Appraiva
 
 - **Buying AI?** [Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate) or [take seven questions to a pilot review](https://a-samadi.com/tools/ai-pilot-checklist/#files).
 - **Building an AI assistant?** [Check which files lost a source](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md) when search changed. Then [replay 171 replies in Promptfoo](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) without a model key. A check for both amounts disagreed with the warning grade on 34 replies. [Inspect the fictional replies offline](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html). No independent human review.
-- **Writing about business AI?** [Which business AI result should I cite?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) Find the exact source for 15 questions, from missed document errors to the cost of a retry.
+- **Writing about business AI?** [Which business AI result should I cite?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) Find the source for 21 questions. In a simulated AI agent evaluation, a tool returned an error during an order change in 236 runs. Of those, 131 still passed. [What would you miss by reviewing only failures?](https://a-samadi.com/studies/ai-time-savings/#tool-errors)
 
 ## Did the AI wait for approval?
 

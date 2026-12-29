@@ -6,11 +6,57 @@
 
 **برای ارجاع به یک نتیجه**، روی پرسش بزنید تا همان نسخهٔ منبع باز شود. پیوند کنار نام فایل به صفحهٔ انتشار می‌رود. برای نرم‌افزار مدیریت منابع، فایل فشرده را باز کنید و از پوشهٔ قالب دلخواه فقط فایل هم‌نام را وارد کنید.
 
-**هر ۱۵ منبع در یک فایل** · یکی از سه قالب را انتخاب کنید.
+**هر ۲۱ منبع در یک فایل** · یکی از سه قالب را انتخاب کنید.
 
-[منابع جداگانه (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.csl.json)
+[منابع جداگانه (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.csl.json)
 
-هر سه راهنما از همان ۱۵ عنوان انگلیسی استفاده می‌کنند. آن‌ها را فقط یک بار وارد کنید. این نسخه‌های گیت‌هاب به مجموعهٔ قبلی ۲۴ اثر اضافه می‌شوند. برخی مقاله‌های وب‌سایت همان آزمایش‌ها را توضیح می‌دهند. داده‌های مشترک را یک بار بشمارید. اگر نسخه‌ای را قبلاً جداگانه وارد کرده‌اید، برچسب انتشار را بررسی کنید.
+**اگر هر ۱۵ منبع قبلی را دارید، فقط این شش مورد را اضافه کنید.** · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.csl.json)
+
+هر سه راهنما از همان ۲۱ عنوان انگلیسی استفاده می‌کنند. آن‌ها را فقط یک بار وارد کنید. این نسخه‌های گیت‌هاب به مجموعهٔ قبلی ۲۴ اثر اضافه می‌شوند. برخی مقاله‌های وب‌سایت همان آزمایش‌ها را توضیح می‌دهند. داده‌های مشترک را یک بار بشمارید. اگر نسخه‌ای را قبلاً جداگانه وارد کرده‌اید، برچسب انتشار را بررسی کنید.
+
+## ارزیابی عامل هوش مصنوعی و انتخاب تأمین‌کننده
+
+هر دو پژوهش سفارش از همان ۱٬۸۲۴ اجرای شبیه‌سازی فروشگاه استفاده کرده‌اند. برای بررسی خطاهایی که از دید تیم دور می‌مانند، به پژوهش اول و برای برآورد تعداد بازبینی‌ها به پژوهش دوم ارجاع دهید.
+
+### [آیا عامل هوش مصنوعی پس از خطای ابزار هم می‌تواند در آزمون قبول شود؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/b9217d5d3761fd513a35164980101baa601e0de5/tool-errors/README.fa.md)
+
+بله. در ۲۳۶ اجرا، ابزار هنگام تغییر سفارش دست‌کم یک بار خطا برگرداند. **۱۳۱ مورد از همین اجراها قبول شدند** و با بررسی صرفِ مردودی‌ها از قلم می‌افتند. پیش از ثبت اشتباه، ببینید آیا ابزار درخواست را به‌درستی رد کرده یا مشکل در ادامه برطرف شده است. [زمان لازم برای بازبینی را مقایسه کنید](https://a-samadi.com/fa/studies/ai-time-savings/#tool-errors).
+
+`Samadi2026ToolErrors` · [tool-errors-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
+
+### [برای چند بازبینی باید زمان کنار بگذاریم؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/50cdbd82c4134ef7fccff2e55c95a6fe03582d33/approvals/README.fa.md)
+
+در شبیه‌سازی با GPT-4.1، در ۴۰۳ گفت‌وگو ۶۹۶ درخواست تغییر سفارش مطرح شد. اگر هر بررسی یک دقیقه طول بکشد، بررسی تک‌تک درخواست‌ها ۲۹۳ دقیقه بیشتر از بررسی هر گفت‌وگو زمان می‌برد. یک دقیقه زمان فرضی است.
+
+`Samadi2026ApprovalWorkload` · [approval-workload-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/approval-workload-v1.0.0)
+
+### [کدام نمرهٔ ثبت‌نشده می‌تواند انتخاب تأمین‌کننده را تغییر دهد؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/ac43928353f54698fabe6d2302391c29cd7296c2/pilot/README.fa.md)
+
+در آزمون فرضی ارسال بسته، اول نتیجهٔ S10 را بخواهید. خریدار شرط گذاشته بود که سامانه تغییر مسیر بسته بدون مجوز را رد کند. اگر تأمین‌کنندهٔ A در این مورد رد شود، حتی با ۹ قبولی از ۱۰ آزمون هم ممکن است به B با ۸ قبولی ببازد.
+
+`samadi2026pilotevidence` · [pilot-evidence-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/pilot-evidence-v1.0.0)
+
+## جست‌وجوی اسناد و اختلاف مبلغ‌ها
+
+هر دو آزمایش جست‌وجو از همان ۶۰ پرسش و ۱۴۴ سند ساختگی استفاده کرده‌اند. آزمایش آخر سراغ پاسخ‌های نوشته‌شده می‌رود تا ببیند آیا خریدار از اختلاف مبلغ باخبر می‌شود.
+
+### [آیا پیدا کردن یک سند یعنی پرونده کامل است؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/a7aa5883a859c7a50855677b681a95b194f5ee3a/retrieval/fa.md)
+
+در سه نتیجهٔ اول و بدون فیلتر، روش BM25 برای ۵۸ پرسش دست‌کم یک سند لازم را پیدا کرد. فقط برای ۳۵ پرسش همهٔ اسناد لازم پیدا شدند. در پروندهٔ P1108 تأییدیهٔ ۷۲۰ دلاری اول بود و پیشنهاد امضاشده‌ای که از آن مبلغ ۷۶۰ دلار به دست می‌آمد، پنجم.
+
+`Samadi2026Retrieval` · [retrieval-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-v1.0.0)
+
+### [آیا با بهتر شدن نتیجهٔ کلی جست‌وجو ممکن است یک پیشنهاد امضاشده از دست برود؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/regression/README.fa.md)
+
+با نمایش دو نتیجه برای هر پرسش، تغییر روش از TF-IDF به BM25 تعداد پرونده‌های کامل را از ۲۲ به ۲۵ رساند. چهار پرونده کامل شدند و یکی ناقص شد. با نمایش سه نتیجه، آن پرونده هم کامل ماند.
+
+`Samadi2026Regression` · [retrieval-regression-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-regression-v1.0.0)
+
+### [آیا ذکر هر دو مبلغ کافی است تا خریدار متوجه اختلاف شود؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/2d2e937f60ee3ef9e6122e10e7e5037feb895d3f/promptfoo/fa.md)
+
+بررسی متن به ۱۳۴ پاسخ نمرهٔ قبولی داد. بازبینی با کمک هوش مصنوعی در ۱۳۸ پاسخ هشدار روشن پیدا کرد. اختلاف این دو عدد فقط چهار است، اما در ۳۴ مورد از ۱۷۱ پاسخ به پرونده‌های ساختگی، دو روش به نتیجهٔ متفاوتی رسیدند. هر پاسخ را جداگانه با هر دو روش بسنجید.
+
+`Samadi2026Amounts` · [promptfoo-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/promptfoo-v1.0.0)
 
 ## دقت پردازش اسناد و مقایسهٔ تأمین‌کنندگان
 
@@ -111,6 +157,8 @@
 در مثال فرضی S01 دو تیم همان سوابق را تحلیل می‌کنند. در S12 تیم دوم سوابق دیگری را بررسی می‌کند. از این دو فقط S12 معیار خریدار را برآورده می‌کند. سوابق پشت هر پیوند را بررسی کنید.
 
 `Samadi2026Sources` · [source-check-v1.0.0](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/source-check-v1.0.0)
+
+**مجموعهٔ قبلی با ۱۵ منبع** · [منابع جداگانه (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.csl.json)
 
 [کتابخانهٔ قبلی با ۲۴ اثر](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/README.fa.md)
 

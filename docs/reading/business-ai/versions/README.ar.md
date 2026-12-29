@@ -6,11 +6,57 @@
 
 **للاستشهاد بنتيجة واحدة**، افتح السؤال لتصل إلى النسخة المحددة من المصدر. يفتح الرابط بجانب اسم الملف صفحة الإصدار. لاستخدام برنامج إدارة المراجع، فكّ ضغط الملف واختر صيغة واحدة واستورد الملف المطابق للاسم.
 
-**المراجع الـ١٥ في ملف واحد** · اختر صيغة واحدة من الصيغ الثلاث.
+**المراجع الـ٢١ في ملف واحد** · اختر صيغة واحدة من الصيغ الثلاث.
 
-[مراجع منفردة (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.csl.json)
+[مراجع منفردة (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-21.csl.json)
 
-تستخدم الأدلة الثلاثة العناوين الإنجليزية الـ١٥ نفسها. استوردها مرة واحدة فقط. تُضاف إصدارات غيت هب هذه إلى الأعمال الـ٢٤ في المكتبة السابقة. تصف بعض مقالات الموقع التجارب نفسها. احسب البيانات المشتركة مرة واحدة. إذا استوردت إصدارًا منفردًا سابقًا، تحقّق من وسم الإصدار قبل إضافته مجددًا.
+**إذا كان لديك المراجع الـ١٥ السابقة، أضف هذه الستة فقط.** · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-after-15.csl.json)
+
+تستخدم الأدلة الثلاثة العناوين الإنجليزية الـ٢١ نفسها. استوردها مرة واحدة فقط. تُضاف إصدارات غيت هب هذه إلى الأعمال الـ٢٤ في المكتبة السابقة. تصف بعض مقالات الموقع التجارب نفسها. احسب البيانات المشتركة مرة واحدة. إذا استوردت إصدارًا منفردًا سابقًا، تحقّق من وسم الإصدار قبل إضافته مجددًا.
+
+## تقييم وكلاء الذكاء الاصطناعي واختيار المورّد
+
+تستند دراستا الطلبات إلى المحاكاة نفسها التي تضم ١٬٨٢٤ تجربة بيع بالتجزئة. استشهد بالأولى لمعرفة ما قد يفوت المراجعين وبالثانية لتقدير عدد المراجعات اللازمة.
+
+### [هل يمكن أن ينجح الوكيل في المهمة بعد أن تعيد الأداة رسالة خطأ؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/b9217d5d3761fd513a35164980101baa601e0de5/tool-errors/README.ar.md)
+
+نعم. أعادت الأداة رسالة خطأ مرة واحدة على الأقل عند تعديل الطلب في ٢٣٦ تجربة. **نجحت ١٣١ منها**، لذلك ستفوت من يراجع الإخفاقات وحدها. تحقّق من احتمال أن يكون الرفض صحيحًا أو أن يكون الوكيل قد صحّح المشكلة لاحقًا. [قارن الوقت اللازم للمراجعة](https://a-samadi.com/ar/studies/ai-time-savings/#tool-errors).
+
+`Samadi2026ToolErrors` · [tool-errors-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
+
+### [كم مراجعة ينبغي أن نخصّص لها وقتًا؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/50cdbd82c4134ef7fccff2e55c95a6fe03582d33/approvals/README.ar.md)
+
+في محاكاة GPT-4.1 ورد ٦٩٦ طلب تعديل في ٤٠٣ محادثات. إذا افترضنا دقيقة لكل مراجعة، فإن مراجعة كل طلب تستغرق ٢٩٣ دقيقة إضافية مقارنة بمراجعة كل محادثة مرة واحدة.
+
+`Samadi2026ApprovalWorkload` · [approval-workload-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/approval-workload-v1.0.0)
+
+### [أي نتيجة غائبة قد تغيّر اختيار المورّد؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/ac43928353f54698fabe6d2302391c29cd7296c2/pilot/README.ar.md)
+
+في تجربة شحن افتراضية، اسأل أولًا عن نتيجة S10. اشترط المشتري رفض تغيير وجهة طرد من دون إذن. إذا أخفق المورّد A في هذا الاختبار، فقد يخسر أمام B حتى لو نجح في تسعة اختبارات من عشرة مقابل ثمانية لمنافسه.
+
+`samadi2026pilotevidence` · [pilot-evidence-v1.0.0](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/pilot-evidence-v1.0.0)
+
+## استرجاع المستندات واختلاف المبالغ
+
+يستخدم اختبارا البحث المجموعة نفسها من ٦٠ سؤالًا و١٤٤ سجلًا افتراضيًا. يفحص الاختبار الأخير ردودًا مكتوبة ليرى إن كانت قد نبّهت المشتري إلى الاختلاف.
+
+### [هل يعني العثور على مستند أن الملف مكتمل؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/a7aa5883a859c7a50855677b681a95b194f5ee3a/retrieval/ar.md)
+
+ضمن أول ثلاث نتائج ومن دون تصفية، عثر BM25 على مستند مطلوب واحد على الأقل في ٥٨ سؤالًا. ظهرت كل المستندات المطلوبة في ٣٥ سؤالًا فقط. في الحالة P1108 ظهر تأكيد بقيمة ٧٢٠ دولارًا أولًا، وجاء عرض السعر الموقّع الذي يشير إلى ٧٦٠ دولارًا في المرتبة الخامسة.
+
+`Samadi2026Retrieval` · [retrieval-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-v1.0.0)
+
+### [هل يمكن أن يتحسن البحث إجمالًا ويختفي عرض سعر موقّع؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/regression/README.ar.md)
+
+عند عرض نتيجتين لكل سؤال، زاد عدد الملفات المكتملة من ٢٢ إلى ٢٥ بعد الانتقال من TF-IDF إلى BM25. اكتملت أربعة ملفات وفقد ملف واحد مستندًا. عند عرض ثلاث نتائج لم يعد ذلك المستند غائبًا.
+
+`Samadi2026Regression` · [retrieval-regression-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-regression-v1.0.0)
+
+### [هل يكفي ذكر المبلغين لتنبيه المشتري إلى الاختلاف؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/2d2e937f60ee3ef9e6122e10e7e5037feb895d3f/promptfoo/ar.md)
+
+اجتاز ١٣٤ ردًا فحص النص. ووجدت مراجعة بمساعدة الذكاء الاصطناعي تحذيرًا واضحًا في ١٣٨ ردًا. الفارق بين المجموعين أربعة فقط، لكن التقييمين اختلفا في ٣٤ من أصل ١٧١ ردًا على حالات افتراضية. قارن التقييمين لكل رد على حدة.
+
+`Samadi2026Amounts` · [promptfoo-v1.0.0](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/promptfoo-v1.0.0)
 
 ## دقّة معالجة المستندات ومقارنة المورّدين
 
@@ -111,6 +157,8 @@
 في المثال الافتراضي S01 يحلّل فريقان السجلات نفسها. في S12 يفحص الفريق الثاني مجموعة أخرى. من هاتين الحالتين، تستوفي S12 وحدها شرط المشتري. تحقّق من السجلات وراء الروابط.
 
 `Samadi2026Sources` · [source-check-v1.0.0](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/source-check-v1.0.0)
+
+**المجموعة السابقة من ١٥ مرجعًا** · [مراجع منفردة (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15-individual.zip) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.ris) · [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/versions/Samadi-15.csl.json)
 
 [المكتبة السابقة التي تضمّ ٢٤ عملًا](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/README.ar.md)
 
