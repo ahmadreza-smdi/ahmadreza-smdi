@@ -2,6 +2,8 @@
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۸ دسامبر ۲۰۲۶ · [English](README.md) · [العربية](README.ar.md)
 
+[جست‌وجو با نام ستون در ۴۰ فایل CSV از ۱۸ پژوهش](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) · آیا با انتساب قاعدهٔ اشتباه همهٔ پاسخ‌ها درست به نظر می‌رسند؟
+
 این کتابخانه ۲۴ اثر احمدرضا صمدی را در ۴۶ مدخل فهرست می‌کند. ترجمه‌ها و یک مدخل جدا برای نرم‌افزار هم در این شمار آمده‌اند. هر سه گزارش بخشی از یک پیمایش یورواستات استفاده می‌کنند. دو آزمون عکس هم به یک پروژه تعلق دارند. تهیه‌شده با کمک هوش مصنوعی.
 
 [نسخهٔ دقیق منابع ۱۵ نتیجهٔ دیگر را پیدا کنید](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.fa.md) · RIS · BibTeX · CSL-JSON

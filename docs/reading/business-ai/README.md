@@ -2,6 +2,8 @@
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · 28 December 2026 · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
+[Find data by column name in 40 CSV files from 18 studies](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) · Can the wrong rule still explain every reply?
+
 The library covers 24 works by Ahmadreza Samadi. Its 46 records include translations and a separate software citation. The three industry briefs share one Eurostat survey. The two photo tests come from the same project. Prepared with AI assistance.
 
 [Find the exact version behind 15 more business AI results](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) · RIS · BibTeX · CSL-JSON

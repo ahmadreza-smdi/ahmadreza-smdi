@@ -2,6 +2,8 @@
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٢٨ ديسمبر ٢٠٢٦ · [English](README.md) · [فارسی](README.fa.md)
 
+[ابحث باسم العمود في ٤٠ ملف CSV من ١٨ دراسة](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md) · هل يمكن أن تتطابق الردود رغم الخطأ في تحديد القاعدة؟
+
 تضمّ المكتبة ٢٤ عملًا لأحمدرضا صمدي في ٤٦ مرجعًا، بما فيها الترجمات ومرجع مستقل للبرنامج. تعتمد تقارير القطاعات الثلاثة على مسح واحد ليوروستات، وينتمي اختبارا الصور إلى مشروع واحد. أُعدّت المادة بمساعدة الذكاء الاصطناعي.
 
 [اعثر على الإصدار المحدّد لكل نتيجة من ١٥ نتيجة إضافية](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.ar.md) · RIS · BibTeX · CSL-JSON

@@ -4,6 +4,8 @@
 
 I’m a technology entrepreneur based in Dubai. As Co-Founder & CTO at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
 
+[Business AI evaluation data](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) · Find a column in 40 CSV files from 18 studies. In a fictional booking test, swapping two rule labels keeps all 560 replies and all 280 pass or fail decisions intact, yet the report shows the wrong saved bookings in 72 runs. [فارسی](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) · [العربية](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md)
+
 ## Did the AI wait for approval?
 
 The invoice screen says **Approved · $900**. The payment log shows one instruction sent after approval. Would you sign off?
