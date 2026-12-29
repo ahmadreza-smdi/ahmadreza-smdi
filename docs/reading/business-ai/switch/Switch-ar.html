@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Nfn4m5SQd7Z4spIz+guY+GhyGG86UkL++OUdtgBqVnY='; style-src 'sha256-MnvykmL++R9sVPfxirFComnTmp9Gpz9yYl253k1RKZY='; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta name="author" content="أحمدرضا صمدي"><title>أي وكيل أقل تكلفة بعد إتمام جميع الطلبات؟ | أحمدرضا صمدي</title><style>*{box-sizing:border-box}
+:root{color:#10363a;background:#edf5f5;font:17px/1.53 system-ui,sans-serif}
+html[dir=rtl]{font:18px/1.8 Tahoma,Arial,sans-serif}
+body{margin:0;background:radial-gradient(ellipse at 90% 0%,#b5f2d8,transparent 55%),linear-gradient(#dbeaff,transparent 24rem);overflow-wrap:anywhere}
+main{width:min(65rem,100% - 2rem);margin:auto;padding:1.55rem 0 3rem}
+a{color:#064e4b;text-underline-offset:.21em}
+header,.buttons,.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.45rem 1rem}
+header{border-bottom:1px solid #6d9796;padding-bottom:1rem}
+h1,h2,p{margin:0}
+header,.sub,footer{font-size:.91rem}
+h1{font-size:clamp(1.75rem,4vw,2.52rem);max-width:22em;text-wrap:balance;line-height:1.26;letter-spacing:-.03em;margin:1.1rem 0 .55rem}
+[dir=rtl] h1{line-height:1.55;letter-spacing:normal}
+h2{font-size:1.14rem}
+.panel{display:grid;grid-template-columns:1fr 1fr;box-shadow:0 .5rem 1.6rem #103e4320;background:white;border-radius:1.25rem;margin:1.15rem 0}
+section{padding:clamp(1rem,3vw,1.8rem);min-width:0}
+.double{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;align-items:end}
+input,select,button{font:inherit;color:inherit;min-height:44px;border:1px solid #568280;background:#f1f8f6;padding:.25rem .55rem;border-radius:.54rem}
+input,select{width:100%;margin-top:.2rem;text-align:center;direction:ltr}
+button{cursor:pointer;background:white}
+button:hover{background:#d9f9ee}
+button:active{background:#b3efdb}
+button[aria-pressed=true]{background:#0b3d42;color:#f4fffd;box-shadow:inset 0 -4px 0 #83dcb9}
+.buttons{justify-content:flex-start;gap:.4rem;margin-top:.85rem}
+label{display:block;font-weight:600;font-size:.88rem;margin-top:.72rem;min-width:0}
+input[aria-invalid=true]{border:2px solid #b0182a}
+:focus-visible{outline:3px solid #ac2760;outline-offset:3px}
+.result{border-radius:1.25rem;background:#0b3d42;color:#f4fffd}
+.result h2,.result strong{color:#b4fae0}
+.result dl{margin:1rem 0}
+.result dd{font-weight:700;margin:0;font-variant-numeric:tabular-nums}
+.result .row{border-top:1px solid #517574;padding:.37rem 0}
+.row.head{border-top:0;font-size:1.3rem}
+.summary{margin-top:1rem;background:#caf4ea;color:#10363a;border-radius:.62rem;padding:.74rem;font-size:1.22rem;font-weight:700}
+.sub{margin-top:.6rem;max-width:50rem}
+.notes{max-width:48rem;margin:auto}
+.notes h2,footer{margin-top:1.6rem}
+.notes p,footer p{margin-block:.65rem}
+footer{padding-top:.6rem;border-top:1px solid #6d9796}
+@media(max-width:800px){.panel{grid-template-columns:1fr}main{width:calc(100% - 1.3rem)}header{display:grid}}
+@media(max-width:385px){.double{grid-template-columns:1fr;gap:0}:root,html[dir=rtl]{font-size:16px}}
+@media print{body,html,.panel,.result{background:white;box-shadow:none}.result,.result h2,.result strong{color:black}.buttons{display:none}.panel{break-inside:avoid}a{color:black}}
+</style></head>
+<body><main><header><b>أحمدرضا صمدي</b><span>تقييم وكيل الذكاء الاصطناعي · ٢٩ ديسمبر ٢٠٢٦</span></header>
+<h1>أي وكيل أقل تكلفة بعد إتمام جميع الطلبات؟</h1><p>فاتورة الوكيل ب أقل بمقدار ٤٨٠ سنتًا. ماذا يحدث عندما يُكمل الفريق الطلبات المتبقية يدويًا؟</p>
+<div class="panel" hidden id="panel"><section><h2>ما الطلبات التي تغيّرت؟</h2><p class="sub">يرفض ب ثلاثة طلبات قبلها أ ويقبل طلبين آخرين. غيّر توزيع الأولويات أو تكلفة الإكمال اليدوي.</p>
+<div class="buttons"><button type="button" id="first">المثال الأول</button><button type="button" id="second">المثال الثاني</button></div>
+<div class="double"><label>كم طلبًا عاجلًا من الثلاثة التي خسرها ب؟<select id="lost" autocomplete="off"><option value="0">٠</option><option value="1" selected>١</option><option value="2">٢</option><option value="3">٣</option></select></label><label>كم طلبًا عاجلًا من الاثنين اللذين كسبهما ب؟<select id="gained" autocomplete="off"><option value="0" selected>٠</option><option value="1">١</option><option value="2">٢</option></select></label></div>
+<div class="double"><label>إكمال طلب عادي واحد<input type="text" inputmode="numeric" autocomplete="off" spellcheck="false" id="routine" value="١٠٠"></label><label>إكمال طلب عاجل واحد<input type="text" inputmode="numeric" autocomplete="off" spellcheck="false" id="urgent" value="٣٠٠"></label></div>
+<p class="sub">التكاليف بالسنت · تبقى القيم في هذه الصفحة ولا تُرسل أو تُحفظ.</p></section>
+<section class="result" id="totals" data-digits="٠١٢٣٤٥٦٧٨٩" data-a="الوكيل أ" data-b="الوكيل ب" data-cheaper="الأقل تكلفة" data-tie="المجموعان متساويان."><h2>المبالغ بالسنت. يشمل المجموع تكلفة إتمام كل الطلبات المتبقية.</h2>
+<div role="status" aria-live="polite" aria-atomic="true">
+<p id="error" hidden>أدخل التكلفتين بالسنت بأعداد صحيحة من ٠ إلى ٩٩٩٩٩٩.</p>
+<div id="computed"><dl><div class="row head"><dt>الوكيل أ</dt><dd id="totalA">٥٤٨٠</dd></div>
+<div class="row"><dt>العاجل المتبقي</dt><dd id="urgentA">٤</dd></div>
+<div class="row"><dt>العادي المتبقي</dt><dd id="routineA">٢٠</dd></div></dl><dl><div class="row head"><dt>الوكيل ب</dt><dd id="totalB">٥٣٠٠</dd></div>
+<div class="row"><dt>العاجل المتبقي</dt><dd id="urgentB">٥</dd></div>
+<div class="row"><dt>العادي المتبقي</dt><dd id="routineB">٢٠</dd></div></dl>
+<p class="summary" id="decision">الأقل تكلفة · الوكيل ب</p>
+<div class="row"><span>الفرق بالسنت</span><b id="gap">١٨٠</b></div></div></div></section></div>
+<div class="notes"><h2>ما الذي يبقى ثابتًا؟</h2><p>يتلقى الوكيلان الطلبات المئة نفسها، منها ٢٠ عاجلة و٨٠ عادية. تبلغ تكلفة المراجعة ٥٠ سنتًا للدقيقة. يسجل أ ١٢٠ محاولة بسعر ٤ سنتات للمحاولة و٣٦ دقيقة للمراجعة. يسجل ب ١٠٠ محاولة بسعر ٦ سنتات للمحاولة و٢٤ دقيقة للمراجعة. تشمل الفاتورتان الإعادات والمراجعة.</p><p>يكمل شخص كل طلب مرفوض مرة واحدة. في هذا المثال تبلغ التكلفة الإضافية ١٠٠ سنت للطلب العادي و٣٠٠ سنت للطلب العاجل. يبدأ العمل الإضافي بعد المراجعة الأصلية.</p>
+<h2>أي صفّين يغيّران النتيجة؟</h2><p>في هذا المثال الافتراضي تبلغ تكلفة النتيجة المقبولة ٢٤ سنتًا مع ب و٣٠ سنتًا مع أ. إذا تبقّت خمسة طلبات عاجلة للإنجاز اليدوي يوفر ب ١٨٠ سنتًا. وعندما يتبقّى ستة، يصبح ب أغلى من أ بمقدار ٢٠ سنتًا. يظل عدد النتائج المقبولة ٧٦ للوكيل أ و٧٥ للوكيل ب.</p><p>قارن بين U15 وR59. في الملف الثاني يترك ب الطلب العاجل U15 للفريق ويقبل الطلب العادي R59 بدلًا منه. لا تتغير نتائج أ. في كل ملف يقبل الوكيلان معًا ٧٣ طلبًا. يرفض ب ثلاثة طلبات قبلها أ ويقبل طلبين رفضهما أ.</p>
+<h2>متى تتساوى التكلفتان؟</h2><p>لكل وكيل، اجمع الفاتورة وتكلفة إكمال الطلبات العاجلة والعادية يدويًا. الوكيل صاحب المجموع الأصغر هو الأقل تكلفة وفق هذه الافتراضات.</p><p>في الملف الثاني يترك ب طلبين عاجلين إضافيين وطلبًا عاديًا أقل من أ. يتيح فرق الفاتورة البالغ ٤٨٠ سنتًا وتوفير ١٠٠ سنت للطلب العادي مبلغ ٥٨٠ سنتًا للطلبين العاجلين. يتساوى المجموعان عند ٢٩٠ سنتًا للطلب العاجل الواحد. عند ٢٨٩ يكون ب أرخص وعند ٢٩١ يكون أ أرخص.</p><p>اطلب من المورّد عدد الطلبات المتبقية حسب الأولوية مع تثبيت الطلبات والموعد النهائي ومعيار القبول. راجع القائمة الأصلية للتأكد من شمول جميع الطلبات. انخفاض التكلفة وحده لا يضمن السلامة أو الوفاء بالموعد.</p><p class="sub">نفترض إتمام كل طلب متبقٍّ بتكلفة ثابتة لكل فئة. لا تشمل المقارنة تكلفة الانتقال أو التأخير أو فروق الجودة بعد الإتمام. تمثّل الصفوف الاثنا عشر التركيبات الممكنة عند خسارة ثلاثة طلبات وكسب طلبين. لم نحدّد احتمالات لحدوثها.</p></div>
+<footer><p>مثال افتراضي أُعدّ بمساعدة الذكاء الاصطناعي من دون مراجعة مستقلة.</p><a href="https://a-samadi.com/ar/tools/">أدوات تقييم الذكاء الاصطناعي ومثال التكلفة الأصلي</a></footer>
+</main><script>(() => {
+  'use strict';
+  const by = id => document.getElementById(id);
+  const data = by('totals').dataset;
+  const local = n => String(n).replace(/[0-9]/g, digit => data.digits[digit]);
+  function read(id) {
+    const field = by(id);
+    const raw = field.value.trim()
+      .replace(/[۰-۹]/g, c => String(c.charCodeAt(0) - 1776))
+      .replace(/[٠-٩]/g, c => String(c.charCodeAt(0) - 1632));
+    const valid = /^(0|[1-9][0-9]{0,5})$/.test(raw);
+    field.setAttribute('aria-invalid', String(!valid));
+    if (valid) field.removeAttribute('aria-describedby');
+    else field.setAttribute('aria-describedby', 'error');
+    return valid ? Number(raw) : null;
+  }
+  function calculate() {
+    const routine = read('routine');
+    const urgent = read('urgent');
+    const invalid = routine === null || urgent === null;
+    for (const [id, lost] of [['first', '1'], ['second', '2']]) {
+      const selected = by('lost').value === lost && by('gained').value === '0' && routine === 100 && urgent === 300;
+      by(id).setAttribute('aria-pressed', String(selected));
+    }
+    by('error').hidden = !invalid;
+    by('computed').hidden = invalid;
+    if (invalid) return;
+    const pending = 4 + Number(by('lost').value) - Number(by('gained').value);
+    const a = 2280 + 4 * urgent + 20 * routine;
+    const b = 1800 + pending * urgent + (25 - pending) * routine;
+    for (const [key, count] of Object.entries({totalA:a, totalB:b, urgentB:pending, routineB:25-pending, gap:Math.abs(a-b)})) {
+      by(key).textContent = local(count);
+    }
+    by('decision').textContent = a === b ? data.tie : data.cheaper + ' · ' + (a < b ? data.a : data.b);
+  }
+  function preset(lost) {
+    by('lost').value = String(lost);
+    by('gained').value = '0';
+    by('routine').value = local(100);
+    by('urgent').value = local(300);
+    calculate();
+  }
+  for (const name of ['routine','urgent','lost','gained']) {
+    by(name).addEventListener('input', calculate);
+    by(name).addEventListener('change', calculate);
+  }
+  by('first').addEventListener('click', () => preset(1));
+  by('second').addEventListener('click', () => preset(2));
+  calculate();
+  by('panel').hidden = false;
+})();
+</script></body></html>

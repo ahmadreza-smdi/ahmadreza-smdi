@@ -4,7 +4,9 @@
 
 I’m a technology entrepreneur based in Dubai. As Co-Founder & CTO at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
 
-- **Buying AI?** [Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate) or [take seven questions to a pilot review](https://a-samadi.com/tools/ai-pilot-checklist/#files).
+[Business AI evaluation tools](https://a-samadi.com/tools/) · [فارسی](https://a-samadi.com/fa/tools/) · [العربية](https://a-samadi.com/ar/tools/)
+
+- **Comparing AI agents?** In my fictional pilot, one agent delivers 75 accepted results at 24 cents each. The other delivers 76 at 30 cents each. [Which agent costs less when people finish the rest?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/switch/README.md) Try the [offline AI agent cost calculator](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/switch/Samadi-AI-Agent-Cost-1.0.zip) with your own manual costs.
 - **Building an AI assistant?** [Check which files lost a source](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md) when search changed. Then [replay 171 replies in Promptfoo](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) without a model key. A check for both amounts disagreed with the warning grade on 34 replies. [Inspect the fictional replies offline](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html). No independent human review.
 - **Writing about business AI?** [Which business AI result should I cite?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) Find the source for 21 questions. In a simulated AI agent evaluation, a tool returned an error during an order change in 236 runs. Of those, 131 still passed. [What would you miss by reviewing only failures?](https://a-samadi.com/studies/ai-time-savings/#tool-errors)
 
@@ -28,6 +30,8 @@ The invoice screen says **Approved · $900**. The payment log shows one instruct
 - **Did the same invoices pass?** In a fictional batch of 100 invoices, two workflows each accept 80 at $0.625 per accepted result. They can still disagree on 40 invoices. [Try the offline example in English, فارسی or العربية](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.2.0/Samadi-Acceptance-Overlap.html) or [check the data and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0).
 
 [Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) with retries and review time, or [compare two offers in Arabic](https://a-samadi.com/ar/tools/compare-ai-offers/).
+
+**Buying AI?** [Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate) or [take seven questions to a pilot review](https://a-samadi.com/tools/ai-pilot-checklist/#files).
 
 I prepared these examples and studies with AI assistance. They include no company results.
 

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "samadi-agent-completion-2026",
+    "type": "software",
+    "title": "Which AI agent costs less once every request is finished?",
+    "author": [
+      {
+        "given": "Ahmadreza",
+        "family": "Samadi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "version": "1.0",
+    "URL": "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/switch/README.md",
+    "note": "Fictional 100-request example with two paired CSVs and offline calculators. AI-assisted. No independent review."
+  }
+]

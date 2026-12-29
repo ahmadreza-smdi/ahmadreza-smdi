@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Nfn4m5SQd7Z4spIz+guY+GhyGG86UkL++OUdtgBqVnY='; style-src 'sha256-MnvykmL++R9sVPfxirFComnTmp9Gpz9yYl253k1RKZY='; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta name="author" content="Ahmadreza Samadi"><title>Which AI agent costs less once every request is finished? | Ahmadreza Samadi</title><style>*{box-sizing:border-box}
+:root{color:#10363a;background:#edf5f5;font:17px/1.53 system-ui,sans-serif}
+html[dir=rtl]{font:18px/1.8 Tahoma,Arial,sans-serif}
+body{margin:0;background:radial-gradient(ellipse at 90% 0%,#b5f2d8,transparent 55%),linear-gradient(#dbeaff,transparent 24rem);overflow-wrap:anywhere}
+main{width:min(65rem,100% - 2rem);margin:auto;padding:1.55rem 0 3rem}
+a{color:#064e4b;text-underline-offset:.21em}
+header,.buttons,.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.45rem 1rem}
+header{border-bottom:1px solid #6d9796;padding-bottom:1rem}
+h1,h2,p{margin:0}
+header,.sub,footer{font-size:.91rem}
+h1{font-size:clamp(1.75rem,4vw,2.52rem);max-width:22em;text-wrap:balance;line-height:1.26;letter-spacing:-.03em;margin:1.1rem 0 .55rem}
+[dir=rtl] h1{line-height:1.55;letter-spacing:normal}
+h2{font-size:1.14rem}
+.panel{display:grid;grid-template-columns:1fr 1fr;box-shadow:0 .5rem 1.6rem #103e4320;background:white;border-radius:1.25rem;margin:1.15rem 0}
+section{padding:clamp(1rem,3vw,1.8rem);min-width:0}
+.double{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;align-items:end}
+input,select,button{font:inherit;color:inherit;min-height:44px;border:1px solid #568280;background:#f1f8f6;padding:.25rem .55rem;border-radius:.54rem}
+input,select{width:100%;margin-top:.2rem;text-align:center;direction:ltr}
+button{cursor:pointer;background:white}
+button:hover{background:#d9f9ee}
+button:active{background:#b3efdb}
+button[aria-pressed=true]{background:#0b3d42;color:#f4fffd;box-shadow:inset 0 -4px 0 #83dcb9}
+.buttons{justify-content:flex-start;gap:.4rem;margin-top:.85rem}
+label{display:block;font-weight:600;font-size:.88rem;margin-top:.72rem;min-width:0}
+input[aria-invalid=true]{border:2px solid #b0182a}
+:focus-visible{outline:3px solid #ac2760;outline-offset:3px}
+.result{border-radius:1.25rem;background:#0b3d42;color:#f4fffd}
+.result h2,.result strong{color:#b4fae0}
+.result dl{margin:1rem 0}
+.result dd{font-weight:700;margin:0;font-variant-numeric:tabular-nums}
+.result .row{border-top:1px solid #517574;padding:.37rem 0}
+.row.head{border-top:0;font-size:1.3rem}
+.summary{margin-top:1rem;background:#caf4ea;color:#10363a;border-radius:.62rem;padding:.74rem;font-size:1.22rem;font-weight:700}
+.sub{margin-top:.6rem;max-width:50rem}
+.notes{max-width:48rem;margin:auto}
+.notes h2,footer{margin-top:1.6rem}
+.notes p,footer p{margin-block:.65rem}
+footer{padding-top:.6rem;border-top:1px solid #6d9796}
+@media(max-width:800px){.panel{grid-template-columns:1fr}main{width:calc(100% - 1.3rem)}header{display:grid}}
+@media(max-width:385px){.double{grid-template-columns:1fr;gap:0}:root,html[dir=rtl]{font-size:16px}}
+@media print{body,html,.panel,.result{background:white;box-shadow:none}.result,.result h2,.result strong{color:black}.buttons{display:none}.panel{break-inside:avoid}a{color:black}}
+</style></head>
+<body><main><header><b>Ahmadreza Samadi</b><span>AI agent evaluation · 29 December 2026</span></header>
+<h1>Which AI agent costs less once every request is finished?</h1><p>The AI bill favours B by 480 cents. What happens when people finish the requests left open?</p>
+<div class="panel" hidden id="panel"><section><h2>Which requests changed?</h2><p class="sub">B drops three requests accepted by A and picks up two others. Change the priority mix or the manual costs below.</p>
+<div class="buttons"><button type="button" id="first">Example 1</button><button type="button" id="second">Example 2</button></div>
+<div class="double"><label>Urgent among the three lost<select id="lost" autocomplete="off"><option value="0">0</option><option value="1" selected>1</option><option value="2">2</option><option value="3">3</option></select></label><label>Urgent among the two gained<select id="gained" autocomplete="off"><option value="0" selected>0</option><option value="1">1</option><option value="2">2</option></select></label></div>
+<div class="double"><label>Finish one routine request<input type="text" inputmode="numeric" autocomplete="off" spellcheck="false" id="routine" value="100"></label><label>Finish one urgent request<input type="text" inputmode="numeric" autocomplete="off" spellcheck="false" id="urgent" value="300"></label></div>
+<p class="sub">Costs in cents · The values stay in this file. Nothing is sent or saved.</p></section>
+<section class="result" id="totals" data-digits="0123456789" data-a="Offer A" data-b="Offer B" data-cheaper="Lower total" data-tie="Both totals are equal."><h2>Money in cents. Total includes finishing all open requests.</h2>
+<div role="status" aria-live="polite" aria-atomic="true">
+<p id="error" hidden>Use whole cents from 0 to 999999 for both costs.</p>
+<div id="computed"><dl><div class="row head"><dt>Offer A</dt><dd id="totalA">5480</dd></div>
+<div class="row"><dt>Urgent left</dt><dd id="urgentA">4</dd></div>
+<div class="row"><dt>Routine left</dt><dd id="routineA">20</dd></div></dl><dl><div class="row head"><dt>Offer B</dt><dd id="totalB">5300</dd></div>
+<div class="row"><dt>Urgent left</dt><dd id="urgentB">5</dd></div>
+<div class="row"><dt>Routine left</dt><dd id="routineB">20</dd></div></dl>
+<p class="summary" id="decision">Lower total · Offer B</p>
+<div class="row"><span>Difference in cents</span><b id="gap">180</b></div></div></div></section></div>
+<div class="notes"><h2>What stays fixed?</h2><p>Both agents handle the same 100 requests, 20 urgent and 80 routine. Review costs 50 cents a minute. A makes 120 attempts at 4 cents each plus 36 minutes of review. B makes 100 attempts at 6 cents plus 24 minutes. The resulting bills already include retries and review.</p><p>A person finishes each rejected request once. In the example, this costs an extra 100 cents for a routine request and 300 for an urgent one. The additional work starts after the original review.</p>
+<h2>Which two rows change the answer?</h2><p>In this fictional pilot, B costs 24 cents per accepted result and A costs 30. B saves $1.80 when five urgent requests need manual work. With six urgent requests left, B costs 20 cents more than A. The acceptance counts stay at 76 for A and 75 for B.</p><p>Compare U15 and R59. In the second file B leaves U15 for a person and accepts R59 instead. A stays unchanged. In each file the agents agree on 73 acceptances. B loses three cases that A accepted and gains two that A rejected.</p>
+<h2>How to check the break-even point</h2><p>For each offer, add the bill, the cost of finishing urgent requests and the cost of finishing routine requests. The smaller total costs less under these assumptions.</p><p>In the second file B leaves two more urgent requests and one fewer routine request than A. The 480-cent saving plus the 100 cents saved on routine work covers 580 cents for the two extra urgent requests. At 290 cents each the offers tie. At 289 B costs less. At 291 A costs less.</p><p>Ask the supplier for the number of open cases by priority, using the same requests, cutoff and acceptance rule. The original task list is needed to verify coverage. A lower total does not settle a safety or deadline requirement.</p><p class="sub">This example assumes all remaining tasks are finished, each at a fixed cost by priority. It omits migration costs, delay and any quality difference after completion. The twelve rows are feasible count combinations with three losses and two gains. They have no assigned probabilities.</p></div>
+<footer><p>Fictional example with AI assistance. No independent review.</p><a href="https://a-samadi.com/tools/">AI evaluation tools and the original cost example</a></footer>
+</main><script>(() => {
+  'use strict';
+  const by = id => document.getElementById(id);
+  const data = by('totals').dataset;
+  const local = n => String(n).replace(/[0-9]/g, digit => data.digits[digit]);
+  function read(id) {
+    const field = by(id);
+    const raw = field.value.trim()
+      .replace(/[۰-۹]/g, c => String(c.charCodeAt(0) - 1776))
+      .replace(/[٠-٩]/g, c => String(c.charCodeAt(0) - 1632));
+    const valid = /^(0|[1-9][0-9]{0,5})$/.test(raw);
+    field.setAttribute('aria-invalid', String(!valid));
+    if (valid) field.removeAttribute('aria-describedby');
+    else field.setAttribute('aria-describedby', 'error');
+    return valid ? Number(raw) : null;
+  }
+  function calculate() {
+    const routine = read('routine');
+    const urgent = read('urgent');
+    const invalid = routine === null || urgent === null;
+    for (const [id, lost] of [['first', '1'], ['second', '2']]) {
+      const selected = by('lost').value === lost && by('gained').value === '0' && routine === 100 && urgent === 300;
+      by(id).setAttribute('aria-pressed', String(selected));
+    }
+    by('error').hidden = !invalid;
+    by('computed').hidden = invalid;
+    if (invalid) return;
+    const pending = 4 + Number(by('lost').value) - Number(by('gained').value);
+    const a = 2280 + 4 * urgent + 20 * routine;
+    const b = 1800 + pending * urgent + (25 - pending) * routine;
+    for (const [key, count] of Object.entries({totalA:a, totalB:b, urgentB:pending, routineB:25-pending, gap:Math.abs(a-b)})) {
+      by(key).textContent = local(count);
+    }
+    by('decision').textContent = a === b ? data.tie : data.cheaper + ' · ' + (a < b ? data.a : data.b);
+  }
+  function preset(lost) {
+    by('lost').value = String(lost);
+    by('gained').value = '0';
+    by('routine').value = local(100);
+    by('urgent').value = local(300);
+    calculate();
+  }
+  for (const name of ['routine','urgent','lost','gained']) {
+    by(name).addEventListener('input', calculate);
+    by(name).addEventListener('change', calculate);
+  }
+  by('first').addEventListener('click', () => preset(1));
+  by('second').addEventListener('click', () => preset(2));
+  calculate();
+  by('panel').hidden = false;
+})();
+</script></body></html>
