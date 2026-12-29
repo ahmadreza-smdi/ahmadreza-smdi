@@ -4,7 +4,9 @@
 
 I’m a technology entrepreneur based in Dubai. As Co-Founder & CTO at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
 
-[Business AI evaluation data](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) · Find a column in 40 CSV files from 18 studies. In a fictional booking test, swapping two rule labels keeps all 560 replies and all 280 pass or fail decisions intact, yet the report shows the wrong saved bookings in 72 runs. [فارسی](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) · [العربية](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md)
+- **Buying AI?** [Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate) or [take seven questions to a pilot review](https://a-samadi.com/tools/ai-pilot-checklist/#files).
+- **Building an AI assistant?** [Replay 171 document replies in Promptfoo](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) without a model key. A check for both dollar amounts disagreed with the original warning grades on 34 replies. [Inspect the fictional cases offline](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html). The grades had no independent human review.
+- **Writing about business AI?** [Which business AI result should I cite?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) Find the exact source for 15 questions, from missed document errors to the cost of a retry.
 
 ## Did the AI wait for approval?
 
@@ -17,19 +19,7 @@ The invoice screen says **Approved · $900**. The payment log shows one instruct
 - **Support routing** · [Can 90.0% miss a 90% target?](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target) A classifier matched 2,040 of 2,267 labels. It needed 2,041.
 - **Property photos** · [How did 2/4 become 4/4?](https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md) The same four files scored perfectly when the reference list was copied from the delivery.
 
-[Which business AI result should I cite?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) Find the exact source for 15 questions, from missed document errors to the cost of a retry.
-
-[Business AI reference library](https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai) · [Search 24 works offline and export references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip)
-
-Already imported the 24 references? Choose **one file in the same language** from the [updated website ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip). Use `after-34` for seven additions. If you also imported all six from the [earlier ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip), use `after-52` for just the [document AI accuracy study](https://a-samadi.com/studies/ai-document-accuracy/). [Import guide](https://a-samadi.com/press.html#study-references)
-
-**Follow my business AI research** · [English](https://a-samadi.com/studies/business-ai/feed.xml) · [فارسی](https://a-samadi.com/fa/studies/business-ai/feed.xml) · [العربية](https://a-samadi.com/ar/studies/business-ai/feed.xml)
-
-Copy one feed link into your reader, or [save the four-feed list (OPML)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/Ahmadreza-Samadi.opml) and import it to include all three languages and my English articles.
-
 ## Selected work
-
-[Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate).
 
 - **Did the assistant see the instruction?** [Eight fictional jobs](https://a-samadi.com/studies/ai-instruction-test/) show how a score can reward guessing.
 - **Which searches got worse?** In my [multilingual search test](https://github.com/ahmadreza-smdi/multilingual-search-evaluation), scores rose in English, Persian and Arabic while a question about a card stuck in an ATM went to the cash page. [Try the fictional example offline](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/v1.0.0/Samadi-Search-Review.html). [How many rows should you request when search scores tie?](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#export)
@@ -40,6 +30,18 @@ Copy one feed link into your reader, or [save the four-feed list (OPML)](https:/
 [Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) with retries and review time, or [compare two offers in Arabic](https://a-samadi.com/ar/tools/compare-ai-offers/).
 
 I prepared these examples and studies with AI assistance. They include no company results.
+
+## Research data and references
+
+[Business AI evaluation data](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) · Find a column in 40 CSV files from 18 studies. In a fictional booking test, swapping two rule labels keeps all 560 replies and all 280 pass or fail decisions intact, yet the report shows the wrong saved bookings in 72 runs. [فارسی](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) · [العربية](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md)
+
+[Business AI reference library](https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai) · [Search 24 works offline and export references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip)
+
+Already imported the 24 references? Choose **one file in the same language** from the [updated website ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip). Use `after-34` for seven additions. If you also imported all six from the [earlier ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip), use `after-52` for just the [document AI accuracy study](https://a-samadi.com/studies/ai-document-accuracy/). [Import guide](https://a-samadi.com/press.html#study-references)
+
+**Follow my business AI research** · [English](https://a-samadi.com/studies/business-ai/feed.xml) · [فارسی](https://a-samadi.com/fa/studies/business-ai/feed.xml) · [العربية](https://a-samadi.com/ar/studies/business-ai/feed.xml)
+
+Copy one feed link into your reader, or [save the four-feed list (OPML)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/Ahmadreza-Samadi.opml) and import it to include all three languages and my English articles.
 
 ## Does the photo show the right house?
 
