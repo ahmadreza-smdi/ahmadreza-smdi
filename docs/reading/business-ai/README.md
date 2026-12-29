@@ -4,6 +4,8 @@
 
 The library covers 24 works by Ahmadreza Samadi. Its 46 records include translations and a separate software citation. The three industry briefs share one Eurostat survey. The two photo tests come from the same project. Prepared with AI assistance.
 
+[Find the exact version behind 15 more business AI results](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) · RIS · BibTeX · CSL-JSON
+
 [Download the offline library](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip), extract it and open `Start.html`. Paste a citation or search for a question.
 
 ## Choose one file for 24 works

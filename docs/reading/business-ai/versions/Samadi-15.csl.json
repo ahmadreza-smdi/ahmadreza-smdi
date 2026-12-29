@@ -1,0 +1,332 @@
+[
+  {
+    "id": "Samadi2026Scores",
+    "type": "software",
+    "title": "Document AI accuracy vs full credit on 72 files",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
+    "note": "Version 1.0.0. document-scores-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/991d8b4b14545291ae92b1b9dbd520b7e35a8f8e/document-scores/README.md"
+  },
+  {
+    "id": "Samadi2026Fallback",
+    "type": "software",
+    "title": "When a document AI fallback misses an extraction error",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-fallback-v1.0.0",
+    "note": "Version 1.0.0. document-fallback-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/6daeca0dbd5ba57c155eece890c5f50a69aefc89/document-fallback/README.md"
+  },
+  {
+    "id": "Samadi2026Overlap",
+    "type": "software",
+    "title": "AI workflow cost ledger",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "0.2.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0",
+    "note": "Version 0.2.0. v0.2.0. https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/b06230c2d9cc61a712d54ebf2d77b85e3eb168ef/examples/overlap/README.md"
+  },
+  {
+    "id": "Samadi2026Vendors",
+    "type": "software",
+    "title": "Twelve decisions. An AI vendor evaluation scorecard",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/vendor-scorecard-v1.0.0",
+    "note": "Version 1.0.0. vendor-scorecard-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/f1d0ed00c41568b16d38f79e0c7f5bc837001383/vendors/README.md"
+  },
+  {
+    "id": "Samadi2026Finish",
+    "type": "software",
+    "title": "AI workflow cost calculator for unfinished cases",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/completion-cost-v1.0.0",
+    "note": "Version 1.0.0. completion-cost-v1.0.0. https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/d0755d11302e46ef74ca8b9705e2ec1e3157f043/examples/completion/README.md"
+  },
+  {
+    "id": "Samadi2026Pending",
+    "type": "software",
+    "title": "AI support cost per resolved ticket with follow-up pending",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/resolution-cost-v1.0.0",
+    "note": "Version 1.0.0. resolution-cost-v1.0.0. https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/3a35662475196305d712bfe418c3e300bde822e5/examples/resolution/README.md"
+  },
+  {
+    "id": "Samadi2026Retry",
+    "type": "software",
+    "title": "AI agent retry cost calculator · When does a second attempt pay?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/retry-cost-v1.0.0",
+    "note": "Version 1.0.0. retry-cost-v1.0.0. https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/dd9754f59516a084d2d27d3eec8e9c2a2f0afe65/examples/retry-cost/README.md"
+  },
+  {
+    "id": "Samadi2026PhotoOrder",
+    "type": "software",
+    "title": "How to retest property photo matching when a shortcut can score 8 out of 8",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0",
+    "note": "Version 1.0.0. photo-retest-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/731d6092fbe51804183e6d76f2674ddc97678a90/property/order/README.md"
+  },
+  {
+    "id": "Samadi2026PropertyID",
+    "type": "software",
+    "title": "Does the right property reach the ID check?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
+    "note": "Version 1.0. property-search-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/3dbddf06dd332d6aa77acbc9a36907a5eeec6379/property/shortlist/README.md"
+  },
+  {
+    "id": "Samadi2026Judgments",
+    "type": "software",
+    "title": "Which AI search results need a review?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/review-judgments-v1.0.0",
+    "note": "Version 1.0.0. review-judgments-v1.0.0. https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/5b367b0c79cd701d4235d31d76b1ae823fe8a89d/judgments/README.md"
+  },
+  {
+    "id": "Samadi2026Ties",
+    "type": "software",
+    "title": "Can rounded search scores change which answer appears?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/ranking-ties-v1.0.0",
+    "note": "Version 1.0.0. ranking-ties-v1.0.0. https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/53cbe26a219f1de8e935ff3e3ba5afeead9a499c/ranking-ties/README.md"
+  },
+  {
+    "id": "Samadi2026Repair",
+    "type": "software",
+    "title": "Can a search repair pass while the original error stays open?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/search-repair-v1.0.0",
+    "note": "Version 1.0.0. search-repair-v1.0.0. https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/a1401a1f925080904dd6e63408d4aef6127117ff/REPAIR.md"
+  },
+  {
+    "id": "Samadi2026Spend",
+    "type": "software",
+    "title": "Does customer spending improve repeat purchase prediction?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/repeat-purchase-v1.0.0",
+    "note": "Version 1.0.0. repeat-purchase-v1.0.0. https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/README.md"
+  },
+  {
+    "id": "Samadi2026Barriers",
+    "type": "dataset",
+    "title": "AI adoption barriers in Europe. Was cost the only reason?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/tag/barriers-v1.0.0",
+    "note": "Version 1.0.0. barriers-v1.0.0. https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/0965fca7e523022a889fbd01491f538fa49b3596/barriers/README.md"
+  },
+  {
+    "id": "Samadi2026Sources",
+    "type": "dataset",
+    "title": "Do two citations give you two independent sources?",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/source-check-v1.0.0",
+    "note": "Version 1.0.0. source-check-v1.0.0. https://github.com/ahmadreza-smdi/ai-citation-stability/blob/4c7ab9fcbb9f37c1a8de65bcdf5106520b4469f6/source-check/README.md"
+  }
+]

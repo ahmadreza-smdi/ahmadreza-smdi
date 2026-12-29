@@ -4,6 +4,8 @@
 
 این کتابخانه ۲۴ اثر احمدرضا صمدی را در ۴۶ مدخل فهرست می‌کند. ترجمه‌ها و یک مدخل جدا برای نرم‌افزار هم در این شمار آمده‌اند. هر سه گزارش بخشی از یک پیمایش یورواستات استفاده می‌کنند. دو آزمون عکس هم به یک پروژه تعلق دارند. تهیه‌شده با کمک هوش مصنوعی.
 
+[نسخهٔ دقیق منابع ۱۵ نتیجهٔ دیگر را پیدا کنید](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.fa.md) · RIS · BibTeX · CSL-JSON
+
 [کتابخانهٔ آفلاین را دریافت کنید](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip). پس از استخراج، `Start.html` را باز کنید و مشخصات منبع یا پرسشتان را وارد کنید.
 
 ## ۲۴ اثر در یک فایل

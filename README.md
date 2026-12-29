@@ -15,6 +15,8 @@ The invoice screen says **Approved · $900**. The payment log shows one instruct
 - **Support routing** · [Can 90.0% miss a 90% target?](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target) A classifier matched 2,040 of 2,267 labels. It needed 2,041.
 - **Property photos** · [How did 2/4 become 4/4?](https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md) The same four files scored perfectly when the reference list was copied from the delivery.
 
+[Which business AI result should I cite?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) Find the exact source for 15 questions, from missed document errors to the cost of a retry.
+
 [Business AI reference library](https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai) · [Search 24 works offline and export references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip)
 
 Already imported the 24 references? Choose **one file in the same language** from the [updated website ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip). Use `after-34` for seven additions. If you also imported all six from the [earlier ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip), use `after-52` for just the [document AI accuracy study](https://a-samadi.com/studies/ai-document-accuracy/). [Import guide](https://a-samadi.com/press.html#study-references)

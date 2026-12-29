@@ -4,6 +4,8 @@
 
 تضمّ المكتبة ٢٤ عملًا لأحمدرضا صمدي في ٤٦ مرجعًا، بما فيها الترجمات ومرجع مستقل للبرنامج. تعتمد تقارير القطاعات الثلاثة على مسح واحد ليوروستات، وينتمي اختبارا الصور إلى مشروع واحد. أُعدّت المادة بمساعدة الذكاء الاصطناعي.
 
+[اعثر على الإصدار المحدّد لكل نتيجة من ١٥ نتيجة إضافية](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.ar.md) · RIS · BibTeX · CSL-JSON
+
 [نزّل المكتبة](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip) وفكّ الضغط وافتح `Start.html` للصق مرجع أو البحث بسؤال.
 
 ## ملف واحد يضم ٢٤ عملًا
