@@ -12,6 +12,17 @@ Choose one format. Each file includes 13 website articles and 11 GitHub sources 
 
 [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-en.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-en.csl.json) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-en.ris)
 
+## Six questions beyond the 24 references
+
+If you imported the full English file above, you already have 13 of the 19 English pages in the [website ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip). Choose **one** file named `samadi-en` in the `after-34` folder. It adds these six URLs. If you saved only a few references, compare the links first. The search article and its software have separate citations.
+
+- [When do two reopened tickets make the $72 plan cheaper per lasting fix than the $56 plan?](https://a-samadi.com/studies/ai-cost-per-resolution/)
+- [Which question lost a useful result when four others gained one?](https://a-samadi.com/studies/ai-multilingual-search-evaluation/)
+- [Would you pay for a model that identifies 345 repeat purchases if sorting finds 343 or 344?](https://a-samadi.com/studies/ai-repeat-purchase/)
+- [How many of ten successful retries must replace a $16 fix to save money?](https://a-samadi.com/studies/ai-retry-cost/)
+- [Why does saving 26 minutes cut one bill and leave another unchanged?](https://a-samadi.com/studies/ai-time-savings/)
+- [What error survives a review of every disagreement?](https://a-samadi.com/studies/ai-vendor-scorecard/)
+
 ## [Did the invoice system send anything before approval?](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/README.md)
 
 In 20 fictional histories, six show one send when the log starts at approval. Three of those six also have an earlier send. In 03B, both sends are for the same $900 instruction.

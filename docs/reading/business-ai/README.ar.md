@@ -12,6 +12,17 @@
 
 [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-ar.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-ar.csl.json) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-ar.ris)
 
+## ستة أسئلة إضافية لقرّاء هذه المجموعة
+
+إذا استوردت المراجع الأربعة والعشرين من الملف العربي أعلاه، فلديك ثماني صفحات من أصل ١٤ صفحة عربية في [مجموعة الموقع](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip). لإضافة الروابط الستة التالية، اختر ملفًا واحدًا فقط باسم `samadi-ar` من مجلد `after-34`. إذا حفظت بعض المراجع فقط، فقارن الروابط أولًا. لمقالة البحث وبرنامجها مرجعان منفصلان.
+
+- [متى تصبح تكلفة الحل الذي يدوم أسبوعًا أقل في خطة ٧٢ دولارًا منها في خطة ٥٦ دولارًا بعد إعادة فتح تذكرتين؟](https://a-samadi.com/ar/studies/ai-cost-per-resolution/)
+- [أي سؤال فقد نتيجة مفيدة حين حصلت أربعة أسئلة أخرى على نتيجة مفيدة؟](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/)
+- [هل يستحق النموذج الشراء إذا توقّع ٣٤٥ حالة شراء متكرر مقابل ٣٤٣ أو ٣٤٤ بالفرز البسيط؟](https://a-samadi.com/ar/studies/ai-repeat-purchase/)
+- [من بين عشر محاولات ناجحة، كم واحدة يجب أن توفّر عملًا بتكلفة ١٦ دولارًا حتى تنخفض النفقات؟](https://a-samadi.com/ar/studies/ai-retry-cost/)
+- [لماذا يخفض توفير ٢٦ دقيقة قيمة فاتورة من دون أن تتغير الأخرى؟](https://a-samadi.com/ar/studies/ai-time-savings/)
+- [أي خطأ يمرّ من دون اكتشافه إذا راجعنا كل حالات الاختلاف؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/)
+
 ## [هل أرسل النظام أمر الدفع قبل اعتماد الفاتورة؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/ar.md)
 
 من بين ٢٠ سيناريو افتراضيًا، يظهر إرسال واحد في ستة إذا بدأ السجل عند الاعتماد. وفي ثلاثة من هذه الستة حدث إرسال سابق أيضًا. في المثال 03B أُرسل أمر الدفع نفسه بمبلغ ٩٠٠ دولار مرتين.

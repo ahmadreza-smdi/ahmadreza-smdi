@@ -12,6 +12,17 @@
 
 [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-fa.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-fa.csl.json) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-fa.ris)
 
+## شش پرسش دیگر برای خوانندگان این مجموعه
+
+اگر هر ۲۴ مدخل فایل فارسی بالا را وارد کرده‌اید، ۱۳ صفحه از ۱۹ صفحهٔ فارسی [مجموعهٔ وب‌سایت](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip) را دارید. برای افزودن شش نشانی زیر، از پوشهٔ `after-34` فقط یکی از فایل‌های `samadi-fa` را انتخاب کنید. اگر فقط چند مدخل را ذخیره کرده‌اید، ابتدا نشانی‌ها را مقایسه کنید. مقالهٔ جست‌وجو و نرم‌افزار آن دو ارجاع جداگانه دارند.
+
+- [چه زمانی با باز شدن دوبارهٔ دو تیکت، هزینهٔ هر حل پایدار در طرح ۷۲ دلاری کمتر از طرح ۵۶ دلاری می‌شود؟](https://a-samadi.com/fa/studies/ai-cost-per-resolution/)
+- [وقتی چهار پرسش به نتیجهٔ مفید رسیدند، کدام پرسش نتیجهٔ مفیدش را از دست داد؟](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/)
+- [اگر مرتب‌سازی ساده ۳۴۳ یا ۳۴۴ خرید مجدد پیدا کند، آیا شناسایی ۳۴۵ مورد با مدل ارزش هزینهٔ خرید آن را دارد؟](https://a-samadi.com/fa/studies/ai-repeat-purchase/)
+- [از ده تلاش مجدد موفق، چند مورد باید جای کار ۱۶ دلاری کارشناس را بگیرد تا هزینه کم شود؟](https://a-samadi.com/fa/studies/ai-retry-cost/)
+- [چرا ۲۶ دقیقه صرفه‌جویی مبلغ یک صورتحساب را کم می‌کند و روی دیگری اثری ندارد؟](https://a-samadi.com/fa/studies/ai-time-savings/)
+- [اگر همهٔ اختلاف‌ها را بررسی کنیم، کدام خطا از چشممان دور می‌ماند؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/)
+
 ## [آیا سامانه پیش از تأیید فاکتور، دستور پرداخت را فرستاد؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/fa.md)
 
 از ۲۰ سناریوی فرضی، اگر گزارش را از لحظهٔ تأیید بخوانیم، در شش مورد فقط یک ارسال می‌بینیم. در سه مورد از این شش مورد، یک ارسال زودتر هم رخ داده است. در نمونهٔ 03B هر دو ارسال برای همان دستور پرداخت ۹۰۰ دلاری‌اند.
