@@ -12,9 +12,16 @@ Choose one format. Each file includes 13 website articles and 11 GitHub sources 
 
 [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-en.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-en.csl.json) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-en.ris)
 
-## Six questions beyond the 24 references
+## Seven questions beyond the 24 references
 
-If you imported the full English file above, you already have 13 of the 19 English pages in the [website ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip). Choose **one** file named `samadi-en` in the `after-34` folder. It adds these six URLs. If you saved only a few references, compare the links first. The search article and its software have separate citations.
+The full English file above already includes 13 of the 20 English pages in the [updated website ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip). Choose **one** file named `samadi-en` in your preferred format.
+
+- **Imported the 24 references only?** Use `after-34` to add all seven pages below.
+- **Also imported all six additions from the [earlier ZIP](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip)?** Use `after-52` to add just the document AI study.
+
+If you imported only some references, compare URLs before adding anything. The search article and its software have separate citations.
+
+### Questions and sources
 
 - [When do two reopened tickets make the $72 plan cheaper per lasting fix than the $56 plan?](https://a-samadi.com/studies/ai-cost-per-resolution/)
 - [Which question lost a useful result when four others gained one?](https://a-samadi.com/studies/ai-multilingual-search-evaluation/)
@@ -22,6 +29,7 @@ If you imported the full English file above, you already have 13 of the 19 Engli
 - [How many of ten successful retries must replace a $16 fix to save money?](https://a-samadi.com/studies/ai-retry-cost/)
 - [Why does saving 26 minutes cut one bill and leave another unchanged?](https://a-samadi.com/studies/ai-time-savings/)
 - [What error survives a review of every disagreement?](https://a-samadi.com/studies/ai-vendor-scorecard/)
+- [If the average score was 97.02%, why did only 62 of 72 documents reach 95%?](https://a-samadi.com/studies/ai-document-accuracy/)
 
 ## [Did the invoice system send anything before approval?](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/README.md)
 

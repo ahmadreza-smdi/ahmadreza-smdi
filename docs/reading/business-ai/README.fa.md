@@ -12,9 +12,16 @@
 
 [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-fa.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-fa.csl.json) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-fa.ris)
 
-## شش پرسش دیگر برای خوانندگان این مجموعه
+## هفت پرسش دیگر برای خوانندگان این مجموعه
 
-اگر هر ۲۴ مدخل فایل فارسی بالا را وارد کرده‌اید، ۱۳ صفحه از ۱۹ صفحهٔ فارسی [مجموعهٔ وب‌سایت](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip) را دارید. برای افزودن شش نشانی زیر، از پوشهٔ `after-34` فقط یکی از فایل‌های `samadi-fa` را انتخاب کنید. اگر فقط چند مدخل را ذخیره کرده‌اید، ابتدا نشانی‌ها را مقایسه کنید. مقالهٔ جست‌وجو و نرم‌افزار آن دو ارجاع جداگانه دارند.
+فایل کامل فارسی بالا ۱۳ صفحه از ۲۰ صفحهٔ فارسی [مجموعهٔ تازهٔ وب‌سایت](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip) را در بر دارد. فقط **یک فایل** با نام `samadi-fa` و قالب دلخواهتان انتخاب کنید.
+
+- **فقط ۲۴ مرجع را وارد کرده‌اید؟** برای افزودن هر هفت صفحهٔ زیر از پوشهٔ `after-34` استفاده کنید.
+- **هر شش صفحهٔ افزوده‌شده در [مجموعهٔ قبلی](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip) را هم وارد کرده‌اید؟** از پوشهٔ `after-52` فقط مطالعهٔ هوش مصنوعی در پردازش اسناد را اضافه کنید.
+
+اگر فقط بعضی از مراجع را وارد کرده‌اید، ابتدا نشانی‌ها را مقایسه کنید. مقالهٔ جست‌وجو و نرم‌افزار آن دو ارجاع جداگانه دارند.
+
+### پرسش‌ها و منابع
 
 - [چه زمانی با باز شدن دوبارهٔ دو تیکت، هزینهٔ هر حل پایدار در طرح ۷۲ دلاری کمتر از طرح ۵۶ دلاری می‌شود؟](https://a-samadi.com/fa/studies/ai-cost-per-resolution/)
 - [وقتی چهار پرسش به نتیجهٔ مفید رسیدند، کدام پرسش نتیجهٔ مفیدش را از دست داد؟](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/)
@@ -22,6 +29,7 @@
 - [از ده تلاش مجدد موفق، چند مورد باید جای کار ۱۶ دلاری کارشناس را بگیرد تا هزینه کم شود؟](https://a-samadi.com/fa/studies/ai-retry-cost/)
 - [چرا ۲۶ دقیقه صرفه‌جویی مبلغ یک صورتحساب را کم می‌کند و روی دیگری اثری ندارد؟](https://a-samadi.com/fa/studies/ai-time-savings/)
 - [اگر همهٔ اختلاف‌ها را بررسی کنیم، کدام خطا از چشممان دور می‌ماند؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/)
+- [با میانگین امتیاز ۹۷٫۰۲ درصد، چرا فقط ۶۲ سند از ۷۲ سند به امتیاز ۹۵ درصد رسیدند؟](https://a-samadi.com/fa/studies/ai-document-accuracy/)
 
 ## [آیا سامانه پیش از تأیید فاکتور، دستور پرداخت را فرستاد؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/fa.md)
 

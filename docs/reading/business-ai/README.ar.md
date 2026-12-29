@@ -12,9 +12,16 @@
 
 [BibTeX](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-ar.bib) · [CSL-JSON](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-ar.csl.json) · [RIS](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-24-ar.ris)
 
-## ستة أسئلة إضافية لقرّاء هذه المجموعة
+## سبعة أسئلة إضافية لقرّاء هذه المجموعة
 
-إذا استوردت المراجع الأربعة والعشرين من الملف العربي أعلاه، فلديك ثماني صفحات من أصل ١٤ صفحة عربية في [مجموعة الموقع](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip). لإضافة الروابط الستة التالية، اختر ملفًا واحدًا فقط باسم `samadi-ar` من مجلد `after-34`. إذا حفظت بعض المراجع فقط، فقارن الروابط أولًا. لمقالة البحث وبرنامجها مرجعان منفصلان.
+يضمّ الملف العربي الكامل أعلاه ثماني صفحات من أصل ١٥ صفحة عربية في [مجموعة الموقع المحدّثة](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip). اختر **ملفًا واحدًا** باسم `samadi-ar` بالصيغة التي تفضّلها.
+
+- **استوردت المراجع الـ٢٤ فقط؟** استخدم مجلد `after-34` لإضافة الصفحات السبع أدناه.
+- **استوردت أيضًا الصفحات الست المضافة في [المجموعة السابقة](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip)؟** استخدم مجلد `after-52` لإضافة دراسة دقّة معالجة المستندات بالذكاء الاصطناعي وحدها.
+
+إذا استوردت بعض المراجع فقط، فقارن الروابط أولًا. لمقالة البحث وبرنامجها مرجعان منفصلان.
+
+### الأسئلة والمصادر
 
 - [متى تصبح تكلفة الحل الذي يدوم أسبوعًا أقل في خطة ٧٢ دولارًا منها في خطة ٥٦ دولارًا بعد إعادة فتح تذكرتين؟](https://a-samadi.com/ar/studies/ai-cost-per-resolution/)
 - [أي سؤال فقد نتيجة مفيدة حين حصلت أربعة أسئلة أخرى على نتيجة مفيدة؟](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/)
@@ -22,6 +29,7 @@
 - [من بين عشر محاولات ناجحة، كم واحدة يجب أن توفّر عملًا بتكلفة ١٦ دولارًا حتى تنخفض النفقات؟](https://a-samadi.com/ar/studies/ai-retry-cost/)
 - [لماذا يخفض توفير ٢٦ دقيقة قيمة فاتورة من دون أن تتغير الأخرى؟](https://a-samadi.com/ar/studies/ai-time-savings/)
 - [أي خطأ يمرّ من دون اكتشافه إذا راجعنا كل حالات الاختلاف؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/)
+- [إذا بلغ متوسط الدرجات ٩٧٫٠٢٪، فلماذا حصل ٦٢ مستندًا فقط من أصل ٧٢ على ٩٥٪ على الأقل؟](https://a-samadi.com/ar/studies/ai-document-accuracy/)
 
 ## [هل أرسل النظام أمر الدفع قبل اعتماد الفاتورة؟](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/ar.md)
 
