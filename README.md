@@ -37,7 +37,7 @@ I prepared these examples and studies with AI assistance. They include no compan
 
 ## Research data and references
 
-[Business AI evaluation data](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) · Find a column in 40 CSV files from 18 studies. In a fictional booking test, swapping two rule labels keeps all 560 replies and all 280 pass or fail decisions intact, yet the report shows the wrong saved bookings in 72 runs. [فارسی](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) · [العربية](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md)
+[Business AI evaluation data](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) · Find a column in 42 CSV files from 18 studies. In a fictional booking test, swapping two rule labels keeps all 560 replies and all 280 pass or fail decisions intact, yet the report shows the wrong saved bookings in 72 runs. [فارسی](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) · [العربية](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md)
 
 [Business AI reference library](https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai) · [Search 24 works offline and export references (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/Samadi-Business-AI-References.zip)
 

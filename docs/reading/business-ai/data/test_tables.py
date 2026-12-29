@@ -15,10 +15,41 @@ class TableTest(unittest.TestCase):
         cls.resources = app.load()
         cls.results, cls.steps = app.booking_inputs(cls.resources)
 
+    def test_reference_for_every_table(self):
+        for item in self.resources:
+            for lang in ('en', 'fa', 'ar'):
+                text = app.citation(item, lang)
+                self.assertIn(item['path'], text.splitlines())
+                self.assertTrue(text.endswith(item['hash']))
+                prefix = 'https://a-samadi.com/' + ('' if lang == 'en' else lang + '/') + 'studies/'
+                selected = [s for s in item['sources'] if s['path'].startswith(prefix)]
+                for source in selected or app.references(item, lang):
+                    self.assertIn(source, item['sources'])
+                    self.assertIn(source['path'], text.splitlines())
+                    self.assertIn('Ahmadreza Samadi · ' + source['title'], text.splitlines())
+
+    def test_two_simulations_have_different_units(self):
+        lookup, = app.find(self.resources, 'seconds_saved_vs_direct')
+        bill, = app.find(self.resources, 'review-minutes.csv')
+        self.assertEqual((lookup['recordCount'], bill['recordCount']), (44, 44))
+        self.assertIn('saved_usd', [f['name'] for f in bill['schema']['fields']])
+        for lang in ('fa', 'ar', 'en'):
+            self.assertNotEqual(lookup['rowMeaning'][lang], bill['rowMeaning'][lang])
+            self.assertNotEqual(app.citation(lookup, lang), app.citation(bill, lang))
+
+    def test_localized_source_fallback(self):
+        item, = app.find(self.resources, 'answers-fa.csv')
+        self.assertIn('/fa/studies/', app.citation(item, 'ar'))
+        self.assertEqual(len(app.references(item, 'en')), 1)
+        with self.assertRaises(ValueError):
+            app.references(dict(sources=[]), 'en')
+
+
+
     def test_inventory(self):
         for key in ('name', 'hash', 'path'):
-            self.assertEqual(len({t[key] for t in self.resources}), 40)
-        self.assertEqual(len(self.resources), 40)
+            self.assertEqual(len({t[key] for t in self.resources}), 42)
+        self.assertEqual(len(self.resources), 42)
         self.assertEqual(len({s['path'] for t in self.resources for s in t['sources']}), 50)
         for t in self.resources:
             self.assertEqual(set(t['rowMeaning']), {'en', 'fa', 'ar'})

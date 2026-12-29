@@ -1,8 +1,8 @@
-# بيانات تقييم الذكاء الاصطناعي في الأعمال · ٤٠ ملف CSV من ١٨ دراسة
+# بيانات تقييم الذكاء الاصطناعي في الأعمال · ٤٢ ملف CSV من ١٨ دراسة
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · [English](README.md) · [فارسی](README.fa.md)
 
-[العثور على جدول](#tables) · [تنزيل الدليل واختبار الحجز (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/data/Samadi-Business-AI-Data-1.0.zip) · [الفهرس بصيغة قابلة للقراءة آلياً](datapackage.json)
+[العثور على جدول](#tables) · [تنزيل الدليل واختبار الحجز (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/data/Samadi-Business-AI-Data-1.1.zip) · [الفهرس بصيغة قابلة للقراءة آلياً](datapackage.json)
 
 ## هل يمكن أن تتطابق كل الردود ويخطئ التقرير في ٧٢ حالة حجز؟
 
@@ -39,6 +39,19 @@ python3 -m unittest -v
 يجد الأمر الأول عموداً. يطابق الثاني محتوى الملف حتى لو تغير اسمه. يعيد الثالث إنتاج المقارنات الأربع والعشرين ويشغّل الأخير الاختبارات. تتضمن الحزمة ملفي الحجز ويمكن تنزيل بقية الجداول من روابطها الأصلية.
 
 <a name="tables"></a>
+
+## أيّ جدول أستخدم لتقدير وقت المراجعة؟
+
+في كل ملف ٤٤ صفاً، ويمثّل كل صف حالة افتراضية. لبحث العقارات استخدم `review-lookup.csv`. في ٩٠٠ سؤال بالفارسية بأرقام مثل 357، وفّر فحص ستة معرّفات على الأكثر لكل سؤال ١٣٬٦٧٠ ثانية مقارنة بفتح كل ملف مباشرة. افترضنا خمس ثوانٍ لفحص المعرّف ودقيقة للرجوع إلى الملف.
+
+لتكلفة إعادة المحاولة استخدم `review-minutes.csv`. عند قبول ثلاثة مخططات وسبع صور تتساوى تكلفة إعادة المحاولة وتكلفة العمل اليدوي بعد ٣٢ دقيقة من المراجعة بأجر ٣٠ دولاراً في الساعة. تزيد دقيقة إضافية تكلفة إعادة المحاولة بنصف دولار. الأوقات والأسعار افتراضية.
+
+للاستشهاد بالمصدر استخدم معرّف الجدول كاملاً. يعرض الأمر عنوان الدراسة ورابطَي الدراسة وملف CSV وبصمة الملف. راجع مصادر البيانات الأصلية في الدراسة.
+
+~~~sh
+python3 tables.py --lang ar --cite ai-property-id-search-review-lookup
+python3 tables.py --lang ar --cite ai-retry-cost-review-minutes
+~~~
 
 ## الجداول
 
@@ -78,6 +91,7 @@ python3 -m unittest -v
 | [depths.csv](https://a-samadi.com/studies/ai-property-id-search/depths.csv) | 324 | أعداد النتائج عند إعداد وطول قائمة محددين | [الدراسة](https://a-samadi.com/ar/studies/ai-property-id-search/) |
 | [ranks.csv](https://a-samadi.com/studies/ai-property-id-search/ranks.csv) | 48,600 | نطاق ترتيب مصدر ضمن إعداد بحث واحد | [الدراسة](https://a-samadi.com/ar/studies/ai-property-id-search/) |
 | [paired_ids.csv](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv) | 1,800 | ترتيب عقار قبل التغيير وبعده في حالة واحدة | [الدراسة](https://a-samadi.com/ar/studies/ai-property-id-search/) |
+| [review-lookup.csv](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) | 44 | وقت البحث المفترض حسب لغة السؤال وشكل الأرقام وحدّ النتائج | [الدراسة](https://a-samadi.com/ar/studies/ai-property-id-search/) |
 | [listing-covers.csv](https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv) | 12 | ترتيب واحد لصور العقارات | [الدراسة](https://a-samadi.com/ar/studies/ai-property-id-search/) |
 | [review-work.csv](https://a-samadi.com/studies/ai-property-id-search/review-work.csv) | 22 | عبء المراجعة حسب اللغة وشكل الأرقام وحد العرض | [الدراسة](https://a-samadi.com/ar/studies/ai-property-id-search/) |
 | [same-total.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) | 64 | توزيع واحد للنتائج المتعادلة | [الدراسة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/) |
@@ -92,6 +106,7 @@ python3 -m unittest -v
 | [summary.csv](https://a-samadi.com/studies/ai-repeat-purchase/summary.csv) | 3 | نتائج النماذج عند حجم محدد لقائمة العملاء | [الدراسة](https://a-samadi.com/ar/studies/ai-repeat-purchase/) |
 | [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) | 20 | جدول العمل وطريقة احتساب الأجر | [الدراسة](https://a-samadi.com/ar/studies/ai-time-savings/) |
 | [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) | 11 | مزيج من الإصلاحات المرتفعة والمنخفضة التكلفة | [الدراسة](https://a-samadi.com/ar/studies/ai-retry-cost/) |
+| [review-minutes.csv](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv) | 44 | تكلفة إعادة المحاولة المفترضة حسب مزيج المخططات والصور وإجمالي دقائق المراجعة | [الدراسة](https://a-samadi.com/ar/studies/ai-retry-cost/) |
 | [tickets.csv](https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv) | 24 | مشكلة دعم واحدة في خطة محددة | [الدراسة](https://a-samadi.com/ar/studies/ai-cost-per-resolution/) |
 | [seven-quotes.csv](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv) | 7 | توزيع واحد للأسعار على المشكلات | [الدراسة](https://a-samadi.com/ar/studies/ai-cost-per-resolution/) |
 
@@ -111,8 +126,8 @@ python3 -m unittest -v
 
 ## النطاق ونسب العمل
 
-أعدّ [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) هذا الدليل في ٢٩ ديسمبر ٢٠٢٦ من روابط CSV في ٥٠ نسخة لغوية من ١٨ دراسة تتضمن بيانات وصفية لمجموعات البيانات. لكل عنوان ملف مدخل واحد. تشرح الدراسات المنهج والمصادر والقيود. تشير الروابط إلى النسخة العربية عند توفرها وإلى اللغة المتاحة في الحالات الأخرى. لا تغير ترجمة الدراسة لغة أعمدة الملف.
+أعدّ [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) هذا الدليل في ٣٠ ديسمبر ٢٠٢٦ من روابط CSV في ٥٠ نسخة لغوية من ١٨ دراسة تتضمن بيانات وصفية لمجموعات البيانات. لكل عنوان ملف مدخل واحد. تشرح الدراسات المنهج والمصادر والقيود. تشير الروابط إلى النسخة العربية عند توفرها وإلى اللغة المتاحة في الحالات الأخرى. لا تغير ترجمة الدراسة لغة أعمدة الملف.
 
 يسجل [فهرس البيانات](datapackage.json) عدد البايتات وقيمة SHA-256 وصفحات المصادر وأسماء الأعمدة بدقة. تُقرأ الخلايا كنصوص. يستبعد `recordCount` صف العناوين ويشرح `rowMeaning` معنى الصف بثلاث لغات. تنزيل الفهرس وحده لا ينزّل البيانات. قد يعني عدم التطابق وجود نسخة أحدث أو اختلاف نهايات الأسطر فقط. يثبت التطابق هوية الملف فحسب.
 
-استشهد بالدراسة والبيانات الأصلية عند استخدام النتائج. لهذه المقارنة اذكر أحمدرضا صمدي، «بيانات تقييم الذكاء الاصطناعي في الأعمال»، الإصدار ١٫٠، مع [رابط الدليل](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md) وتاريخ الاطلاع. تبقى شروط المصادر سارية ولا يمنح الفهرس ترخيصاً إضافياً. أُعدّ بمساعدة الذكاء الاصطناعي ودون مراجعة مستقلة.
+استشهد بالدراسة والبيانات الأصلية عند استخدام النتائج. لهذه المقارنة اذكر أحمدرضا صمدي، «بيانات تقييم الذكاء الاصطناعي في الأعمال»، الإصدار ١٫١، مع [رابط الدليل](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md) وتاريخ الاطلاع. تبقى شروط المصادر سارية ولا يمنح الفهرس ترخيصاً إضافياً. أُعدّ بمساعدة الذكاء الاصطناعي ودون مراجعة مستقلة.

@@ -1,8 +1,8 @@
-# Business AI evaluation data · 40 CSV files from 18 studies
+# Business AI evaluation data · 42 CSV files from 18 studies
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-[Find a table](#tables) · [Download the guide and booking test (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/data/Samadi-Business-AI-Data-1.0.zip) · [Machine-readable catalogue](datapackage.json)
+[Find a table](#tables) · [Download the guide and booking test (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/data/Samadi-Business-AI-Data-1.1.zip) · [Machine-readable catalogue](datapackage.json)
 
 ## Can every reply match while 72 booking records are wrong?
 
@@ -37,6 +37,19 @@ python3 -m unittest -v
 ~~~
 
 The first command finds a column. The second matches the exact bytes of a saved file, even if renamed. The third reproduces the 24 comparisons. The last runs the tests. The ZIP includes the booking pair. The other tables remain at their original links.
+
+## Which review table answers my question?
+
+Both files have 44 rows, each describing a scenario. For a property search, use `review-lookup.csv`. In 900 fictional Persian queries with digits such as 357, checking up to six IDs saves 13,670 seconds compared with opening every file directly. This assumes five seconds per ID and one minute per file lookup.
+
+For the cost of retrying a failed task, use `review-minutes.csv`. With three floor plans and seven photos recovered, 32 minutes of review at $30 an hour leaves no savings. One more minute puts retries $0.50 over the manual cost. These are assumed times and prices.
+
+For a source reference, use the exact table ID. The command prints the study title, study and CSV links and file checksum. Check the original data credits in the study.
+
+~~~sh
+python3 tables.py --lang en --cite ai-property-id-search-review-lookup
+python3 tables.py --lang en --cite ai-retry-cost-review-minutes
+~~~
 
 ## Tables
 
@@ -76,6 +89,7 @@ One row can represent a survey estimate, a simulated event or a comparison. Addi
 | [depths.csv](https://a-samadi.com/studies/ai-property-id-search/depths.csv) | 324 | Search counts at one list length and setting | [Study](https://a-samadi.com/studies/ai-property-id-search/) |
 | [ranks.csv](https://a-samadi.com/studies/ai-property-id-search/ranks.csv) | 48,600 | Rank interval for one source and search setting | [Study](https://a-samadi.com/studies/ai-property-id-search/) |
 | [paired_ids.csv](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv) | 1,800 | Before and after ranks for one listing and variant | [Study](https://a-samadi.com/studies/ai-property-id-search/) |
+| [review-lookup.csv](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) | 44 | Simulated lookup time by query language, digit style and result limit | [Study](https://a-samadi.com/studies/ai-property-id-search/) |
 | [listing-covers.csv](https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv) | 12 | One arrangement of listing photos | [Study](https://a-samadi.com/studies/ai-property-id-search/) |
 | [review-work.csv](https://a-samadi.com/studies/ai-property-id-search/review-work.csv) | 22 | Review workload for a language, digit style and display limit | [Study](https://a-samadi.com/studies/ai-property-id-search/) |
 | [same-total.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) | 64 | One allocation of tied results | [Study](https://a-samadi.com/studies/ai-multilingual-search-evaluation/) |
@@ -90,6 +104,7 @@ One row can represent a survey estimate, a simulated event or a comparison. Addi
 | [summary.csv](https://a-samadi.com/studies/ai-repeat-purchase/summary.csv) | 3 | Model results for one customer list size | [Study](https://a-samadi.com/studies/ai-repeat-purchase/) |
 | [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) | 20 | Schedule and billing method | [Study](https://a-samadi.com/studies/ai-time-savings/) |
 | [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) | 11 | Mix of expensive and inexpensive fixes | [Study](https://a-samadi.com/studies/ai-retry-cost/) |
+| [review-minutes.csv](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv) | 44 | Simulated retry bill by mix of floor plans and photos and total review minutes | [Study](https://a-samadi.com/studies/ai-retry-cost/) |
 | [tickets.csv](https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv) | 24 | One support issue under one plan | [Study](https://a-samadi.com/studies/ai-cost-per-resolution/) |
 | [seven-quotes.csv](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv) | 7 | One assignment of prices to issues | [Study](https://a-samadi.com/studies/ai-cost-per-resolution/) |
 
@@ -109,8 +124,8 @@ One row can represent a survey estimate, a simulated event or a comparison. Addi
 
 ## Scope and credit
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) compiled this guide on 29 December 2026. It covers distinct CSV addresses linked from 50 language editions of 18 business AI studies with dataset metadata. The study links describe the method, sources and limitations. The links for each table follow the selected language when available. The language of a study does not change the original columns.
+[Ahmadreza Samadi](https://a-samadi.com/about.html) compiled this guide on 30 December 2026. It covers distinct CSV addresses linked from 50 language editions of 18 business AI studies with dataset metadata. The study links describe the method, sources and limitations. The links for each table follow the selected language when available. The language of a study does not change the original columns.
 
 The [data package](datapackage.json) lists byte counts, SHA-256 values, source pages and exact column names. It keeps cells as text. `recordCount` excludes the header. `rowMeaning` describes a record in three languages. Downloading the catalogue alone does not download the data. A mismatch can indicate a newer version or even a change in line endings. A match establishes file identity only.
 
-Cite the original study and upstream data for any finding. For this comparison credit Ahmadreza Samadi, *Business AI evaluation data*, version 1.0, with the [guide](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) and the date accessed. Preserve the terms of each source. This catalogue grants no additional licence. Prepared with AI assistance, without independent review.
+Cite the original study and upstream data for any finding. For this comparison credit Ahmadreza Samadi, *Business AI evaluation data*, version 1.1, with the [guide](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) and the date accessed. Preserve the terms of each source. This catalogue grants no additional licence. Prepared with AI assistance, without independent review.

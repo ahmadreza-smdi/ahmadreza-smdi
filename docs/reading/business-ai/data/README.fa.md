@@ -1,8 +1,8 @@
-# داده‌های ارزیابی هوش مصنوعی در کسب‌وکار · ۴۰ فایل CSV از ۱۸ پژوهش
+# داده‌های ارزیابی هوش مصنوعی در کسب‌وکار · ۴۲ فایل CSV از ۱۸ پژوهش
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · [English](README.md) · [العربية](README.ar.md)
 
-[یافتن جدول](#tables) · [دانلود راهنما و آزمون رزرو (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/data/Samadi-Business-AI-Data-1.0.zip) · [فهرست ماشین‌خوان](datapackage.json)
+[یافتن جدول](#tables) · [دانلود راهنما و آزمون رزرو (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/data/Samadi-Business-AI-Data-1.1.zip) · [فهرست ماشین‌خوان](datapackage.json)
 
 ## چطور ممکن است همهٔ پاسخ‌ها درست ثبت شده باشند اما گزارش ۷۲ رزرو اشتباه باشد؟
 
@@ -39,6 +39,19 @@ python3 -m unittest -v
 دستور اول یک ستون را پیدا می‌کند. دومی بایت‌های فایل ذخیره‌شده را حتی پس از تغییر نام تطبیق می‌دهد. سومی ۲۴ مقایسه را بازسازی می‌کند و آخری آزمون‌ها را اجرا می‌کند. دو فایل رزرو در بسته هستند. بقیهٔ جدول‌ها را از پیوندهای اصلی دریافت کنید.
 
 <a name="tables"></a>
+
+## کدام جدول برای سنجش زمان بازبینی مناسب است؟
+
+هر دو فایل ۴۴ ردیف دارند و هر ردیف یک حالت فرضی را نشان می‌دهد. برای جست‌وجوی ملک از `review-lookup.csv` استفاده کنید. در ۹۰۰ پرسش فارسی با ارقامی مثل 357، بررسی حداکثر شش شناسه در مجموع ۱۳٬۶۷۰ ثانیه کمتر از مراجعهٔ مستقیم به همهٔ پرونده‌ها زمان می‌برد. برای هر شناسه پنج ثانیه و برای هر مراجعه به پرونده یک دقیقه در نظر گرفتیم.
+
+برای هزینهٔ تلاش دوباره از `review-minutes.csv` استفاده کنید. وقتی سه نقشه و هفت عکس پذیرفته می‌شوند، با ۳۲ دقیقه بازبینی و دستمزد ساعتی ۳۰ دلار، هزینهٔ تلاش دوباره و کار دستی برابر است. با یک دقیقه بازبینی بیشتر، تلاش دوباره نیم دلار گران‌تر می‌شود. زمان‌ها و قیمت‌ها فرضی‌اند.
+
+برای ارجاع، شناسهٔ دقیق جدول را وارد کنید. دستور زیر عنوان پژوهش، پیوند پژوهش و فایل CSV و اثر انگشت فایل را نمایش می‌دهد. منابع اصلی داده را هم در متن پژوهش بررسی کنید.
+
+~~~sh
+python3 tables.py --lang fa --cite ai-property-id-search-review-lookup
+python3 tables.py --lang fa --cite ai-retry-cost-review-minutes
+~~~
 
 ## جدول‌ها
 
@@ -78,6 +91,7 @@ python3 -m unittest -v
 | [depths.csv](https://a-samadi.com/studies/ai-property-id-search/depths.csv) | 324 | شمارش نتایج در یک تنظیم و طول فهرست | [پژوهش](https://a-samadi.com/fa/studies/ai-property-id-search/) |
 | [ranks.csv](https://a-samadi.com/studies/ai-property-id-search/ranks.csv) | 48,600 | بازهٔ رتبه برای یک منبع و تنظیم جست‌وجو | [پژوهش](https://a-samadi.com/fa/studies/ai-property-id-search/) |
 | [paired_ids.csv](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv) | 1,800 | رتبهٔ قبل و بعد برای یک ملک و حالت | [پژوهش](https://a-samadi.com/fa/studies/ai-property-id-search/) |
+| [review-lookup.csv](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) | 44 | زمان فرضی جست‌وجو به تفکیک زبان پرسش، نوع رقم و سقف تعداد نتایج | [پژوهش](https://a-samadi.com/fa/studies/ai-property-id-search/) |
 | [listing-covers.csv](https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv) | 12 | یک چیدمان عکس‌های ملک | [پژوهش](https://a-samadi.com/fa/studies/ai-property-id-search/) |
 | [review-work.csv](https://a-samadi.com/studies/ai-property-id-search/review-work.csv) | 22 | حجم بررسی در یک زبان، شکل رقم و سقف نمایش | [پژوهش](https://a-samadi.com/fa/studies/ai-property-id-search/) |
 | [same-total.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) | 64 | یک حالت توزیع نتایج مساوی | [پژوهش](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/) |
@@ -92,6 +106,7 @@ python3 -m unittest -v
 | [summary.csv](https://a-samadi.com/studies/ai-repeat-purchase/summary.csv) | 3 | نتایج مدل‌ها برای یک اندازهٔ فهرست مشتریان | [پژوهش](https://a-samadi.com/fa/studies/ai-repeat-purchase/) |
 | [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) | 20 | برنامهٔ زمانی و روش محاسبهٔ دستمزد | [پژوهش](https://a-samadi.com/fa/studies/ai-time-savings/) |
 | [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) | 11 | ترکیبی از اصلاحات گران و ارزان | [پژوهش](https://a-samadi.com/fa/studies/ai-retry-cost/) |
+| [review-minutes.csv](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv) | 44 | هزینهٔ فرضی تلاش دوباره بر اساس ترکیب نقشه‌ها و عکس‌ها و مجموع دقایق بازبینی | [پژوهش](https://a-samadi.com/fa/studies/ai-retry-cost/) |
 | [tickets.csv](https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv) | 24 | یک مسئلهٔ پشتیبانی در یک طرح | [پژوهش](https://a-samadi.com/fa/studies/ai-cost-per-resolution/) |
 | [seven-quotes.csv](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv) | 7 | یک حالت تخصیص قیمت به مسائل | [پژوهش](https://a-samadi.com/fa/studies/ai-cost-per-resolution/) |
 
@@ -111,8 +126,8 @@ python3 -m unittest -v
 
 ## دامنه و استناد
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) این راهنما را در ۲۹ دسامبر ۲۰۲۶ از پیوندهای CSV در ۵۰ نسخهٔ زبانی از ۱۸ پژوهش دارای فرادادهٔ مجموعه‌داده تهیه کرده است. هر نشانی یک بار آمده است. برای روش، منابع و محدودیت‌ها به صفحهٔ پژوهش مراجعه کنید. در نبود نسخهٔ فارسی، پیوند به زبان موجود است. ترجمهٔ پژوهش زبان ستون‌های اصلی را تغییر نمی‌دهد.
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) این راهنما را در ۳۰ دسامبر ۲۰۲۶ از پیوندهای CSV در ۵۰ نسخهٔ زبانی از ۱۸ پژوهش دارای فرادادهٔ مجموعه‌داده تهیه کرده است. هر نشانی یک بار آمده است. برای روش، منابع و محدودیت‌ها به صفحهٔ پژوهش مراجعه کنید. در نبود نسخهٔ فارسی، پیوند به زبان موجود است. ترجمهٔ پژوهش زبان ستون‌های اصلی را تغییر نمی‌دهد.
 
 [فهرست داده‌ها](datapackage.json) تعداد بایت‌ها، مقدار SHA-256، صفحه‌های منبع و نام دقیق ستون‌ها را ثبت می‌کند. سلول‌ها متنی‌اند. `recordCount` تعداد ردیف‌های داده بدون سرستون و `rowMeaning` معنای هر ردیف به سه زبان است. دریافت فهرست، داده‌ها را دانلود نمی‌کند. تغییر نسخه یا حتی تغییر پایان خط می‌تواند مانع تطابق شود. تطابق فقط یکسان بودن فایل را نشان می‌دهد.
 
-برای هر یافته به پژوهش و دادهٔ اصلی ارجاع دهید. برای این مقایسه نام احمدرضا صمدی، عنوان «داده‌های ارزیابی هوش مصنوعی در کسب‌وکار»، نسخهٔ ۱٫۰، [پیوند راهنما](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) و تاریخ دسترسی را بیاورید. شرایط منابع اصلی برقرار است و فهرست مجوز تازه‌ای نمی‌دهد. با کمک هوش مصنوعی و بدون بازبینی مستقل تهیه شده است.
+برای هر یافته به پژوهش و دادهٔ اصلی ارجاع دهید. برای این مقایسه نام احمدرضا صمدی، عنوان «داده‌های ارزیابی هوش مصنوعی در کسب‌وکار»، نسخهٔ ۱٫۱، [پیوند راهنما](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) و تاریخ دسترسی را بیاورید. شرایط منابع اصلی برقرار است و فهرست مجوز تازه‌ای نمی‌دهد. با کمک هوش مصنوعی و بدون بازبینی مستقل تهیه شده است.

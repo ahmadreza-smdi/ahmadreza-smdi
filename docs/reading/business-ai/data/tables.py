@@ -114,6 +114,29 @@ def relabel(outcomes, steps):
         yield [*perm, len(facts), len(steps), wrong, *mismatches]
 
 
+def references(item, language):
+    """Use one real study edition per source, falling back only when necessary."""
+    for choice in dict.fromkeys((language, 'en', 'fa', 'ar')):
+        path = '' if choice == 'en' else choice + '/'
+        selected = [s for s in item['sources']
+                    if s['path'].startswith('https://a-samadi.com/' + path + 'studies/')]
+        if selected:
+            return selected
+    raise ValueError('Missing source edition')
+
+
+def citation(item, language):
+    """A reference to the study and table. Consult the study for upstream data credits."""
+    lines = []
+    for source in references(item, language):
+        lines.extend(['Ahmadreza Samadi · ' + source['title'], source['path']])
+    lines.extend([item['path'], item['hash']])
+    return '\n'.join(lines)
+
+
+
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--lang', choices=['en', 'fa', 'ar'], default='en', help='Row description language')
@@ -121,8 +144,16 @@ def main():
     mode.add_argument('--find', metavar='TEXT', help='Search column names, titles and row descriptions')
     mode.add_argument('--identify', type=Path, metavar='FILE', help='Match file contents, even if renamed')
     mode.add_argument('--booking', action='store_true', help='Write all 24 booking rule assignments as CSV')
+    mode.add_argument('--cite', metavar='ID', help='Print the source for one exact table ID')
     args = parser.parse_args()
     resources = load()
+    if args.cite is not None:
+        matches = [t for t in resources if t['name'] == args.cite]
+        if len(matches) != 1:
+            print('Use one exact table ID from --find.', file=sys.stderr)
+            return 1
+        print(citation(matches[0], args.lang))
+        return 0
     if args.booking:
         writer = csv.writer(sys.stdout, lineterminator='\n')
         writer.writerow(COLUMNS)
@@ -137,9 +168,7 @@ def main():
         print(t['name'], t['recordCount'], t['rowMeaning'][args.lang], sep=' | ')
         print(t['path'])
         print(', '.join(field['name'] for field in t['schema']['fields']))
-        selected = [s for s in t['sources'] if s['path'].startswith(
-            'https://a-samadi.com/' + ('' if args.lang == 'en' else args.lang + '/') + 'studies/')]
-        for source in selected or t['sources'][:1]:
+        for source in references(t, args.lang):
             print(source['path'])
     return 0
 
