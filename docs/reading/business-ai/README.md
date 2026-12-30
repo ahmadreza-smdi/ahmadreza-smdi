@@ -1,6 +1,8 @@
 # Which business AI study should I cite?
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 28 December 2026 · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 30 December 2026 · [فارسی](README.fa.md) · [العربية](README.ar.md)
+
+[Which 31 errors would a review of declining support topics miss?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/regression/README.md)
 
 [Find a question in 109 study and tool pages across three languages](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/questions/README.md)
 

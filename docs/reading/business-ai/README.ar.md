@@ -1,6 +1,8 @@
 # أيّ دراسة أستشهد بها عند تقييم الذكاء الاصطناعي في العمل؟
 
-[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٢٨ ديسمبر ٢٠٢٦ · [English](README.md) · [فارسی](README.fa.md)
+[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٣٠ ديسمبر ٢٠٢٦ · [English](README.md) · [فارسی](README.fa.md)
+
+[أيّ ٣١ خطأً يفوتنا إذا راجعنا فئات الدعم التي تراجعت دقتها فقط؟](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/regression/README.ar.md)
 
 [ابحث عن سؤال في ١٠٩ صفحات للدراسات والأدوات بثلاث لغات](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/questions/README.ar.md)
 

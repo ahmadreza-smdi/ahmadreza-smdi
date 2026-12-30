@@ -1,0 +1,7 @@
+sample,direction,topics,topics_with_losses,cases,old_correct,new_correct,losses,fixes
+all,lower,28,28,1120,907,850,79,22
+all,same,14,6,560,499,499,7,7
+all,higher,35,14,1400,1040,1112,24,96
+unique_wording,lower,28,28,1114,901,844,79,22
+unique_wording,same,14,6,559,498,498,7,7
+unique_wording,higher,35,14,1399,1040,1112,24,96

@@ -6,21 +6,27 @@ I’m a technology entrepreneur in Dubai, Co-Founder & CTO at [Appraiva](https:/
 
 [Website](https://a-samadi.com/) · [Business AI evaluation tools](https://a-samadi.com/tools/) · [ابزارهای ارزیابی هوش مصنوعی](https://a-samadi.com/fa/tools/) · [أدوات تقييم الذكاء الاصطناعي](https://a-samadi.com/ar/tools/)
 
-**Which errors would you stop seeing?**
+**Which correct answers disappear after an AI model upgrade?**
 
-In my [replay of 157 property sales in Taiwan](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.md), two rules each selected 45 estimates for review. Each list held 15 errors of at least 20%. Only seven errors overlapped. Switching rules would drop eight errors from review and add eight others.
+I replayed 3,080 English BANKING77 support requests with two classifiers. The replacement got 15 more right overall. It fixed 125 mistakes and lost 110 correct routes. Reviewing only topics where accuracy fell would miss **31 of those 110 losses**.
 
-[Compare two lists offline](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/review-switch-v1.0.0/Samadi-Review-Switch.html).
+[AI regression testing checklist and code](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/regression/README.md) · [بررسی خطاهای مدل جدید](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/regression/README.fa.md) · [اختبار أخطاء النموذج الجديد](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/regression/README.ar.md)
 
 ## Signature ideas
 
-- **Buying AI?** [Start with the decision](https://a-samadi.com/writing/start-with-the-decision.html). [Bring seven questions to the pilot](https://a-samadi.com/tools/ai-pilot-checklist/#files).
+- **Buying AI?** [Start with the decision](https://a-samadi.com/writing/start-with-the-decision.html). [Bring seven questions to the pilot](https://a-samadi.com/tools/ai-pilot-checklist/#files). [Ask for results by case](https://a-samadi.com/tools/compare-ai-models/#supplier).
 
 - **Managing support?** Decide [where the AI must stop](https://a-samadi.com/writing/ai-human-review-real-estate.html). [Can 90.0% miss a 90% target?](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target)
 
 - **Comparing offers?** [Cost per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html) includes failures and review time. [Estimate your cost](https://a-samadi.com/tools/ai-agent-cost-calculator/).
 
 ## Selected work
+
+**Which errors would you stop seeing?**
+
+In my [replay of 157 property sales in Taiwan](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.md), two rules each selected 45 estimates for review. Each list held 15 errors of at least 20%. Only seven errors overlapped. Switching rules would drop eight errors from review and add eight others.
+
+[Compare two lists offline](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/review-switch-v1.0.0/Samadi-Review-Switch.html).
 
 **How many retries worked?** In two simulated telecom trials, 72 tasks failed on the first run. Matching by task ID showed that seven passed on the second run. Pairing rows by position incorrectly suggested 22. [See how the bill changed](https://a-samadi.com/studies/ai-retry-cost/#pairing) · [هزینهٔ تلاش دوباره](https://a-samadi.com/fa/studies/ai-retry-cost/#pairing) · [تكلفة إعادة المحاولة](https://a-samadi.com/ar/studies/ai-retry-cost/#pairing)
 

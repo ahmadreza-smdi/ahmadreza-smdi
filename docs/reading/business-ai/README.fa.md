@@ -1,6 +1,8 @@
 # برای هر ادعا به کدام پژوهش هوش مصنوعی ارجاع بدهم؟
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۸ دسامبر ۲۰۲۶ · [English](README.md) · [العربية](README.ar.md)
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳۰ دسامبر ۲۰۲۶ · [English](README.md) · [العربية](README.ar.md)
+
+[اگر فقط دسته‌هایی را که افت امتیاز دارند بررسی کنیم، کدام ۳۱ خطای تازه از دید ما پنهان می‌ماند؟](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/regression/README.fa.md)
 
 [جست‌وجوی پرسش در ۱۰۹ صفحهٔ مطالعه و ابزار به سه زبان](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/questions/README.fa.md)
 
