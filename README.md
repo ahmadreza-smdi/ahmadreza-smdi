@@ -37,6 +37,8 @@ The invoice screen says **Approved · $900**. The payment log shows one instruct
 
 **Buying AI?** [Test a supplier before buying an AI system](https://a-samadi.com/studies/business-ai/#evaluate) or [take seven questions to a pilot review](https://a-samadi.com/tools/ai-pilot-checklist/#files).
 
+**After an upgrade, which files stopped reaching a reviewer?** In my fictional [AI vendor scorecard](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-overlap-v1.0.0/vendors/upgrade/README.md), two systems agree to reject a property claim even though the verified photo supports it. Find D75 and trace why it left the queue. [فارسی](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-overlap-v1.0.0/vendors/upgrade/README.fa.md) · [العربية](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-overlap-v1.0.0/vendors/upgrade/README.ar.md)
+
 I prepared these examples and studies with AI assistance. They include no company results.
 
 ## Research data and references
