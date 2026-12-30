@@ -4,7 +4,11 @@
 
 I’m a technology entrepreneur based in Dubai. As Co-Founder & CTO at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
 
-[Business AI evaluation tools](https://a-samadi.com/tools/) · [فارسی](https://a-samadi.com/fa/tools/) · [العربية](https://a-samadi.com/ar/tools/)
+[Business AI evaluation tools](https://a-samadi.com/tools/)
+
+فارسی · احمدرضا صمدی · [ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/tools/) برای مقایسهٔ هزینه، زمان بازبینی و نرخ خطا
+
+العربية · أحمدرضا صمدي · [أدوات تقييم الذكاء الاصطناعي في الأعمال](https://a-samadi.com/ar/tools/) لمقارنة تكلفة النتائج ووقت المراجعة ومعدل الأخطاء
 
 - **Comparing AI agents?** In my fictional pilot, one agent delivers 75 accepted results at 24 cents each. The other delivers 76 at 30 cents each. [Which agent costs less when people finish the rest?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/switch/README.md) Try the [offline AI agent cost calculator](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/switch/Samadi-AI-Agent-Cost-1.0.zip) with your own manual costs.
 - **Building an AI assistant?** [Check which files lost a source](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md) when search changed. Then [replay 171 replies in Promptfoo](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) without a model key. A check for both amounts disagreed with the warning grade on 34 replies. [Inspect the fictional replies offline](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html). No independent human review.
