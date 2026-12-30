@@ -6,17 +6,13 @@ I’m a technology entrepreneur in Dubai, Co-Founder & CTO at [Appraiva](https:/
 
 **Two review rules flagged 15 large errors each. Were they the same 15?** In my [test of 157 historical property sales](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.md), each list held 45 estimates. Only seven large errors appeared on both. Switching rules would drop eight and add eight others.
 
-[Compare two review queues offline](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/review-switch-v1.0.0/Samadi-Review-Switch.html). Keep the decisions fixed and see what missing labels can change.
+[Try three outcomes with missing labels](https://a-samadi.com/tools/compare-review-queues/) · [Compare your lists offline](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/review-switch-v1.0.0/Samadi-Review-Switch.html) · [Cite this property result and the UCI data (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/main/references/by-result/queues-property.ris)
 
 [Business AI evaluation tools](https://a-samadi.com/tools/)
 
-فارسی · احمدرضا صمدی · [ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/tools/) برای مقایسهٔ هزینه، زمان بازبینی و نرخ خطا · [کدام خطاها از فهرست خارج می‌شوند؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.fa.md)
+فارسی · احمدرضا صمدی · [سه مثال بازبینی](https://a-samadi.com/fa/tools/compare-review-queues/) · [مطالعهٔ ملک](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.fa.md) · [ابزارهای ارزیابی هوش مصنوعی](https://a-samadi.com/fa/tools/)
 
-العربية · أحمدرضا صمدي · [أدوات تقييم الذكاء الاصطناعي في الأعمال](https://a-samadi.com/ar/tools/) لمقارنة تكلفة النتائج ووقت المراجعة ومعدل الأخطاء · [أيّ الأخطاء تخرج من القائمة؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.ar.md)
-
-- [Compare AI agents](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/switch/README.md) with the [offline AI agent cost calculator](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/switch/Samadi-AI-Agent-Cost-1.0.zip).
-- [Check missing sources](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md) · [Replay 171 replies in Promptfoo](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) · [Inspect fictional replies](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html)
-- [Sources for 21 business AI questions](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) · [Why check simulations that passed?](https://a-samadi.com/studies/ai-time-savings/#tool-errors)
+العربية · أحمدرضا صمدي · [ثلاث حالات للمراجعة](https://a-samadi.com/ar/tools/compare-review-queues/) · [دراسة العقارات](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.ar.md) · [أدوات تقييم الذكاء الاصطناعي](https://a-samadi.com/ar/tools/)
 
 ## Did the AI wait for approval?
 
@@ -50,6 +46,8 @@ The invoice screen says **Approved · $900**. The payment log shows one instruct
 I prepared these examples and studies with AI assistance. They include no company results.
 
 ## Research data and references
+
+**Which result are you citing?** I ranked the same 157 estimates by distance to the fifth nearest sale. The [list of 29 held 13 large errors](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/references/README.md#valuation). The [list of 45 held 15](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/references/README.md#queues). [منابع و اعداد مطالعه](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/references/README.fa.md#queues) · [الأرقام والمصادر](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/references/README.ar.md#queues)
 
 [Business AI evaluation data](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md) · Find a column in 42 CSV files from 18 studies. In a fictional booking test, swapping two rule labels keeps all 560 replies and all 280 pass or fail decisions intact, yet the report shows the wrong saved bookings in 72 runs. [فارسی](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.fa.md) · [العربية](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.ar.md)
 
@@ -99,6 +97,10 @@ At Royal Abraj Group in Dubai, I oversee websites, CRM workflows, a customer por
 I built Azure data infrastructure for [CRM migration and analytics at Oxfam Novib](https://a-samadi.com/work/oxfam-novib.html) and worked on customer segmentation at MCI. I studied computer software engineering at Shahid Beheshti University.
 
 ## Selected tools and writing
+
+- [Compare AI agents](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/switch/README.md) with the [offline AI agent cost calculator](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/switch/Samadi-AI-Agent-Cost-1.0.zip).
+- [Check missing sources](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md) · [Replay 171 replies in Promptfoo](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) · [Inspect fictional replies](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html)
+- [Sources for 21 business AI questions](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) · [Why check simulations that passed?](https://a-samadi.com/studies/ai-time-savings/#tool-errors)
 
 [Property Decision Data](https://a-samadi.com/studies/) · [Tech, explained and other writing](https://a-samadi.com/writing/) · [Reading guide](docs/reading/start-with-the-question.txt) · [Selected public work (PDF)](https://github.com/ahmadreza-smdi/ahmadreza-smdi/raw/refs/heads/main/docs/Ahmadreza-Samadi-Selected-Public-Work.pdf)
 
