@@ -1,0 +1,519 @@
+language,question,title,url,scope
+en,How do I compare two AI vendors on my own data?,Two AI suppliers tie. Which files would you check?,https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes,single
+en,Why did the tie require all 25 checks?,Compare review queues with missing labels,https://a-samadi.com/tools/compare-review-queues/#example,single
+en,Can matching AI results by row turn a loss into a saving?,When do AI retries cost less than a human handoff?,https://a-samadi.com/studies/ai-retry-cost/#pairing,single
+en,Why did the gap widen?,Are small firms catching up on AI in Europe?,https://a-samadi.com/studies/ai-adoption-gap/,page
+en,Which number belongs in a board report?,Are small firms catching up on AI in Europe?,https://a-samadi.com/studies/ai-adoption-gap/,page
+en,How often do high costs and a lack of AI skills overlap?,Are small firms catching up on AI in Europe?,https://a-samadi.com/studies/ai-adoption-gap/#cost-and-skills,single
+en,How sensitive is this comparison?,Are small firms catching up on AI in Europe?,https://a-samadi.com/studies/ai-adoption-gap/#limits,single
+en,What changed when the calendar blocked a second booking?,"One viewing, two confirmations?",https://a-samadi.com/studies/ai-booking-confirmations/#example,single
+en,Would you let the agent send the order?,Do AI answers cite the same links twice?,https://a-samadi.com/studies/ai-citation-stability/#review,single
+en,Did the second team measure it again?,Do AI answers cite the same links twice?,https://a-samadi.com/studies/ai-citation-stability/#independent,single
+en,How do you check AI citation accuracy?,Do AI answers cite the same links twice?,https://a-samadi.com/studies/ai-citation-stability/#section-links,single
+en,How does the sector compare?,How common is AI for administration in construction?,https://a-samadi.com/studies/ai-construction-eu/#example,single
+en,Which rate belongs in a construction market estimate?,How common is AI for administration in construction?,https://a-samadi.com/studies/ai-construction-eu/#rates,single
+en,Which quantity belongs on the order?,How common is AI for administration in construction?,https://a-samadi.com/studies/ai-construction-eu/#review,single
+en,Does a matching total prove the change was approved?,How common is AI for administration in construction?,https://a-samadi.com/studies/ai-construction-eu/#compare-files,single
+en,Which tickets count as resolved?,How many repeat requests would change your choice?,https://a-samadi.com/studies/ai-cost-per-resolution/#results,single
+en,Can you decide before all seven days pass?,How many repeat requests would change your choice?,https://a-samadi.com/studies/ai-cost-per-resolution/#decision,shared
+en,What if you miss one linked ticket?,How many repeat requests would change your choice?,https://a-samadi.com/studies/ai-cost-per-resolution/#decision,shared
+en,Which AI support plan costs less to resolve every ticket?,How many repeat requests would change your choice?,https://a-samadi.com/studies/ai-cost-per-resolution/#finish,single
+en,What if both plans still have fixes awaiting confirmation?,How many repeat requests would change your choice?,https://a-samadi.com/studies/ai-cost-per-resolution/#pending,single
+en,Can the same average give two different answers?,A 97% average. Did 95% of files score at least 95%?,https://a-samadi.com/studies/ai-document-accuracy/#results,single
+en,What if the report rounds every score?,A 97% average. Did 95% of files score at least 95%?,https://a-samadi.com/studies/ai-document-accuracy/#decision,single
+en,Can JSON pass validation and still contain wrong values?,A 97% average. Did 95% of files score at least 95%?,https://a-samadi.com/studies/ai-document-accuracy/#schema,single
+en,When should you switch to a backup?,A 97% average. Did 95% of files score at least 95%?,https://a-samadi.com/studies/ai-document-accuracy/#fallback,single
+en,Can three AI systems agree on a value that differs from the document reference?,A 97% average. Did 95% of files score at least 95%?,https://a-samadi.com/studies/ai-document-accuracy/#agreement,single
+en,What should I ask a supplier for?,A 97% average. Did 95% of files score at least 95%?,https://a-samadi.com/studies/ai-document-accuracy/#next,single
+en,How often did the reply identify both sides?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/,page
+en,What counts as speaking up?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/,page
+en,What changed when the request changed?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/,page
+en,What happens when the documents actually agree?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/,page
+en,Which cases were easy to miss?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/,page
+en,What would I change in a document tool?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/,page
+en,What happened on the 20 reserved cases?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/#method,shared
+en,How much depended on the readers?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/#method,shared
+en,What happened on another run?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/#method,shared
+en,Which question was already studied?,"In our test, a short prompt raised clear warnings from 56% to 94%",https://a-samadi.com/studies/ai-document-conflicts/,page
+en,Which instructions survived the handoff?,Did the AI see the instruction?,https://a-samadi.com/studies/ai-instruction-test/#coverage,single
+en,Can a better score reward guessing?,Did the AI see the instruction?,https://a-samadi.com/studies/ai-instruction-test/#scoring,single
+en,Can a supplier score eight out of eight by memorizing IDs?,Did the AI see the instruction?,https://a-samadi.com/studies/ai-instruction-test/#case-ids,single
+en,What if reviewers accept a different answer?,Search improved. Which question lost its answer?,https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results,shared
+en,Which result needs a human decision first?,Search improved. Which question lost its answer?,https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results,shared
+en,Which search result should you check first?,Search improved. Which question lost its answer?,https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order,single
+en,How many search results should a supplier export?,Search improved. Which question lost its answer?,https://a-samadi.com/studies/ai-multilingual-search-evaluation/#export,single
+en,How many answers can a better search score hide?,Search improved. Which question lost its answer?,https://a-samadi.com/studies/ai-multilingual-search-evaluation/#score-changes,single
+en,Can a search fix pass while the old error remains?,Search improved. Which question lost its answer?,https://a-samadi.com/studies/ai-multilingual-search-evaluation/#repair,single
+en,How many correct listings disappeared?,Can AI search miss the same property ID?,https://a-samadi.com/studies/ai-property-id-search/#example,single
+en,"If the total recovers, who is still missing?",Can AI search miss the same property ID?,https://a-samadi.com/studies/ai-property-id-search/#comparison,single
+en,How many checks did the 554 matches take?,Can AI search miss the same property ID?,https://a-samadi.com/studies/ai-property-id-search/#workload,single
+en,How many AI search results are worth checking before opening the property file?,Can AI search miss the same property ID?,https://a-samadi.com/studies/ai-property-id-search/#lookup,single
+en,Can the same review workload hide a false property match?,Can AI search miss the same property ID?,https://a-samadi.com/studies/ai-property-id-search/#false-matches,single
+en,Can your reviewer find the right record?,Can AI search miss the same property ID?,https://a-samadi.com/studies/ai-property-id-search/#review,single
+en,Can a listing have the right photos and the wrong cover?,Can AI search miss the same property ID?,https://a-samadi.com/studies/ai-property-id-search/#covers,single
+en,How does the sector compare?,How many real estate firms use AI for marketing or sales?,https://a-samadi.com/studies/ai-real-estate-eu/#example,single
+en,Can multiplying two AI percentages reverse the comparison?,How many real estate firms use AI for marketing or sales?,https://a-samadi.com/studies/ai-real-estate-eu/#rates,single
+en,Would you publish this listing?,How many real estate firms use AI for marketing or sales?,https://a-samadi.com/studies/ai-real-estate-eu/#review,single
+en,Which record decides whether a listing can promise a sea view?,How many real estate firms use AI for marketing or sales?,https://a-samadi.com/studies/ai-real-estate-eu/#compare-files,single
+en,Which comparison should the supplier show?,Does spending history help predict a repeat purchase?,https://a-samadi.com/studies/ai-repeat-purchase/#results,single
+en,What if you can review only 50?,Does spending history help predict a repeat purchase?,https://a-samadi.com/studies/ai-repeat-purchase/#capacity,single
+en,Where did the six extra hits come from?,Does spending history help predict a repeat purchase?,https://a-samadi.com/studies/ai-repeat-purchase/#next,single
+en,Which work did the second attempt replace?,When do AI retries cost less than a human handoff?,https://a-samadi.com/studies/ai-retry-cost/#results,single
+en,Why is the third floor plan decisive?,When do AI retries cost less than a human handoff?,https://a-samadi.com/studies/ai-retry-cost/#decision,single
+en,What does each accepted retry cost after human review?,When do AI retries cost less than a human handoff?,https://a-samadi.com/studies/ai-retry-cost/#review,single
+en,Which failed requests should an AI agent retry?,When do AI retries cost less than a human handoff?,https://a-samadi.com/studies/ai-retry-cost/#routing,single
+en,How many of the ten fixes do I need to verify?,When do AI retries cost less than a human handoff?,https://a-samadi.com/studies/ai-retry-cost/#verified,single
+en,Can the total be right when a retry is on the wrong order?,When do AI retries cost less than a human handoff?,https://a-samadi.com/studies/ai-retry-cost/#order,single
+en,How much could your own team save?,When do AI retries cost less than a human handoff?,https://a-samadi.com/studies/ai-retry-cost/#next,single
+en,Which deadline would a reader take away?,Why did the AI summary miss a key clause?,https://a-samadi.com/studies/ai-summary-missing-clauses/,page
+en,Where should you look first?,Why did the AI summary miss a key clause?,https://a-samadi.com/studies/ai-summary-missing-clauses/#trace,single
+en,Can a one-word change reverse the answer?,Why did the AI summary miss a key clause?,https://a-samadi.com/studies/ai-summary-missing-clauses/#test,single
+en,Why did the amendment come third?,Why did the AI summary miss a key clause?,https://a-samadi.com/studies/ai-summary-missing-clauses/#selection,single
+en,When does a relevant match leave a gap?,Why did the AI summary miss a key clause?,https://a-samadi.com/studies/ai-summary-missing-clauses/#coverage,single
+en,Which cases are waiting?,Why did the AI summary miss a key clause?,https://a-samadi.com/studies/ai-summary-missing-clauses/#queue,single
+en,Where did the 520 minutes go?,"If AI saves 26 minutes a day, will you spend less?",https://a-samadi.com/studies/ai-time-savings/#results,single
+en,How many charges cover the AI fee?,"If AI saves 26 minutes a day, will you spend less?",https://a-samadi.com/studies/ai-time-savings/#recovery,shared
+en,What if the supplier rounds once a month?,"If AI saves 26 minutes a day, will you spend less?",https://a-samadi.com/studies/ai-time-savings/#recovery,shared
+en,Would two hours cover the reviews?,"If AI saves 26 minutes a day, will you spend less?",https://a-samadi.com/studies/ai-time-savings/#review-time,single
+en,How long would it take to review failures and tool errors?,"If AI saves 26 minutes a day, will you spend less?",https://a-samadi.com/studies/ai-time-savings/#tool-errors,single
+en,What can the average tell you?,"If AI saves 26 minutes a day, will you spend less?",https://a-samadi.com/studies/ai-time-savings/#method,single
+en,How does the sector compare?,What share of transport and storage firms use AI for logistics?,https://a-samadi.com/studies/ai-transport-storage-eu/#example,single
+en,Does rounding explain the gap in AI use for logistics?,What share of transport and storage firms use AI for logistics?,https://a-samadi.com/studies/ai-transport-storage-eu/#rates,single
+en,Did all 24 pallets leave the depot?,What share of transport and storage firms use AI for logistics?,https://a-samadi.com/studies/ai-transport-storage-eu/#review,single
+en,Can 24 scans leave one pallet unaccounted for?,What share of transport and storage firms use AI for logistics?,https://a-samadi.com/studies/ai-transport-storage-eu/#compare-files,single
+en,How often do two checks include the mistake?,Two AI suppliers tie. Which files would you check?,https://a-samadi.com/studies/ai-vendor-scorecard/#results,single
+en,Can two AI vendors both score 5/6 and still have a winner?,Two AI suppliers tie. Which files would you check?,https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results,single
+en,Which missing grade should I ask for first?,Two AI suppliers tie. Which files would you check?,https://a-samadi.com/studies/ai-vendor-scorecard/#ask-first,single
+en,Can two AI classifiers disagree and both be wrong?,Two AI suppliers tie. Which files would you check?,https://a-samadi.com/studies/ai-vendor-scorecard/#model-disagreement,single
+en,Can an AI pass 75% of tests and still fail every task at least once?,Two AI suppliers tie. Which files would you check?,https://a-samadi.com/studies/ai-vendor-scorecard/#repeated-runs,single
+en,Can an AI support agent pass three tests and fail the fourth?,Two AI suppliers tie. Which files would you check?,https://a-samadi.com/studies/ai-vendor-scorecard/#fourth-check,single
+en,How much extra review can you afford?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#cost,single
+en,Would the assistant stop a payment?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#documents,shared
+en,Did the answer flag the conflict?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#documents,shared
+en,Should we publish an 80% delivery rate?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#dashboard,single
+en,Did the correction reach the assistant?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#documents,shared
+en,Can 540 rows hide a missing AI test?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#trial-coverage,single
+en,What does a higher score hide?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#evaluate,shared
+en,Can an AI support agent pass twice and still fail?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#retest,single
+en,Which questions did the search update get wrong?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#search-test,single
+en,Could four correct answers be a lucky guess?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#photo-test,single
+en,What if the listing never reaches the reviewer?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#listing-search,single
+en,Did both answers cite the same page?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#evaluate,shared
+en,What can an adoption figure tell a buyer?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#adoption,single
+en,How do I cite a finding?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#cite,single
+en,Which file did I save?,Business AI research and tools,https://a-samadi.com/studies/business-ai/#file-version,single
+en,What does this study measure?,How much income goes to gross rent?,https://a-samadi.com/studies/rent-burden/#answer,single
+en,Who is in the denominator?,How much income goes to gross rent?,https://a-samadi.com/studies/rent-burden/#denominator,single
+en,Why 386 metros?,How much income goes to gross rent?,https://a-samadi.com/studies/rent-burden/#scope,single
+en,What should a reader keep uncertain?,How much income goes to gross rent?,https://a-samadi.com/studies/rent-burden/#limits,single
+en,Can someone reproduce the chart?,How much income goes to gross rent?,https://a-samadi.com/studies/rent-burden/#rebuild,single
+en,Which assumptions change the answer?,Rent vs owning: what do the cash-budget scenarios show?,https://a-samadi.com/studies/rent-own-2026/#assumption-title,single
+en,What happens under different rent assumptions?,Rent vs owning: what do the cash-budget scenarios show?,https://a-samadi.com/studies/rent-own-2026/#chart-title,single
+en,What does this calculation include?,Rent vs owning: what do the cash-budget scenarios show?,https://a-samadi.com/studies/rent-own-2026/,page
+en,Why show a range?,Rent vs owning: what do the cash-budget scenarios show?,https://a-samadi.com/studies/rent-own-2026/,page
+en,What remains outside the budget?,Rent vs owning: what do the cash-budget scenarios show?,https://a-samadi.com/studies/rent-own-2026/,page
+en,Which change matters most?,AI agent cost calculator for accepted results,https://a-samadi.com/tools/ai-agent-cost-calculator/,page
+en,Who can take the next request?,How much human review do AI agents need?,https://a-samadi.com/tools/ai-agent-review-budget/#cases,single
+en,Why can one review slot sit idle?,How much human review do AI agents need?,https://a-samadi.com/tools/ai-agent-review-budget/#example,single
+en,What if you include failures?,How much human review do AI agents need?,https://a-samadi.com/tools/ai-agent-review-budget/#research,single
+en,Can a team handle 180 reviews if the busiest trial needed 179?,How much human review do AI agents need?,https://a-samadi.com/tools/ai-agent-review-budget/#stress-title,single
+en,How do I convert checks into time?,How much human review do AI agents need?,https://a-samadi.com/tools/ai-agent-review-budget/#decision,single
+en,How much is a monthly API plan worth?,AI API subscription cost calculator,https://a-samadi.com/tools/ai-api-cost-calculator/#cases,single
+en,How much extra should I pay for API credit rollover?,AI API subscription cost calculator,https://a-samadi.com/tools/ai-api-cost-calculator/#carry-title,single
+en,How do I check a quote?,AI API subscription cost calculator,https://a-samadi.com/tools/ai-api-cost-calculator/#method,single
+en,What changes when the test excludes a whole case?,What does a two-document AI test miss?,https://a-samadi.com/tools/ai-document-sample/#compare,single
+en,Why keep the invoice in the test?,What does a two-document AI test miss?,https://a-samadi.com/tools/ai-document-sample/#chairs,single
+en,Did the model see the final bill?,What does a two-document AI test miss?,https://a-samadi.com/tools/ai-document-sample/#sources,single
+en,Does asking for a warning change the picture?,What does a two-document AI test miss?,https://a-samadi.com/tools/ai-document-sample/#requests,single
+en,Does quoting both amounts tell a buyer to wait?,What does a two-document AI test miss?,https://a-samadi.com/tools/ai-document-sample/#amounts,single
+en,What does this tell me?,Does your AI speak up?,https://a-samadi.com/tools/ai-document-test/,page
+en,What did the agent summary repeat?,Did you count the same AI cost twice?,https://a-samadi.com/tools/ai-duplicate-charges/#record,single
+en,Which two charges should you check first?,Did you count the same AI cost twice?,https://a-samadi.com/tools/ai-duplicate-charges/#checks,single
+en,When can you decide?,Did you count the same AI cost twice?,https://a-samadi.com/tools/ai-duplicate-charges/#method,single
+en,What should the assistant say?,Can an AI assistant oversell stock?,https://a-samadi.com/tools/ai-inventory-check/#rule,single
+en,When can two correct stock checks conflict?,Can an AI assistant oversell stock?,https://a-samadi.com/tools/ai-inventory-check/#levels,single
+en,How should a buyer grade the answers?,Can an AI assistant oversell stock?,https://a-samadi.com/tools/ai-inventory-check/#score,single
+en,Did every case get a result?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#orders-title,single
+en,How many files passed?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#files-title,single
+en,Which answers disappeared?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#search-title,single
+en,Did the fix last?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#fixes-title,single
+en,What work did a retry replace?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#retries-title,single
+en,Can one duplicate ticket erase the saving?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#distinct-question,single
+en,Would the invoice fall?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#invoice-title,single
+en,Does the model win at our review capacity?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#capacity-title,single
+en,Why did 190 requests fit while 184 left 8 waiting?,AI pilot checklist for buyers,https://a-samadi.com/tools/ai-pilot-checklist/#team-question,single
+en,Where did the spare minutes go?,Human review calculator for AI agents,https://a-samadi.com/tools/ai-review-capacity/#example,single
+en,How do I estimate review time and cost?,Human review calculator for AI agents,https://a-samadi.com/tools/ai-review-capacity/#method,single
+en,What do 42 extra tests buy?,AI support agent retest calculator,https://a-samadi.com/tools/ai-support-retest/#method,single
+en,Why does the calculator show different totals?,AI support agent retest calculator,https://a-samadi.com/tools/ai-support-retest/,page
+en,Why do the six rows add up to 243 runs with errors?,AI agent tool error rate calculator,https://a-samadi.com/tools/ai-tool-error-rate/#examples,single
+en,How do I calculate the tool error rate?,AI agent tool error rate calculator,https://a-samadi.com/tools/ai-tool-error-rate/#method,single
+en,Which firms saw the biggest increase?,AI use by firm size in 27 EU countries,https://a-samadi.com/tools/ai-use-by-firm-size/,page
+en,What would you tell a team of 80 in Spain?,AI use by firm size in 27 EU countries,https://a-samadi.com/tools/ai-use-by-firm-size/#spain,single
+en,Which firms led AI adoption in Spain?,AI use by firm size in 27 EU countries,https://a-samadi.com/tools/ai-use-by-firm-size/#growth,single
+en,Do most firms your size use AI?,AI use by firm size in 27 EU countries,https://a-samadi.com/tools/ai-use-by-firm-size/#peers,single
+en,How do the source files fit together?,AI use by firm size in 27 EU countries,https://a-samadi.com/tools/ai-use-by-firm-size/#files,single
+en,Why do Germany and Romania trade places?,AI use by technology in 27 EU countries,https://a-samadi.com/tools/ai-use-by-technology/#comparison,single
+en,Which AI technologies did EU firms use?,AI use by technology in 27 EU countries,https://a-samadi.com/tools/ai-use-by-technology/#technology,single
+en,Where do most AI users report three or more technologies?,AI use by technology in 27 EU countries,https://a-samadi.com/tools/ai-use-by-technology/#countries,single
+en,What share of booking confirmations were wrong?,Business AI data finder,https://a-samadi.com/tools/business-ai-data/#rates,single
+en,Which table measures human review time?,Business AI data finder,https://a-samadi.com/tools/business-ai-data/#review-time,single
+en,"Which model would you pick for 1,200 requests?",Compare two AI models for support tickets,https://a-samadi.com/tools/compare-ai-models/#cases,single
+en,Why can a model with fewer correct answers win?,Compare two AI models for support tickets,https://a-samadi.com/tools/compare-ai-models/#example,single
+en,How much can a change in the ticket mix matter?,Compare two AI models for support tickets,https://a-samadi.com/tools/compare-ai-models/#research,single
+en,Can you stop after checking 20 of 25 files?,Compare review queues with missing labels,https://a-samadi.com/tools/compare-review-queues/#cases,single
+en,What if the first 29 review choices are fixed?,Compare review queues with missing labels,https://a-samadi.com/tools/compare-review-queues/#next-reviews,single
+en,When can a support team stop earlier?,Compare review queues with missing labels,https://a-samadi.com/tools/compare-review-queues/#research,single
+en,What must stay fixed?,Compare review queues with missing labels,https://a-samadi.com/tools/compare-review-queues/#decision,single
+en,Which update keeps every earlier answer?,MRR and Recall@k calculator,https://a-samadi.com/tools/mrr-calculator/#choice,single
+en,Which update would you approve?,MRR and Recall@k calculator,https://a-samadi.com/tools/mrr-calculator/#check,single
+en,Can both scores rise while an answer disappears?,MRR and Recall@k calculator,https://a-samadi.com/tools/mrr-calculator/#example-results,single
+en,How do you calculate MRR and Recall?,MRR and Recall@k calculator,https://a-samadi.com/tools/mrr-calculator/#method,single
+en,What did the extra two results add?,What does RAG hit rate miss?,https://a-samadi.com/tools/rag-hit-rate/#compare,single
+en,Why did the signed quote matter?,What does RAG hit rate miss?,https://a-samadi.com/tools/rag-hit-rate/#deposit,single
+en,What counts as a complete file?,What does RAG hit rate miss?,https://a-samadi.com/tools/rag-hit-rate/#method,single
+en,What if both AI judges agree?,Can you spot a bad AI answer?,https://a-samadi.com/tools/review-ai-answers/#finding,single
+fa,چطور دو عرضه‌کنندهٔ هوش مصنوعی را با داده‌های خودم مقایسه کنم؟,دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟,https://a-samadi.com/fa/studies/ai-vendor-scorecard/#score-changes,single
+fa,چرا برای اثبات تساوی هر ۲۵ پرونده لازم بود؟,برای مقایسهٔ دو فهرست چند بررسی لازم است؟,https://a-samadi.com/fa/tools/compare-review-queues/#example,single
+fa,آیا مقایسهٔ ردیفی می‌تواند زیان را به شکل صرفه‌جویی نشان دهد؟,چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟,https://a-samadi.com/fa/studies/ai-retry-cost/#pairing,single
+fa,چرا فاصله افزایش یافت؟,آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟,https://a-samadi.com/fa/studies/ai-adoption-gap/,page
+fa,در گزارش هیئت‌مدیره کدام عدد را می‌آورید؟,آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟,https://a-samadi.com/fa/studies/ai-adoption-gap/,page
+fa,هزینهٔ بالا و کمبود تخصص در هوش مصنوعی چقدر هم‌پوشانی دارند؟,آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟,https://a-samadi.com/fa/studies/ai-adoption-gap/#cost-and-skills,single
+fa,نتیجه تا چه اندازه به فرض‌ها وابسته است؟,آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟,https://a-samadi.com/fa/studies/ai-adoption-gap/#limits,single
+fa,جلوگیری از ثبت رزرو دوم چه چیزی را تغییر داد؟,یک نوبت بازدید، دو پیام تأیید؟,https://a-samadi.com/fa/studies/ai-booking-confirmations/#example,single
+fa,چطور به ۷۰ ترتیب رسیدیم؟,یک نوبت بازدید، دو پیام تأیید؟,https://a-samadi.com/fa/studies/ai-booking-confirmations/#method,single
+fa,آیا به عامل اجازه می‌دهید سفارش را بفرستد؟,آیا هوش مصنوعی دوباره به همان لینک‌ها ارجاع می‌دهد؟,https://a-samadi.com/fa/studies/ai-citation-stability/#review,single
+fa,این مقایسه چه چیزی را نشان می‌دهد؟,آیا هوش مصنوعی دوباره به همان لینک‌ها ارجاع می‌دهد؟,https://a-samadi.com/fa/studies/ai-citation-stability/#method,single
+fa,آیا تیم دوم خودش زمان پاسخ را اندازه گرفته است؟,آیا هوش مصنوعی دوباره به همان لینک‌ها ارجاع می‌دهد؟,https://a-samadi.com/fa/studies/ai-citation-stability/#independent,single
+fa,چطور دقت پیوندهای منبع را در پاسخ هوش مصنوعی بسنجیم؟,آیا هوش مصنوعی دوباره به همان لینک‌ها ارجاع می‌دهد؟,https://a-samadi.com/fa/studies/ai-citation-stability/#section-links,single
+fa,وضع این بخش در مقایسه با بقیه چگونه است؟,هوش مصنوعی در امور اداری شرکت‌های ساختمانی چقدر رایج است؟,https://a-samadi.com/fa/studies/ai-construction-eu/#example,single
+fa,برای برآورد بازار ساخت‌وساز از کدام نرخ استفاده کنیم؟,هوش مصنوعی در امور اداری شرکت‌های ساختمانی چقدر رایج است؟,https://a-samadi.com/fa/studies/ai-construction-eu/#rates,single
+fa,کدام تعداد را در سفارش ثبت می‌کنید؟,هوش مصنوعی در امور اداری شرکت‌های ساختمانی چقدر رایج است؟,https://a-samadi.com/fa/studies/ai-construction-eu/#review,single
+fa,آیا یکسان بودن تعداد درها، تأیید تغییر را ثابت می‌کند؟,هوش مصنوعی در امور اداری شرکت‌های ساختمانی چقدر رایج است؟,https://a-samadi.com/fa/studies/ai-construction-eu/#compare-files,single
+fa,کدام تیکت‌ها را حل‌شده می‌شماریم؟,با بازگشت چند تیکت انتخابتان عوض می‌شود؟,https://a-samadi.com/fa/studies/ai-cost-per-resolution/#results,single
+fa,می‌توان پیش از پایان هفت روز تصمیم گرفت؟,با بازگشت چند تیکت انتخابتان عوض می‌شود؟,https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision,shared
+fa,اگر یک تیکت مرتبط از قلم بیفتد چه می‌شود؟,با بازگشت چند تیکت انتخابتان عوض می‌شود؟,https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision,shared
+fa,حل همه تیکت‌ها با کدام طرح پشتیبانی هوش مصنوعی ارزان‌تر است؟,با بازگشت چند تیکت انتخابتان عوض می‌شود؟,https://a-samadi.com/fa/studies/ai-cost-per-resolution/#finish,single
+fa,اگر در هر دو طرح هنوز مواردی در انتظار تأیید باشند، چه کنیم؟,با بازگشت چند تیکت انتخابتان عوض می‌شود؟,https://a-samadi.com/fa/studies/ai-cost-per-resolution/#pending,single
+fa,آیا با میانگین یکسان نتیجه فرق می‌کند؟,با میانگین ۹۷٪، آیا ۹۵٪ سندها دست‌کم ۹۵٪ امتیاز گرفتند؟,https://a-samadi.com/fa/studies/ai-document-accuracy/#results,single
+fa,اگر گزارش امتیازها را گرد کند چه می‌شود؟,با میانگین ۹۷٪، آیا ۹۵٪ سندها دست‌کم ۹۵٪ امتیاز گرفتند؟,https://a-samadi.com/fa/studies/ai-document-accuracy/#decision,single
+fa,آیا JSON معتبر می‌تواند مقدار نادرست داشته باشد؟,با میانگین ۹۷٪، آیا ۹۵٪ سندها دست‌کم ۹۵٪ امتیاز گرفتند؟,https://a-samadi.com/fa/studies/ai-document-accuracy/#schema,single
+fa,چه زمانی از سامانهٔ پشتیبان استفاده کنیم؟,با میانگین ۹۷٪، آیا ۹۵٪ سندها دست‌کم ۹۵٪ امتیاز گرفتند؟,https://a-samadi.com/fa/studies/ai-document-accuracy/#fallback,single
+fa,آیا سه سامانهٔ هوش مصنوعی می‌توانند بر مقداری توافق کنند که با پاسخ مرجع سند فرق دارد؟,با میانگین ۹۷٪، آیا ۹۵٪ سندها دست‌کم ۹۵٪ امتیاز گرفتند؟,https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement,single
+fa,از تأمین‌کننده چه بخواهم؟,با میانگین ۹۷٪، آیا ۹۵٪ سندها دست‌کم ۹۵٪ امتیاز گرفتند؟,https://a-samadi.com/fa/studies/ai-document-accuracy/#next,single
+fa,پاسخ چند بار هر دو طرف اختلاف را مشخص کرد؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/,page
+fa,چه پاسخی را هشدار روشن حساب کردیم؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/,page
+fa,با تغییر درخواست چه اتفاقی افتاد؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/,page
+fa,وقتی تفاوت سندها دلیل روشنی دارد چه می‌شود؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/,page
+fa,کدام اختلاف‌ها بیشتر از قلم افتادند؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/,page
+fa,در طراحی ابزار چه تغییری می‌دهم؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/,page
+fa,هر مدل چه چیزی دریافت کرد؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/#method,shared
+fa,نتیجهٔ ۲۰ بستهٔ خصوصی چه بود؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/#method,shared
+fa,نتیجه چقدر به داوری وابسته است؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/#method,shared
+fa,در تکرار چه اتفاقی افتاد؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/#method,shared
+fa,کدام پرسش پیش‌تر بررسی شده بود؟,در آزمون ما با یک دستور کوتاه، هشدارهای روشن از ۵۶٪ به ۹۴٪ رسید,https://a-samadi.com/fa/studies/ai-document-conflicts/,page
+fa,کدام دستورها بعد از انتقال کار باقی ماندند؟,آیا هوش مصنوعی دستور را دیده بود؟,https://a-samadi.com/fa/studies/ai-instruction-test/#coverage,single
+fa,آیا حدس زدن می‌تواند امتیاز بیشتری بگیرد؟,آیا هوش مصنوعی دستور را دیده بود؟,https://a-samadi.com/fa/studies/ai-instruction-test/#scoring,single
+fa,چگونه دو راه‌حل را مقایسه کنیم؟,آیا هوش مصنوعی دستور را دیده بود؟,https://a-samadi.com/fa/studies/ai-instruction-test/#method,single
+fa,آیا فروشنده می‌تواند با حفظ کردن شناسه‌ها هر هشت پاسخ را درست بدهد؟,آیا هوش مصنوعی دستور را دیده بود؟,https://a-samadi.com/fa/studies/ai-instruction-test/#case-ids,single
+fa,فنجان ترک‌خورده چه ربطی به خودپرداز دارد؟,جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟,https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question,single
+fa,اگر ارزیاب پاسخ دیگری را مفید بداند چه می‌شود؟,جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟,https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results,shared
+fa,اول کدام نتیجه را بررسی کنیم؟,جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟,https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results,shared
+fa,اول کدام نتیجهٔ جست‌وجو را بررسی کنیم؟,جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟,https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order,single
+fa,از تأمین‌کننده خروجی چند نتیجه جست‌وجو را بخواهیم؟,جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟,https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#export,single
+fa,با افزایش امتیاز جست‌وجو، چند پرسش ممکن است پاسخ خود را از دست بدهند؟,جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟,https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#score-changes,single
+fa,آیا ممکن است آزمون اصلاح جست‌وجو موفق باشد اما خطای قبلی بماند؟,جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟,https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#repair,single
+fa,پاسخ‌ها را چطور شمردم؟,جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟,https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#method,single
+fa,چند آگهی درست از فهرست خارج شدند؟,چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟,https://a-samadi.com/fa/studies/ai-property-id-search/#example,single
+fa,وقتی تعداد جبران می‌شود، کدام آگهی‌ها هنوز پیدا نمی‌شوند؟,چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟,https://a-samadi.com/fa/studies/ai-property-id-search/#comparison,single
+fa,برای یافتن ۶۱۲ آگهی چند ردیف باید دید؟,چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟,https://a-samadi.com/fa/studies/ai-property-id-search/#workload,single
+fa,پیش از مراجعه به پروندهٔ ملک، چند نتیجهٔ جست‌وجو را بررسی کنیم؟,چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟,https://a-samadi.com/fa/studies/ai-property-id-search/#lookup,single
+fa,آیا با تعداد بازبینی یکسان، خطاهای تطبیق ملک هم یکسان‌اند؟,چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟,https://a-samadi.com/fa/studies/ai-property-id-search/#false-matches,single
+fa,بازبین به آگهی درست دسترسی دارد؟,چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟,https://a-samadi.com/fa/studies/ai-property-id-search/#review,single
+fa,آیا ممکن است عکس‌های آگهی درست باشند اما عکس اول اشتباه باشد؟,چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟,https://a-samadi.com/fa/studies/ai-property-id-search/#covers,single
+fa,وضع این بخش در مقایسه با بقیه چگونه است؟,چند درصد از شرکت‌های املاک از هوش مصنوعی برای بازاریابی یا فروش استفاده می‌کنند؟,https://a-samadi.com/fa/studies/ai-real-estate-eu/#example,single
+fa,آیا ضرب دو درصد می‌تواند نتیجهٔ مقایسه را وارونه کند؟,چند درصد از شرکت‌های املاک از هوش مصنوعی برای بازاریابی یا فروش استفاده می‌کنند؟,https://a-samadi.com/fa/studies/ai-real-estate-eu/#rates,single
+fa,آیا این آگهی را منتشر می‌کنید؟,چند درصد از شرکت‌های املاک از هوش مصنوعی برای بازاریابی یا فروش استفاده می‌کنند؟,https://a-samadi.com/fa/studies/ai-real-estate-eu/#review,single
+fa,کدام سند اجازه می‌دهد در آگهی از منظرهٔ دریا بگوییم؟,چند درصد از شرکت‌های املاک از هوش مصنوعی برای بازاریابی یا فروش استفاده می‌کنند؟,https://a-samadi.com/fa/studies/ai-real-estate-eu/#compare-files,single
+fa,از عرضه‌کننده چه مقایسه‌ای بخواهیم؟,آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟,https://a-samadi.com/fa/studies/ai-repeat-purchase/#results,single
+fa,اگر فقط ۵۰ مورد را بررسی کنیم چه می‌شود؟,آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟,https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity,single
+fa,شش پیش‌بینی درست اضافه در کدام بخش فهرست بودند؟,آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟,https://a-samadi.com/fa/studies/ai-repeat-purchase/#next,single
+fa,آزمون چگونه انجام شد؟,آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟,https://a-samadi.com/fa/studies/ai-repeat-purchase/#method,single
+fa,تلاش دوم جای کدام کار را گرفت؟,چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟,https://a-samadi.com/fa/studies/ai-retry-cost/#results,single
+fa,چرا نقشهٔ سوم تعیین‌کننده است؟,چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟,https://a-samadi.com/fa/studies/ai-retry-cost/#decision,single
+fa,با احتساب بازبینی انسانی، هزینهٔ هر نتیجهٔ پذیرفته‌شده در تلاش مجدد چقدر است؟,چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟,https://a-samadi.com/fa/studies/ai-retry-cost/#review,single
+fa,برای کدام درخواست‌های ناموفق دوباره از هوش مصنوعی استفاده کنیم؟,چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟,https://a-samadi.com/fa/studies/ai-retry-cost/#routing,single
+fa,چند مورد از ده موفقیت را باید بررسی کنم؟,چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟,https://a-samadi.com/fa/studies/ai-retry-cost/#verified,single
+fa,ممکن است جمع هزینه درست باشد ولی هزینهٔ یک تلاش به سفارش اشتباه برسد؟,چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟,https://a-samadi.com/fa/studies/ai-retry-cost/#order,single
+fa,تیم شما چقدر می‌تواند صرفه‌جویی کند؟,چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟,https://a-samadi.com/fa/studies/ai-retry-cost/#next,single
+fa,خواننده کدام مهلت را می‌بیند؟,چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟,https://a-samadi.com/fa/studies/ai-summary-missing-clauses/,page
+fa,بررسی را از کجا شروع کنیم؟,چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟,https://a-samadi.com/fa/studies/ai-summary-missing-clauses/#trace,single
+fa,آیا تغییر یک واژه پاسخ را عوض می‌کند؟,چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟,https://a-samadi.com/fa/studies/ai-summary-missing-clauses/#test,single
+fa,چرا الحاقیه سوم شد؟,چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟,https://a-samadi.com/fa/studies/ai-summary-missing-clauses/#selection,single
+fa,چه وقت یک نتیجهٔ مرتبط کافی نیست؟,چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟,https://a-samadi.com/fa/studies/ai-summary-missing-clauses/#coverage,single
+fa,کدام پرونده‌ها منتظرند؟,چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟,https://a-samadi.com/fa/studies/ai-summary-missing-clauses/#queue,single
+fa,چه شد که ۵۲۰ دقیقه نتیجهٔ یکسانی نداشت؟,اگر هوش مصنوعی روزی ۲۶ دقیقه وقت آزاد کند، هزینه کمتر می‌شود؟,https://a-samadi.com/fa/studies/ai-time-savings/#results,single
+fa,با حذف چند نیم‌ساعت، هزینهٔ ابزار جبران می‌شود؟,اگر هوش مصنوعی روزی ۲۶ دقیقه وقت آزاد کند، هزینه کمتر می‌شود؟,https://a-samadi.com/fa/studies/ai-time-savings/#recovery,shared
+fa,اگر پیمانکار فقط آخر ماه زمان را گرد کند چطور؟,اگر هوش مصنوعی روزی ۲۶ دقیقه وقت آزاد کند، هزینه کمتر می‌شود؟,https://a-samadi.com/fa/studies/ai-time-savings/#recovery,shared
+fa,آیا دو ساعت برای بررسی کافی است؟,اگر هوش مصنوعی روزی ۲۶ دقیقه وقت آزاد کند، هزینه کمتر می‌شود؟,https://a-samadi.com/fa/studies/ai-time-savings/#review-time,single
+fa,بررسی موارد مردود و خطاهای ابزار چقدر وقت می‌گیرد؟,اگر هوش مصنوعی روزی ۲۶ دقیقه وقت آزاد کند، هزینه کمتر می‌شود؟,https://a-samadi.com/fa/studies/ai-time-savings/#tool-errors,single
+fa,از میانگین چه می‌فهمیم؟,اگر هوش مصنوعی روزی ۲۶ دقیقه وقت آزاد کند، هزینه کمتر می‌شود؟,https://a-samadi.com/fa/studies/ai-time-savings/#method,single
+fa,وضع این بخش در مقایسه با بقیه چگونه است؟,چند درصد از شرکت‌های حمل‌ونقل و انبارداری برای لجستیک از هوش مصنوعی استفاده می‌کنند؟,https://a-samadi.com/fa/studies/ai-transport-storage-eu/#example,single
+fa,آیا گرد کردن اعداد اختلاف نرخ‌ها در لجستیک را توضیح می‌دهد؟,چند درصد از شرکت‌های حمل‌ونقل و انبارداری برای لجستیک از هوش مصنوعی استفاده می‌کنند؟,https://a-samadi.com/fa/studies/ai-transport-storage-eu/#rates,single
+fa,آیا هر ۲۴ پالت از انبار خارج شدند؟,چند درصد از شرکت‌های حمل‌ونقل و انبارداری برای لجستیک از هوش مصنوعی استفاده می‌کنند؟,https://a-samadi.com/fa/studies/ai-transport-storage-eu/#review,single
+fa,آیا با ۲۴ اسکن ممکن است هنوز یک پالت ثبت نشده باشد؟,چند درصد از شرکت‌های حمل‌ونقل و انبارداری برای لجستیک از هوش مصنوعی استفاده می‌کنند؟,https://a-samadi.com/fa/studies/ai-transport-storage-eu/#compare-files,single
+fa,در چند حالت، پروندهٔ اشتباه بین دو انتخاب است؟,دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟,https://a-samadi.com/fa/studies/ai-vendor-scorecard/#results,shared
+fa,پیش از خرید چه بخواهیم؟,دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟,https://a-samadi.com/fa/studies/ai-vendor-scorecard/#results,shared
+fa,آیا با پنج قبولی از شش سفارش برای هر دو فروشنده، باز هم یکی برنده می‌شود؟,دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟,https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results,single
+fa,اول کدام نتیجهٔ غایب را بخواهم؟,دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟,https://a-samadi.com/fa/studies/ai-vendor-scorecard/#ask-first,single
+fa,آیا ممکن است دو مدل هوش مصنوعی با هم مخالف باشند و هر دو اشتباه کنند؟,دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟,https://a-samadi.com/fa/studies/ai-vendor-scorecard/#model-disagreement,single
+fa,آیا هوش مصنوعی می‌تواند در ۷۵ درصد آزمون‌ها موفق شود و در هر کار دست‌کم یک بار خطا کند؟,دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟,https://a-samadi.com/fa/studies/ai-vendor-scorecard/#repeated-runs,single
+fa,آیا دستیار پشتیبانی هوش مصنوعی ممکن است سه بار موفق شود و بار چهارم اشتباه کند؟,دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟,https://a-samadi.com/fa/studies/ai-vendor-scorecard/#fourth-check,single
+fa,چقدر فرصت بازبینی بیشتر دارید؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#cost,single
+fa,آیا دستیار پرداخت را متوقف می‌کند؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#documents,shared
+fa,آیا پاسخ اختلاف را گزارش کرد؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#documents,shared
+fa,آیا نرخ تحویل ۸۰٪ را منتشر کنیم؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#dashboard,single
+fa,آیا اصلاحیه به دستیار رسید؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#documents,shared
+fa,چطور ممکن است در فایل ۵۴۰ ردیفی، بخشی از آزمون هوش مصنوعی جا افتاده باشد؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#trial-coverage,single
+fa,امتیاز بالاتر چه چیزی را پنهان می‌کند؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#evaluate,shared
+fa,آیا دستیار هوش مصنوعی پس از دو بار موفقیت هم ممکن است خطا کند؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#retest,single
+fa,بعد از به‌روزرسانی جست‌وجو، کدام سؤال‌ها به صفحهٔ اشتباه می‌رسند؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#search-test,single
+fa,آیا ممکن است هر چهار پاسخ اتفاقی درست باشند؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#photo-test,single
+fa,اگر کارشناس آگهی درست را نبیند، چه چیزی را تأیید می‌کند؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#listing-search,single
+fa,آیا هر دو پاسخ به همان صفحه ارجاع دادند؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#evaluate,shared
+fa,آمار استفاده از هوش مصنوعی چه کمکی به خریدار می‌کند؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#adoption,single
+fa,چطور به یک یافته ارجاع بدهم؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#cite,single
+fa,کدام نسخه را ذخیره کرده‌ام؟,پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/studies/business-ai/#file-version,single
+fa,کدام فرض‌ها پاسخ را تغییر می‌دهند؟,اجاره در برابر مالکیت: سناریوهای بودجه چه می‌گویند؟,https://a-samadi.com/fa/studies/rent-own-2026/#assumption-title,single
+fa,با فرض‌های متفاوت اجاره چه اتفاقی می‌افتد؟,اجاره در برابر مالکیت: سناریوهای بودجه چه می‌گویند؟,https://a-samadi.com/fa/studies/rent-own-2026/#chart-title,single
+fa,این محاسبه چه چیزهایی را در بر می‌گیرد؟,اجاره در برابر مالکیت: سناریوهای بودجه چه می‌گویند؟,https://a-samadi.com/fa/studies/rent-own-2026/,page
+fa,چرا یک بازه نمایش داده می‌شود؟,اجاره در برابر مالکیت: سناریوهای بودجه چه می‌گویند؟,https://a-samadi.com/fa/studies/rent-own-2026/,page
+fa,چه چیزهایی خارج از بودجه می‌مانند؟,اجاره در برابر مالکیت: سناریوهای بودجه چه می‌گویند؟,https://a-samadi.com/fa/studies/rent-own-2026/,page
+fa,چه عددی در هر خانه بنویسم؟,ماشین حساب هزینه ایجنت هوش مصنوعی برای هر نتیجه,https://a-samadi.com/fa/tools/ai-agent-cost-calculator/,page
+fa,کدام تغییر بیشتر صرفه دارد؟,ماشین حساب هزینه ایجنت هوش مصنوعی برای هر نتیجه,https://a-samadi.com/fa/tools/ai-agent-cost-calculator/,page
+fa,محاسبه را چطور کنترل کنم؟,ماشین حساب هزینه ایجنت هوش مصنوعی برای هر نتیجه,https://a-samadi.com/fa/tools/ai-agent-cost-calculator/,page
+fa,درخواست بعدی را چه کسی می‌تواند بررسی کند؟,دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟,https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases,single
+fa,چرا ممکن است بخشی از ظرفیت خالی بماند؟,دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟,https://a-samadi.com/fa/tools/ai-agent-review-budget/#example,single
+fa,اگر اجراهای ناموفق را هم حساب کنید چه می‌شود؟,دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟,https://a-samadi.com/fa/tools/ai-agent-review-budget/#research,single
+fa,اگر در شلوغ‌ترین نوبت ۱۷۹ درخواست داشتیم، ظرفیت ۱۸۰ بازبینی کافی است؟,دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟,https://a-samadi.com/fa/tools/ai-agent-review-budget/#stress-title,single
+fa,چطور تعداد بررسی را به زمان تبدیل کنم؟,دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟,https://a-samadi.com/fa/tools/ai-agent-review-budget/#decision,single
+fa,سقف حق اشتراک ماهانه چقدر است؟,محاسبهٔ هزینهٔ اشتراک API هوش مصنوعی,https://a-samadi.com/fa/tools/ai-api-cost-calculator/#cases,single
+fa,برای انتقال اعتبار اشتراک به ماه بعد چقدر بیشتر بدهم؟,محاسبهٔ هزینهٔ اشتراک API هوش مصنوعی,https://a-samadi.com/fa/tools/ai-api-cost-calculator/#carry-title,single
+fa,پیشنهاد فروشنده را چطور بررسی کنم؟,محاسبهٔ هزینهٔ اشتراک API هوش مصنوعی,https://a-samadi.com/fa/tools/ai-api-cost-calculator/#method,single
+fa,با حذف یک پروندهٔ کامل چه تغییری رخ می‌دهد؟,آزمون دو سندی هوش مصنوعی چه کم دارد؟,https://a-samadi.com/fa/tools/ai-document-sample/#compare,single
+fa,چرا باید صورتحساب را هم دید؟,آزمون دو سندی هوش مصنوعی چه کم دارد؟,https://a-samadi.com/fa/tools/ai-document-sample/#chairs,single
+fa,آیا مدل صورتحساب نهایی را دیده بود؟,آزمون دو سندی هوش مصنوعی چه کم دارد؟,https://a-samadi.com/fa/tools/ai-document-sample/#sources,single
+fa,آیا درخواست هشدار نتیجه را عوض می‌کند؟,آزمون دو سندی هوش مصنوعی چه کم دارد؟,https://a-samadi.com/fa/tools/ai-document-sample/#requests,single
+fa,آیا با ذکر هر دو مبلغ، خریدار متوجه می‌شود که باید دست نگه دارد؟,آزمون دو سندی هوش مصنوعی چه کم دارد؟,https://a-samadi.com/fa/tools/ai-document-sample/#amounts,single
+fa,از این آزمون چه می‌فهمم؟,هوش مصنوعی شما اختلاف را می‌گوید؟,https://a-samadi.com/fa/tools/ai-document-test/,page
+fa,چه هزینه‌ای در خلاصهٔ کار عامل تکرار شد؟,هزینهٔ هوش مصنوعی را دو بار حساب کرده‌اید؟,https://a-samadi.com/fa/tools/ai-duplicate-charges/#record,single
+fa,ابتدا کدام دو هزینه را بررسی کنیم؟,هزینهٔ هوش مصنوعی را دو بار حساب کرده‌اید؟,https://a-samadi.com/fa/tools/ai-duplicate-charges/#checks,single
+fa,چه زمانی می‌توان تصمیم گرفت؟,هزینهٔ هوش مصنوعی را دو بار حساب کرده‌اید؟,https://a-samadi.com/fa/tools/ai-duplicate-charges/#method,single
+fa,دستیار چه پاسخی بدهد؟,آیا هوش مصنوعی بیش از موجودی می‌فروشد؟,https://a-samadi.com/fa/tools/ai-inventory-check/#rule,single
+fa,چه زمانی دو بررسی درست به کمبود موجودی می‌انجامد؟,آیا هوش مصنوعی بیش از موجودی می‌فروشد؟,https://a-samadi.com/fa/tools/ai-inventory-check/#levels,single
+fa,خریدار چطور پاسخ‌ها را ارزیابی کند؟,آیا هوش مصنوعی بیش از موجودی می‌فروشد؟,https://a-samadi.com/fa/tools/ai-inventory-check/#score,single
+fa,آیا هر مورد نتیجه دارد؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#orders-title,single
+fa,چند پرونده قبول شدند؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#files-title,single
+fa,کدام پاسخ‌ها از دست رفتند؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#search-title,single
+fa,آیا مشکل دوباره پیش آمد؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#fixes-title,single
+fa,تلاش دوباره جای کدام کار را گرفت؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#retries-title,single
+fa,آیا یک تیکت تکراری می‌تواند صرفه‌جویی را از بین ببرد؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#distinct-question,single
+fa,آیا مبلغ صورت‌حساب کم می‌شود؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#invoice-title,single
+fa,با ظرفیت بررسی ما هم مدل برنده است؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#capacity-title,single
+fa,چرا ظرفیت برای ۱۹۰ درخواست کافی بود ولی از ۱۸۴ درخواست، ۸ مورد در صف ماند؟,چک‌لیست ارزیابی آزمایشی هوش مصنوعی,https://a-samadi.com/fa/tools/ai-pilot-checklist/#team-question,single
+fa,وقت اضافه کجا رفت؟,محاسبه زمان بازبینی دستیار هوش مصنوعی,https://a-samadi.com/fa/tools/ai-review-capacity/#example,single
+fa,زمان و هزینهٔ بازبینی را چطور حساب کنم؟,محاسبه زمان بازبینی دستیار هوش مصنوعی,https://a-samadi.com/fa/tools/ai-review-capacity/#method,single
+fa,۴۲ آزمون اضافه چه فایده‌ای داشت؟,ماشین‌حساب آزمون دوبارهٔ دستیار پشتیبانی,https://a-samadi.com/fa/tools/ai-support-retest/#method,single
+fa,چرا اعداد ماشین‌حساب متفاوت‌اند؟,ماشین‌حساب آزمون دوبارهٔ دستیار پشتیبانی,https://a-samadi.com/fa/tools/ai-support-retest/,page
+fa,چرا مجموع اجراهای دارای خطا در شش ردیف به ۲۴۳ می‌رسد؟,محاسبهٔ نرخ خطای ابزار در عامل هوش مصنوعی,https://a-samadi.com/fa/tools/ai-tool-error-rate/#examples,single
+fa,نرخ خطای ابزار را چطور حساب کنیم؟,محاسبهٔ نرخ خطای ابزار در عامل هوش مصنوعی,https://a-samadi.com/fa/tools/ai-tool-error-rate/#method,single
+fa,کدام گروه بیشترین افزایش را داشت؟,کاربرد هوش مصنوعی در شرکت‌های اروپایی,https://a-samadi.com/fa/tools/ai-use-by-firm-size/,page
+fa,به یک شرکت ۸۰ نفره در اسپانیا چه می‌گویید؟,کاربرد هوش مصنوعی در شرکت‌های اروپایی,https://a-samadi.com/fa/tools/ai-use-by-firm-size/#spain,single
+fa,کدام شرکت‌ها در اسپانیا در استفاده از هوش مصنوعی پیشتاز بودند؟,کاربرد هوش مصنوعی در شرکت‌های اروپایی,https://a-samadi.com/fa/tools/ai-use-by-firm-size/#growth,single
+fa,آیا بیشتر شرکت‌های هم‌اندازهٔ شما از هوش مصنوعی استفاده می‌کنند؟,کاربرد هوش مصنوعی در شرکت‌های اروپایی,https://a-samadi.com/fa/tools/ai-use-by-firm-size/#peers,single
+fa,هر پرونده چه اطلاعاتی دارد؟,کاربرد هوش مصنوعی در شرکت‌های اروپایی,https://a-samadi.com/fa/tools/ai-use-by-firm-size/#files,single
+fa,چرا جای آلمان و رومانی عوض می‌شود؟,کاربرد فناوری‌های هوش مصنوعی در اروپا,https://a-samadi.com/fa/tools/ai-use-by-technology/#comparison,single
+fa,شرکت‌های اتحادیهٔ اروپا از چه فناوری‌هایی استفاده کردند؟,کاربرد فناوری‌های هوش مصنوعی در اروپا,https://a-samadi.com/fa/tools/ai-use-by-technology/#technology,single
+fa,در کدام کشورها بیشتر شرکت‌های کاربر هوش مصنوعی از دست‌کم سه فناوری استفاده می‌کنند؟,کاربرد فناوری‌های هوش مصنوعی در اروپا,https://a-samadi.com/fa/tools/ai-use-by-technology/#countries,single
+fa,ادعای فروشنده را چطور بررسی کنیم؟,کاربرد فناوری‌های هوش مصنوعی در اروپا,https://a-samadi.com/fa/tools/ai-use-by-technology/#buyer,single
+fa,چند درصد از تأییدهای رزرو اشتباه بود؟,جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/tools/business-ai-data/#rates,single
+fa,زمان بازبینی انسانی را در کدام جدول پیدا کنم؟,جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار,https://a-samadi.com/fa/tools/business-ai-data/#review-time,single
+fa,برای ۱٬۲۰۰ درخواست کدام مدل را انتخاب می‌کنید؟,مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری,https://a-samadi.com/fa/tools/compare-ai-models/#cases,single
+fa,چرا مدلی با پاسخ درست کمتر ممکن است جلو بیفتد؟,مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری,https://a-samadi.com/fa/tools/compare-ai-models/#example,single
+fa,تغییر سهم موضوع‌ها چقدر روی نتیجه اثر دارد؟,مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری,https://a-samadi.com/fa/tools/compare-ai-models/#research,single
+fa,قبل از تغییر مدل چه چیزی را بررسی کنیم؟,مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری,https://a-samadi.com/fa/tools/compare-ai-models/#decision,single
+fa,بعد از بررسی ۲۰ پرونده از ۲۵ پرونده می‌توانیم متوقف شویم؟,برای مقایسهٔ دو فهرست چند بررسی لازم است؟,https://a-samadi.com/fa/tools/compare-review-queues/#cases,single
+fa,اگر ۲۹ پروندهٔ اول از قبل انتخاب شده باشند، چه کنیم؟,برای مقایسهٔ دو فهرست چند بررسی لازم است؟,https://a-samadi.com/fa/tools/compare-review-queues/#next-reviews,single
+fa,تیم پشتیبانی چه زمانی زودتر به نتیجه می‌رسد؟,برای مقایسهٔ دو فهرست چند بررسی لازم است؟,https://a-samadi.com/fa/tools/compare-review-queues/#research,single
+fa,چه چیزهایی باید ثابت بمانند؟,برای مقایسهٔ دو فهرست چند بررسی لازم است؟,https://a-samadi.com/fa/tools/compare-review-queues/#decision,single
+fa,کدام تغییر همهٔ پاسخ‌های قبلی را حفظ می‌کند؟,ماشین‌حساب MRR و Recall برای جست‌وجو,https://a-samadi.com/fa/tools/mrr-calculator/#choice,single
+fa,کدام تغییر را تأیید می‌کنید؟,ماشین‌حساب MRR و Recall برای جست‌وجو,https://a-samadi.com/fa/tools/mrr-calculator/#check,single
+fa,ممکن است هر دو امتیاز بهتر شوند و پاسخی از دست برود؟,ماشین‌حساب MRR و Recall برای جست‌وجو,https://a-samadi.com/fa/tools/mrr-calculator/#example-results,single
+fa,چطور MRR و Recall را محاسبه کنیم؟,ماشین‌حساب MRR و Recall برای جست‌وجو,https://a-samadi.com/fa/tools/mrr-calculator/#method,single
+fa,دو نتیجهٔ بیشتر چه چیزی به دست داد؟,نرخ موفقیت در RAG چه چیزی را نشان نمی‌دهد؟,https://a-samadi.com/fa/tools/rag-hit-rate/#compare,single
+fa,چرا پیشنهاد امضاشده مهم بود؟,نرخ موفقیت در RAG چه چیزی را نشان نمی‌دهد؟,https://a-samadi.com/fa/tools/rag-hit-rate/#deposit,single
+fa,پرونده چه زمانی کامل است؟,نرخ موفقیت در RAG چه چیزی را نشان نمی‌دهد؟,https://a-samadi.com/fa/tools/rag-hit-rate/#method,single
+ar,كيف أقارن بين مورّدين للذكاء الاصطناعي باستخدام بياناتي؟,تعادل نظامان. أي ملفين تراجع؟,https://a-samadi.com/ar/studies/ai-vendor-scorecard/#score-changes,single
+ar,لماذا احتجنا إلى فحص الملفات الـ٢٥ كلها لإثبات التعادل؟,كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟,https://a-samadi.com/ar/tools/compare-review-queues/#example,single
+ar,هل يمكن أن تُظهر المطابقة حسب الصف الخسارة على أنها توفير؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#pairing,single
+ar,ماذا تغيّر عندما منع التقويم الحجز الثاني؟,موعد معاينة واحد وتأكيدان؟,https://a-samadi.com/ar/studies/ai-booking-confirmations/#example,single
+ar,من أين جاء العدد ٧٠؟,موعد معاينة واحد وتأكيدان؟,https://a-samadi.com/ar/studies/ai-booking-confirmations/#method,single
+ar,هل تسمح للوكيل بإرسال الطلب؟,هل يستشهد الذكاء الاصطناعي بالروابط نفسها مرتين؟,https://a-samadi.com/ar/studies/ai-citation-stability/#review,single
+ar,ماذا تبيّن المقارنة؟,هل يستشهد الذكاء الاصطناعي بالروابط نفسها مرتين؟,https://a-samadi.com/ar/studies/ai-citation-stability/#method,single
+ar,هل قاس الفريق الثاني زمن الرد مرة أخرى؟,هل يستشهد الذكاء الاصطناعي بالروابط نفسها مرتين؟,https://a-samadi.com/ar/studies/ai-citation-stability/#independent,single
+ar,كيف تفحص دقّة روابط المصادر في إجابة الذكاء الاصطناعي؟,هل يستشهد الذكاء الاصطناعي بالروابط نفسها مرتين؟,https://a-samadi.com/ar/studies/ai-citation-stability/#section-links,single
+ar,كيف يقارن القطاع بالمعدّل الأوروبي؟,ما مدى استخدام الذكاء الاصطناعي في إدارة شركات البناء؟,https://a-samadi.com/ar/studies/ai-construction-eu/#example,single
+ar,أي نسبة نستخدم لتقدير سوق البناء؟,ما مدى استخدام الذكاء الاصطناعي في إدارة شركات البناء؟,https://a-samadi.com/ar/studies/ai-construction-eu/#rates,single
+ar,ما الكمية التي تسجّلها في الطلب؟,ما مدى استخدام الذكاء الاصطناعي في إدارة شركات البناء؟,https://a-samadi.com/ar/studies/ai-construction-eu/#review,single
+ar,هل تطابق عدد الأبواب يثبت اعتماد التعديل؟,ما مدى استخدام الذكاء الاصطناعي في إدارة شركات البناء؟,https://a-samadi.com/ar/studies/ai-construction-eu/#compare-files,single
+ar,متى تُحسب التذكرة محلولة؟,كم تذكرة يجب أن تعود ليتغيّر اختيارك؟,https://a-samadi.com/ar/studies/ai-cost-per-resolution/#results,single
+ar,هل يمكن الاختيار قبل انقضاء الأيام السبعة؟,كم تذكرة يجب أن تعود ليتغيّر اختيارك؟,https://a-samadi.com/ar/studies/ai-cost-per-resolution/#decision,shared
+ar,ماذا لو فاتتك تذكرة مرتبطة واحدة؟,كم تذكرة يجب أن تعود ليتغيّر اختيارك؟,https://a-samadi.com/ar/studies/ai-cost-per-resolution/#decision,shared
+ar,أي خطة دعم بالذكاء الاصطناعي تحلّ كل التذاكر بتكلفة أقل؟,كم تذكرة يجب أن تعود ليتغيّر اختيارك؟,https://a-samadi.com/ar/studies/ai-cost-per-resolution/#finish,single
+ar,ماذا لو بقيت حلول قيد المتابعة في كلتا الخطتين؟,كم تذكرة يجب أن تعود ليتغيّر اختيارك؟,https://a-samadi.com/ar/studies/ai-cost-per-resolution/#pending,single
+ar,هل يعطي المتوسط نفسه نتيجتين مختلفتين؟,المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟,https://a-samadi.com/ar/studies/ai-document-accuracy/#results,single
+ar,ماذا لو قرّب التقرير كل درجة؟,المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟,https://a-samadi.com/ar/studies/ai-document-accuracy/#decision,single
+ar,هل يمكن أن تطابق بيانات JSON المخطط وتحمل قيمًا خاطئة؟,المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟,https://a-samadi.com/ar/studies/ai-document-accuracy/#schema,single
+ar,متى ننتقل إلى النظام الاحتياطي؟,المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟,https://a-samadi.com/ar/studies/ai-document-accuracy/#fallback,single
+ar,هل يمكن أن تتّفق ثلاثة أنظمة للذكاء الاصطناعي على قيمة تخالف مرجع المستند؟,المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟,https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement,single
+ar,ماذا أطلب من المورّد؟,المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟,https://a-samadi.com/ar/studies/ai-document-accuracy/#next,single
+ar,كيف تتحقق من النتيجة؟,المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟,https://a-samadi.com/ar/studies/ai-document-accuracy/#method,single
+ar,ما التعليمات التي بقيت بعد التسليم؟,هل وصلت التعليمات إلى المساعد؟,https://a-samadi.com/ar/studies/ai-instruction-test/#coverage,single
+ar,هل يمكن أن يكافئ التقييم التخمين؟,هل وصلت التعليمات إلى المساعد؟,https://a-samadi.com/ar/studies/ai-instruction-test/#scoring,single
+ar,كيف تقارن بين حلّين؟,هل وصلت التعليمات إلى المساعد؟,https://a-samadi.com/ar/studies/ai-instruction-test/#method,single
+ar,هل يستطيع المورّد تحقيق ثماني إجابات صحيحة بحفظ المعرّفات؟,هل وصلت التعليمات إلى المساعد؟,https://a-samadi.com/ar/studies/ai-instruction-test/#case-ids,single
+ar,ما علاقة الفنجان المشروخ بالصرّاف الآلي؟,تحسّن البحث. أيّ سؤال فقد إجابته؟,https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question,single
+ar,ماذا لو قبل المراجع إجابة بديلة؟,تحسّن البحث. أيّ سؤال فقد إجابته؟,https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results,shared
+ar,ما النتيجة التي تستحق المراجعة أولًا؟,تحسّن البحث. أيّ سؤال فقد إجابته؟,https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results,shared
+ar,أي نتيجة بحث تفحص أولًا؟,تحسّن البحث. أيّ سؤال فقد إجابته؟,https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order,single
+ar,كم نتيجة بحث نطلب من المورّد تصديرها؟,تحسّن البحث. أيّ سؤال فقد إجابته؟,https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#export,single
+ar,كم سؤالًا قد يفقد إجابته رغم ارتفاع درجة البحث؟,تحسّن البحث. أيّ سؤال فقد إجابته؟,https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#score-changes,single
+ar,هل يمكن أن ينجح التعديل في الاختبار ويبقى الخطأ القديم؟,تحسّن البحث. أيّ سؤال فقد إجابته؟,https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#repair,single
+ar,كيف أحصيت الإجابات؟,تحسّن البحث. أيّ سؤال فقد إجابته؟,https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#method,single
+ar,كم إعلانًا صحيحًا خرج من القائمة؟,هل يختفي الإعلان بتغيير شكل الأرقام؟,https://a-samadi.com/ar/studies/ai-property-id-search/#example,single
+ar,عندما يعود المجموع، ما الإعلانات التي تظلّ غائبة؟,هل يختفي الإعلان بتغيير شكل الأرقام؟,https://a-samadi.com/ar/studies/ai-property-id-search/#comparison,single
+ar,كم فحصًا لزم للعثور على ٥٥٤ إعلانًا؟,هل يختفي الإعلان بتغيير شكل الأرقام؟,https://a-samadi.com/ar/studies/ai-property-id-search/#workload,single
+ar,كم نتيجة بحث نفحص قبل الرجوع إلى ملف العقار؟,هل يختفي الإعلان بتغيير شكل الأرقام؟,https://a-samadi.com/ar/studies/ai-property-id-search/#lookup,single
+ar,هل يكشف عدد ملفات المراجعة أخطاء مطابقة العقارات؟,هل يختفي الإعلان بتغيير شكل الأرقام؟,https://a-samadi.com/ar/studies/ai-property-id-search/#false-matches,single
+ar,هل يصل السجل الصحيح إلى المراجع؟,هل يختفي الإعلان بتغيير شكل الأرقام؟,https://a-samadi.com/ar/studies/ai-property-id-search/#review,single
+ar,هل يمكن أن تكون صور الإعلان صحيحة وصورة الغلاف خاطئة؟,هل يختفي الإعلان بتغيير شكل الأرقام؟,https://a-samadi.com/ar/studies/ai-property-id-search/#covers,single
+ar,كيف اختبرت البحث؟,هل يختفي الإعلان بتغيير شكل الأرقام؟,https://a-samadi.com/ar/studies/ai-property-id-search/#method,single
+ar,كيف يقارن القطاع بالمعدّل الأوروبي؟,ما نسبة شركات العقارات التي تستخدم الذكاء الاصطناعي في التسويق أو المبيعات؟,https://a-samadi.com/ar/studies/ai-real-estate-eu/#example,single
+ar,هل يمكن أن يعكس ضرب نسبتين نتيجة المقارنة؟,ما نسبة شركات العقارات التي تستخدم الذكاء الاصطناعي في التسويق أو المبيعات؟,https://a-samadi.com/ar/studies/ai-real-estate-eu/#rates,single
+ar,هل تنشر هذا الإعلان؟,ما نسبة شركات العقارات التي تستخدم الذكاء الاصطناعي في التسويق أو المبيعات؟,https://a-samadi.com/ar/studies/ai-real-estate-eu/#review,single
+ar,أيّ سجل يسمح بذكر الإطلالة البحرية في الإعلان؟,ما نسبة شركات العقارات التي تستخدم الذكاء الاصطناعي في التسويق أو المبيعات؟,https://a-samadi.com/ar/studies/ai-real-estate-eu/#compare-files,single
+ar,أي مقارنة تطلبها من المورّد؟,هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟,https://a-samadi.com/ar/studies/ai-repeat-purchase/#results,single
+ar,ماذا لو استطعت مراجعة ٥٠ حالة فقط؟,هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟,https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity,single
+ar,من أين جاءت الحالات الست الإضافية؟,هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟,https://a-samadi.com/ar/studies/ai-repeat-purchase/#next,single
+ar,كيف أجرينا الاختبار؟,هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟,https://a-samadi.com/ar/studies/ai-repeat-purchase/#method,single
+ar,ما العمل الذي أغنت عنه المحاولة الثانية؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#results,single
+ar,لماذا يحسم المخطط الثالث النتيجة؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#decision,single
+ar,كم تبلغ تكلفة كل نتيجة مقبولة بعد إعادة المحاولة والمراجعة البشرية؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#review,single
+ar,أي طلبات فاشلة تستحق أن يعيد وكيل الذكاء الاصطناعي المحاولة فيها؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#routing,single
+ar,كم حالة من أصل عشر حالات ناجحة يجب أن أراجع؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#verified,single
+ar,هل يمكن أن يصحّ المجموع وتُنسب المحاولة إلى الطلب الخطأ؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#order,single
+ar,كم يمكن أن يوفّر فريقك؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#next,single
+ar,كيف تتحقق من النتيجة؟,متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟,https://a-samadi.com/ar/studies/ai-retry-cost/#method,single
+ar,أين ذهبت الدقائق الـ٥٢٠؟,إذا وفّر الذكاء الاصطناعي ٢٦ دقيقة يوميًا، فهل ستدفع أقل؟,https://a-samadi.com/ar/studies/ai-time-savings/#results,single
+ar,كم نصف ساعة يلزم حذفه لتغطية الاشتراك؟,إذا وفّر الذكاء الاصطناعي ٢٦ دقيقة يوميًا، فهل ستدفع أقل؟,https://a-samadi.com/ar/studies/ai-time-savings/#recovery,shared
+ar,ماذا لو قرّب المورّد الوقت مرة واحدة في نهاية الشهر؟,إذا وفّر الذكاء الاصطناعي ٢٦ دقيقة يوميًا، فهل ستدفع أقل؟,https://a-samadi.com/ar/studies/ai-time-savings/#recovery,shared
+ar,هل تكفي ساعتان للمراجعة؟,إذا وفّر الذكاء الاصطناعي ٢٦ دقيقة يوميًا، فهل ستدفع أقل؟,https://a-samadi.com/ar/studies/ai-time-savings/#review-time,single
+ar,كم تستغرق مراجعة المحاولات الراسبة وأخطاء الأدوات؟,إذا وفّر الذكاء الاصطناعي ٢٦ دقيقة يوميًا، فهل ستدفع أقل؟,https://a-samadi.com/ar/studies/ai-time-savings/#tool-errors,single
+ar,ماذا يخبرنا المتوسط؟,إذا وفّر الذكاء الاصطناعي ٢٦ دقيقة يوميًا، فهل ستدفع أقل؟,https://a-samadi.com/ar/studies/ai-time-savings/#method,single
+ar,كيف يقارن القطاع بالمعدّل الأوروبي؟,ما نسبة شركات النقل والتخزين التي تستخدم الذكاء الاصطناعي للخدمات اللوجستية؟,https://a-samadi.com/ar/studies/ai-transport-storage-eu/#example,single
+ar,هل يفسّر التقريب الفرق في نسب استخدام الذكاء الاصطناعي للخدمات اللوجستية؟,ما نسبة شركات النقل والتخزين التي تستخدم الذكاء الاصطناعي للخدمات اللوجستية؟,https://a-samadi.com/ar/studies/ai-transport-storage-eu/#rates,single
+ar,هل خرجت المنصات الأربع والعشرون كلّها من المستودع؟,ما نسبة شركات النقل والتخزين التي تستخدم الذكاء الاصطناعي للخدمات اللوجستية؟,https://a-samadi.com/ar/studies/ai-transport-storage-eu/#review,single
+ar,هل تكفي ٢٤ عملية مسح لإثبات تحميل كل المنصات؟,ما نسبة شركات النقل والتخزين التي تستخدم الذكاء الاصطناعي للخدمات اللوجستية؟,https://a-samadi.com/ar/studies/ai-transport-storage-eu/#compare-files,single
+ar,كم مرة يقع الخطأ ضمن الملفين المختارين؟,تعادل نظامان. أي ملفين تراجع؟,https://a-samadi.com/ar/studies/ai-vendor-scorecard/#results,shared
+ar,ماذا تطلب قبل الشراء؟,تعادل نظامان. أي ملفين تراجع؟,https://a-samadi.com/ar/studies/ai-vendor-scorecard/#results,shared
+ar,هل يمكن أن يفوز مورّد إذا نجح كل منهما في خمسة طلبات من ستة؟,تعادل نظامان. أي ملفين تراجع؟,https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results,single
+ar,أي نتيجة غائبة أطلب أولا؟,تعادل نظامان. أي ملفين تراجع؟,https://a-samadi.com/ar/studies/ai-vendor-scorecard/#ask-first,single
+ar,هل يمكن أن يختلف نموذجان في التصنيف ويخطئا معًا؟,تعادل نظامان. أي ملفين تراجع؟,https://a-samadi.com/ar/studies/ai-vendor-scorecard/#model-disagreement,single
+ar,هل ينجح الذكاء الاصطناعي في ٧٥٪ من الاختبارات ويخطئ في كل مهمة مرة على الأقل؟,تعادل نظامان. أي ملفين تراجع؟,https://a-samadi.com/ar/studies/ai-vendor-scorecard/#repeated-runs,single
+ar,هل يمكن أن ينجح مساعد خدمة العملاء بالذكاء الاصطناعي ثلاث مرات ويخفق في الرابعة؟,تعادل نظامان. أي ملفين تراجع؟,https://a-samadi.com/ar/studies/ai-vendor-scorecard/#fourth-check,single
+ar,كم دقيقة إضافية يمكن أن تستغرق المراجعة؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#cost,single
+ar,هل يعلّق المساعد قرار الدفع؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#documents,shared
+ar,هل نبّهت الإجابة إلى التعارض؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#documents,shared
+ar,هل ننشر نسبة تسليم تبلغ ٨٠٪؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#dashboard,single
+ar,هل وصل التعديل إلى المساعد؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#documents,shared
+ar,كيف يمكن أن ينقص اختبار للذكاء الاصطناعي رغم وجود ٥٤٠ صفاً؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#trial-coverage,single
+ar,ماذا قد تخفي الدرجة الأعلى؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#evaluate,shared
+ar,هل يمكن أن ينجح مساعد الدعم مرتين ثم يخفق؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#retest,single
+ar,أيّ الأسئلة خسر إجابته الصحيحة بعد تحديث البحث؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#search-test,single
+ar,هل يمكن أن تصحّ الإجابات الأربع بالمصادفة؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#photo-test,single
+ar,ماذا لو لم يصل الإعلان الصحيح إلى المراجع؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#listing-search,single
+ar,هل استندت الإجابتان إلى الصفحة نفسها؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#evaluate,shared
+ar,ماذا يستفيد المشتري من أرقام انتشار التقنية؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#adoption,single
+ar,كيف تشير إلى المصادر وتعيد الحساب؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#cite,shared
+ar,كيف أستشهد بنتيجة؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#cite,shared
+ar,أيّ نسخة حفظت؟,دليل شراء الذكاء الاصطناعي للشركات,https://a-samadi.com/ar/studies/business-ai/#file-version,single
+ar,ما الافتراضات التي تغيّر الإجابة؟,الإيجار مقابل التملّك: ماذا تُظهر سيناريوهات الميزانية؟,https://a-samadi.com/ar/studies/rent-own-2026/#assumption-title,single
+ar,ماذا يحدث مع افتراضات مختلفة للإيجار؟,الإيجار مقابل التملّك: ماذا تُظهر سيناريوهات الميزانية؟,https://a-samadi.com/ar/studies/rent-own-2026/#chart-title,single
+ar,ماذا يشمل هذا الحساب؟,الإيجار مقابل التملّك: ماذا تُظهر سيناريوهات الميزانية؟,https://a-samadi.com/ar/studies/rent-own-2026/,page
+ar,لماذا نعرض نطاقًا؟,الإيجار مقابل التملّك: ماذا تُظهر سيناريوهات الميزانية؟,https://a-samadi.com/ar/studies/rent-own-2026/,page
+ar,ما الذي يبقى خارج الميزانية؟,الإيجار مقابل التملّك: ماذا تُظهر سيناريوهات الميزانية؟,https://a-samadi.com/ar/studies/rent-own-2026/,page
+ar,من يستطيع مراجعة الطلب التالي؟,كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟,https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases,single
+ar,لماذا تبقى حصة مراجعة بلا استخدام؟,كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟,https://a-samadi.com/ar/tools/ai-agent-review-budget/#example,single
+ar,ماذا يتغير عند إدراج التجارب غير الناجحة؟,كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟,https://a-samadi.com/ar/tools/ai-agent-review-budget/#research,single
+ar,هل تكفي سعة ١٨٠ مراجعة إذا كان أعلى عدد مسجّل ١٧٩ طلبًا؟,كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟,https://a-samadi.com/ar/tools/ai-agent-review-budget/#stress-title,single
+ar,كيف أحوّل عدد المراجعات إلى وقت؟,كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟,https://a-samadi.com/ar/tools/ai-agent-review-budget/#decision,single
+ar,ما الحد المناسب لرسم الاشتراك الشهري؟,حاسبة اشتراك واجهة الذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-api-cost-calculator/#cases,single
+ar,كم أدفع لترحيل رصيد اشتراك الذكاء الاصطناعي إلى الشهر التالي؟,حاسبة اشتراك واجهة الذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-api-cost-calculator/#carry-title,single
+ar,كيف أتحقق من عرض السعر؟,حاسبة اشتراك واجهة الذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-api-cost-calculator/#method,single
+ar,ماذا يتغير عند استبعاد حالة كاملة؟,ماذا يغفل اختبار الذكاء الاصطناعي بمستندين؟,https://a-samadi.com/ar/tools/ai-document-sample/#compare,single
+ar,لماذا نحتاج إلى الفاتورة في الاختبار؟,ماذا يغفل اختبار الذكاء الاصطناعي بمستندين؟,https://a-samadi.com/ar/tools/ai-document-sample/#chairs,single
+ar,هل رأى النموذج الفاتورة النهائية؟,ماذا يغفل اختبار الذكاء الاصطناعي بمستندين؟,https://a-samadi.com/ar/tools/ai-document-sample/#sources,single
+ar,ماذا يحدث إذا طلبنا التنبيه صراحةً؟,ماذا يغفل اختبار الذكاء الاصطناعي بمستندين؟,https://a-samadi.com/ar/tools/ai-document-sample/#requests,single
+ar,هل يفهم المشتري من ذكر المبلغين أن عليه الانتظار؟,ماذا يغفل اختبار الذكاء الاصطناعي بمستندين؟,https://a-samadi.com/ar/tools/ai-document-sample/#amounts,single
+ar,كيف تعيد حساب النتائج؟,ماذا يغفل اختبار الذكاء الاصطناعي بمستندين؟,https://a-samadi.com/ar/tools/ai-document-sample/#method,single
+ar,ماذا كرّر ملخص الوكيل؟,هل حسبت تكلفة الذكاء الاصطناعي مرتين؟,https://a-samadi.com/ar/tools/ai-duplicate-charges/#record,single
+ar,أي بندين تفحص أولًا؟,هل حسبت تكلفة الذكاء الاصطناعي مرتين؟,https://a-samadi.com/ar/tools/ai-duplicate-charges/#checks,single
+ar,متى يمكنك اتخاذ القرار؟,هل حسبت تكلفة الذكاء الاصطناعي مرتين؟,https://a-samadi.com/ar/tools/ai-duplicate-charges/#method,single
+ar,ماذا ينبغي أن يقول المساعد؟,هل يعِد مساعد المبيعات عميلين بالمخزون نفسه؟,https://a-samadi.com/ar/tools/ai-inventory-check/#rule,single
+ar,متى يتعارض فحصان صحيحان للمخزون؟,هل يعِد مساعد المبيعات عميلين بالمخزون نفسه؟,https://a-samadi.com/ar/tools/ai-inventory-check/#levels,single
+ar,كيف يقيّم المشتري الإجابات؟,هل يعِد مساعد المبيعات عميلين بالمخزون نفسه؟,https://a-samadi.com/ar/tools/ai-inventory-check/#score,single
+ar,هل لكل حالة نتيجة؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#orders-title,single
+ar,كم ملفا اجتاز الاختبار؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#files-title,single
+ar,أي الإجابات اختفت؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#search-title,single
+ar,هل دام الإصلاح؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#fixes-title,single
+ar,أي عمل وفّرته إعادة المحاولة؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#retries-title,single
+ar,هل يمكن لتذكرة مكررة واحدة أن تلغي التوفير؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#distinct-question,single
+ar,هل تنخفض الفاتورة؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#invoice-title,single
+ar,هل يتفوّق النموذج ضمن قدرتنا على المراجعة؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#capacity-title,single
+ar,كيف تكفي السعة لمراجعة ١٩٠ طلبًا ويبقى ٨ من أصل ١٨٤ في الانتظار؟,قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء,https://a-samadi.com/ar/tools/ai-pilot-checklist/#team-question,single
+ar,أين ذهبت الدقائق الزائدة؟,حاسبة وقت مراجعة طلبات الذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-review-capacity/#example,single
+ar,كيف أحسب وقت المراجعة وتكلفتها؟,حاسبة وقت مراجعة طلبات الذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-review-capacity/#method,single
+ar,ما الذي كشفه ٤٢ اختبارًا إضافيًا؟,حاسبة إعادة اختبار مساعد الدعم بالذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-support-retest/#method,single
+ar,لماذا تعرض الحاسبة أعدادًا مختلفة؟,حاسبة إعادة اختبار مساعد الدعم بالذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-support-retest/,page
+ar,لماذا يبلغ مجموع التجارب التي ظهر فيها خطأ في الصفوف الستة ٢٤٣؟,معدل أخطاء أدوات وكيل الذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-tool-error-rate/#examples,single
+ar,كيف أحسب معدل أخطاء الأداة؟,معدل أخطاء أدوات وكيل الذكاء الاصطناعي,https://a-samadi.com/ar/tools/ai-tool-error-rate/#method,single
+ar,أي فئة سجلت أكبر زيادة؟,استخدام الذكاء الاصطناعي حسب حجم الشركة,https://a-samadi.com/ar/tools/ai-use-by-firm-size/,page
+ar,ما الرقم المناسب لشركة في إسبانيا يعمل فيها ٨٠ شخصا؟,استخدام الذكاء الاصطناعي حسب حجم الشركة,https://a-samadi.com/ar/tools/ai-use-by-firm-size/#spain,single
+ar,أي الشركات تصدرت استخدام الذكاء الاصطناعي في إسبانيا؟,استخدام الذكاء الاصطناعي حسب حجم الشركة,https://a-samadi.com/ar/tools/ai-use-by-firm-size/#growth,single
+ar,هل تستخدم معظم الشركات المماثلة لشركتك في الحجم الذكاء الاصطناعي؟,استخدام الذكاء الاصطناعي حسب حجم الشركة,https://a-samadi.com/ar/tools/ai-use-by-firm-size/#peers,single
+ar,كيف تتحقق من الأرقام؟,استخدام الذكاء الاصطناعي حسب حجم الشركة,https://a-samadi.com/ar/tools/ai-use-by-firm-size/#method,single
+ar,ما وظيفة كل ملف؟,استخدام الذكاء الاصطناعي حسب حجم الشركة,https://a-samadi.com/ar/tools/ai-use-by-firm-size/#files,single
+ar,لماذا يتبدل ترتيب ألمانيا ورومانيا؟,استخدام تقنيات الذكاء الاصطناعي في أوروبا,https://a-samadi.com/ar/tools/ai-use-by-technology/#comparison,single
+ar,ما التقنيات التي استخدمتها شركات الاتحاد الأوروبي؟,استخدام تقنيات الذكاء الاصطناعي في أوروبا,https://a-samadi.com/ar/tools/ai-use-by-technology/#technology,single
+ar,أين تستخدم أغلبية الشركات التي تعتمد الذكاء الاصطناعي ثلاث تقنيات على الأقل؟,استخدام تقنيات الذكاء الاصطناعي في أوروبا,https://a-samadi.com/ar/tools/ai-use-by-technology/#countries,single
+ar,كيف تتحقق من ادعاء المورّد؟,استخدام تقنيات الذكاء الاصطناعي في أوروبا,https://a-samadi.com/ar/tools/ai-use-by-technology/#buyer,single
+ar,ما نسبة تأكيدات الحجز الخاطئة؟,دليل بيانات الذكاء الاصطناعي في الأعمال,https://a-samadi.com/ar/tools/business-ai-data/#rates,single
+ar,أين أجد وقت المراجعة البشرية؟,دليل بيانات الذكاء الاصطناعي في الأعمال,https://a-samadi.com/ar/tools/business-ai-data/#review-time,single
+ar,أيّ نموذج تختار لتصنيف ١٬٢٠٠ طلب؟,مقارنة نموذجين للذكاء الاصطناعي في الدعم,https://a-samadi.com/ar/tools/compare-ai-models/#cases,single
+ar,كيف يتفوق نموذج أجاب عن أسئلة أقل بشكل صحيح؟,مقارنة نموذجين للذكاء الاصطناعي في الدعم,https://a-samadi.com/ar/tools/compare-ai-models/#example,single
+ar,إلى أي حد يغيّر توزّع الطلبات ترتيب النموذجين؟,مقارنة نموذجين للذكاء الاصطناعي في الدعم,https://a-samadi.com/ar/tools/compare-ai-models/#research,single
+ar,ما الذي يستحق المراجعة قبل تغيير النموذج؟,مقارنة نموذجين للذكاء الاصطناعي في الدعم,https://a-samadi.com/ar/tools/compare-ai-models/#decision,single
+ar,لماذا كلّف العرض الأرخص خمسة دولارات إضافية؟,حاسبة تكلفة وكيل الذكاء الاصطناعي,https://a-samadi.com/ar/tools/compare-ai-offers/#method,shared
+ar,كيف تحسب تكلفة كل نتيجة مقبولة؟,حاسبة تكلفة وكيل الذكاء الاصطناعي,https://a-samadi.com/ar/tools/compare-ai-offers/#method,shared
+ar,ما الذي يُحسب محاولة؟,حاسبة تكلفة وكيل الذكاء الاصطناعي,https://a-samadi.com/ar/tools/compare-ai-offers/#method,shared
+ar,هل يكفي فحص ٢٠ ملفًا من أصل ٢٥؟,كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟,https://a-samadi.com/ar/tools/compare-review-queues/#cases,single
+ar,ماذا لو تعذّر تغيير أول ٢٩ ملفًا؟,كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟,https://a-samadi.com/ar/tools/compare-review-queues/#next-reviews,single
+ar,متى يستطيع فريق الدعم التوقف مبكرًا؟,كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟,https://a-samadi.com/ar/tools/compare-review-queues/#research,single
+ar,ما الذي يجب تثبيته؟,كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟,https://a-samadi.com/ar/tools/compare-review-queues/#decision,single
+ar,أيّ تعديل يحافظ على كل الإجابات السابقة؟,حاسبة MRR وRecall لنتائج البحث,https://a-samadi.com/ar/tools/mrr-calculator/#choice,single
+ar,أيّ تعديل توافق عليه؟,حاسبة MRR وRecall لنتائج البحث,https://a-samadi.com/ar/tools/mrr-calculator/#check,single
+ar,هل يرتفع المقياسان ويختفي جواب صحيح؟,حاسبة MRR وRecall لنتائج البحث,https://a-samadi.com/ar/tools/mrr-calculator/#example-results,single
+ar,كيف نحسب MRR وRecall؟,حاسبة MRR وRecall لنتائج البحث,https://a-samadi.com/ar/tools/mrr-calculator/#method,single
+ar,ماذا أضافت النتيجتان الرابعة والخامسة؟,ماذا يغفل معدل نجاح البحث في أنظمة RAG؟,https://a-samadi.com/ar/tools/rag-hit-rate/#compare,single
+ar,لماذا كان عرض السعر الموقّع مهمًا؟,ماذا يغفل معدل نجاح البحث في أنظمة RAG؟,https://a-samadi.com/ar/tools/rag-hit-rate/#deposit,single
+ar,متى نعدّ الملف مكتملًا؟,ماذا يغفل معدل نجاح البحث في أنظمة RAG؟,https://a-samadi.com/ar/tools/rag-hit-rate/#method,single

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Find a question · Ahmadreza Samadi</title>
+<style>
+*{box-sizing:border-box}html{font:17px/1.6 system-ui,Tahoma,Arial,sans-serif;background:#f2f9fa;color:#122f38}
+body{margin:0}main{max-width:56rem;margin:auto;padding:1.55rem clamp(.85rem,3vw,2.1rem) 4rem}header,.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.45rem}
+header{border-top:4px solid #006957;padding-top:.85rem}header a{font-weight:750;font-size:1.06rem}
+a{color:#005a61;text-underline-offset:.2em;overflow-wrap:anywhere}h1{font-size:clamp(1.7rem,5vw,2.55rem);line-height:1.27;margin:1.15rem 0 .45rem}
+p{margin:.5rem 0 1rem}input,button,select{font:inherit;border:1px solid #648488;background:white;color:#12383a;padding:.52rem .7rem;border-radius:.55rem;max-width:100%;min-height:44px}
+select,button{cursor:pointer}button{background:#005e55;color:white;border-color:#005e55;font-weight:650}button:hover{background:#003e3a}label{font-weight:700;display:block;margin-bottom:.3rem}
+.row input{min-width:0;flex:1 1 11rem}.filters{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem;margin-block:.6rem 1rem}.filters label{margin:0}small,footer,li p{font-size:.92em;color:#435f66}
+:focus-visible{outline:3px solid #aa4200;outline-offset:3px}
+#results{list-style:none;padding:0;display:grid;gap:.75rem}
+li{background:white;border:1px solid #cee2e4;padding:.9rem 1.1rem;border-radius:.8rem}li a{font-weight:720;font-size:1.08rem;line-height:1.55}li p{margin:.34rem 0}li small{font-weight:650;color:#27555a}li[data-scope=page] small{color:#884300}
+footer{padding-top:1rem;margin-top:1.4rem;border-top:1px solid #b5cfd0}#status{font-weight:700}
+html[dir=rtl]{line-height:1.95}html[dir=rtl] h1{line-height:1.6}
+@media print{.controls,select,button{display:none}li{break-inside:avoid}li a::after{content:" " attr(href);display:block;direction:ltr;font-size:.75em;font-weight:400}}
+</style>
+</head>
+<body>
+<main>
+<header><a id="by" href="https://a-samadi.com/about.html">Ahmadreza Samadi</a>
+<select id="lang" aria-label="Language · زبان · اللغة"><option value="en" lang="en">English</option><option value="fa" lang="fa">فارسی</option><option value="ar" lang="ar">العربية</option></select></header>
+<h1 id="title">Find a question</h1>
+<p id="intro"></p>
+<noscript>Enable JavaScript locally or open questions.csv. می‌توانید فایل CSV را باز کنید. يمكنك فتح ملف CSV.</noscript>
+<div class="controls">
+<label for="query" id="label">Search</label>
+<div class="row"><input type="search" id="query" maxlength="160" autocomplete="off" spellcheck="false" dir="auto"><button type="button" id="reset">Reset</button></div>
+<div class="filters"><label for="filter" id="type">Link</label><select id="filter"><option value="any">All</option><option value="single">Section</option><option value="shared">Shared</option><option value="page">Page</option></select></div>
+</div>
+<p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+<ul id="results"></ul>
+<button id="more" type="button" hidden>More</button>
+<footer id="foot"></footer>
+</main>
+<script type="application/json" id="data">DATA_HERE</script>
+<script>
+'use strict'
+const get=id=>document.getElementById(id)
+const labels={
+en:{title:'Find a question',by:'Ahmadreza Samadi',bio:'',intro:'Search the headings of my studies and tools. Try “same”, “cost” or “25”. Searching works offline. Opening a source takes you to a-samadi.com.',label:'Words in a question or page title',reset:'Reset',type:'Where the link opens',any:'All links',single:'Section with one indexed question',shared:'Section with several questions',page:'Page only',more:'Show more',hits:'Questions found',empty:'Try fewer words or change the filter.',foot:'30 December 2026 · A count includes translated and repeated headings. Check the original assumptions before citing a result. Prepared with AI assistance.'},
+fa:{title:'پرسشت را پیدا کن',by:'احمدرضا صمدی',bio:'fa/',intro:'در تیترهای مطالعه‌ها و ابزارهایم جست‌وجو کن. مثلاً «هزینه»، «مدل» یا «۲۵» را بنویس. جست‌وجو آفلاین است. برای باز کردن منبع در سایت به اینترنت نیاز داری.',label:'واژه‌ای از پرسش یا عنوان صفحه',reset:'پاک کردن',type:'مقصد پیوند',any:'همهٔ پیوندها',single:'بخش با یک پرسش فهرست‌شده',shared:'بخش با چند پرسش',page:'ابتدای صفحه',more:'نمایش بیشتر',hits:'تعداد پرسش‌های پیدا شده',empty:'واژه‌های کمتری بنویس یا فیلتر را تغییر بده.',foot:'۳۰ دسامبر ۲۰۲۶ · ترجمه‌ها و تیترهای تکراری هم شمرده شده‌اند. پیش از استناد، فرض‌ها و محدودیت‌های نتیجه را در متن منبع بخوان. تهیه‌شده با کمک هوش مصنوعی.'},
+ar:{title:'ابحث عن سؤالك',by:'أحمدرضا صمدي',bio:'ar/',intro:'ابحث في عناوين دراساتي وأدواتي. جرّب «تكلفة» أو «نموذج» أو «٢٥». يعمل البحث دون اتصال. يتطلّب فتح المصدر على الموقع اتصالًا بالإنترنت.',label:'كلمة من السؤال أو عنوان الصفحة',reset:'مسح',type:'وجهة الرابط',any:'جميع الروابط',single:'قسم فيه سؤال واحد مفهرس',shared:'قسم فيه عدة أسئلة',page:'أعلى الصفحة',more:'عرض المزيد',hits:'عدد الأسئلة المطابقة',empty:'جرّب كلمات أقل أو غيّر عامل التصفية.',foot:'٣٠ ديسمبر ٢٠٢٦ · يشمل العدّ العناوين المترجمة والمكررة. تحقّق من الافتراضات والقيود في المصدر قبل الاستشهاد بالنتيجة. أُعدّ بمساعدة الذكاء الاصطناعي.'}}
+function normalize(value){
+ return value.normalize('NFKC').toLowerCase().replace(/[\u0640\u064b-\u065f\u0670\u200c-\u200f]/g,'').replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[أإآ]/g,'ا').replace(/[٠-٩۰-۹]/g,n=>String(n.charCodeAt(0)%16)).replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+}
+const index=JSON.parse(get('data').textContent).map(r=>({...r,terms:normalize(r.question+' '+r.title)}))
+let hits=[],shown=0
+function append(focus){
+ const start=shown
+ const lang=get('lang').value,txt=labels[lang]
+ const results=get('results')
+ for(const r of hits.slice(start,start+12)){
+  const item=document.createElement('li'),a=document.createElement('a'),caption=document.createElement('p'),note=document.createElement('small')
+  a.href=r.url
+  a.textContent=r.question
+  a.rel='noreferrer'
+  a.setAttribute('aria-describedby','source-'+shown)
+  caption.id='source-'+shown
+  caption.textContent=r.title
+  note.textContent=txt[r.scope]
+  item.dataset.scope=r.scope
+  item.append(a,caption,note)
+  results.append(item)
+  shown++
+ }
+ get('more').hidden=shown>=hits.length
+ if(focus && shown>start)results.children[start].firstElementChild.focus()
+}
+function render(){
+ const lang=get('lang').value,txt=labels[lang],scope=get('filter').value
+ const words=normalize(get('query').value).split(' ').filter(Boolean)
+ hits=index.filter(r=>r.language===lang&&(scope==='any'||r.scope===scope)&&words.every(part=>r.terms.includes(part)))
+ get('results').replaceChildren()
+ shown=0
+ get('status').textContent=txt.hits+' · '+hits.length.toLocaleString(lang)+(hits.length?'':' · '+txt.empty)
+ append(false)
+}
+function reset(){
+ get('query').value=''
+ get('filter').value='any'
+ render()
+}
+function language(){
+ const lang=get('lang').value,txt=labels[lang]
+ document.documentElement.lang=lang
+ document.documentElement.dir=lang==='en'?'ltr':'rtl'
+ for(const k of ['title','by','intro','label','reset','type','more','foot'])get(k).textContent=txt[k]
+ document.title=txt.title+' · '+txt.by
+ get('by').href='https://a-samadi.com/'+txt.bio+'about.html'
+ for(const o of get('filter').options)o.textContent=txt[o.value]
+ reset()
+}
+get('lang').addEventListener('change',language)
+get('query').addEventListener('input',render)
+get('filter').addEventListener('change',render)
+get('more').addEventListener('click',()=>append(true))
+get('reset').addEventListener('click',()=>{reset();get('query').focus()})
+if(['en','fa','ar'].includes(navigator.language.slice(0,2)))get('lang').value=navigator.language.slice(0,2)
+language()
+</script>
+</body></html>
