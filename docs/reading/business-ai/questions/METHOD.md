@@ -29,6 +29,14 @@ I used the nearest ID on the heading or an enclosing element below the main or a
 
 Use the source page when citing an answer. The CSV records where a heading appeared. It does not evaluate the evidence behind the answer.
 
+## Two ways to open a source in version 1.1
+
+The CSV keeps the original addresses for citations. The reader offers a second way to reach 41 headings without a section and 49 in shared sections. Each of these 90 questions occurred once in its page body in the checked snapshot. The main link adds a [text fragment](https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment/Text_fragments) containing the published heading to the original address. The search words you typed stay in the reader.
+
+Opening a source launches a new tab. A compatible browser can scroll to that text and highlight it. The plain link keeps the page or section address. Use it with Find on the page if your browser ignores the request or the text has changed. Only the 90 ambiguous links get this option. Some of the other headings also appear in navigation on the same page, making an exact phrase a poor substitute for a section ID.
+
+The package checks the encoded text, unique match in the saved page, fallback destination and link markup. These checks do not confirm scrolling in any specific browser.
+
 ## Rebuild or check the reader
 
 Extract the ZIP for direct use. Open Find.html in a browser and select your language. A search checks whether all entered words occur in the heading or title within that language, allowing partial matches. It ignores case and common Arabic diacritics, treats Arabic and Persian letter variants alike, and matches all three digit sets. Changing languages clears the search and filter. There is no automatic translation.

@@ -28,6 +28,13 @@ class FinderTests(unittest.TestCase):
             group = [r for r in self.items if r["language"] == lang]
             self.assertEqual([r["url"].split("#")[-1] for r in group[:3]], ["score-changes", "example", "pairing"])
 
+    def test_highlight_scope(self):
+        chosen = [r for r in self.items if r["scope"] != "single"]
+        self.assertEqual(len(chosen), 90)
+        self.assertEqual(len({(r["url"].split("#")[0], r["question"]) for r in chosen}), 90)
+        self.assertEqual(sum("#" in r["url"] for r in chosen), 49)
+        self.assertTrue(all(":~:" not in r["url"] for r in self.items))
+
     def test_round_trip(self):
         raw = render().split('id="data">', 1)[1].split("</script>", 1)[0]
         self.assertEqual(json.loads(raw), self.items)
