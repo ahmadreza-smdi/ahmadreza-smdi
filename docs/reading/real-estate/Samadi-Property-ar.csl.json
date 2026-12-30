@@ -1,0 +1,71 @@
+[
+  {
+    "id": "Samadi2026AVMAR",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "التقييم الآلي أم المهني: أيهما يناسب قرارك؟",
+    "container-title": "a-samadi.com",
+    "URL": "https://a-samadi.com/ar/writing/avm-vs-appraisal.html",
+    "language": "ar",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Samadi2026EstimatesAR",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "تقييم العقار بالذكاء الاصطناعي: حدود التقدير",
+    "container-title": "a-samadi.com",
+    "URL": "https://a-samadi.com/ar/writing/ai-home-value-estimates.html",
+    "language": "ar",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Samadi2026ReviewAR",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟",
+    "container-title": "a-samadi.com",
+    "URL": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html",
+    "language": "ar",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          3
+        ]
+      ]
+    }
+  }
+]

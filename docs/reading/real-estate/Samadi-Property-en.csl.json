@@ -1,0 +1,71 @@
+[
+  {
+    "id": "Samadi2026AVMEN",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "AVM vs appraisal: which fits your decision?",
+    "container-title": "a-samadi.com",
+    "URL": "https://a-samadi.com/writing/avm-vs-appraisal.html",
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Samadi2026EstimatesEN",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "AI property valuation: what an estimate misses",
+    "container-title": "a-samadi.com",
+    "URL": "https://a-samadi.com/writing/ai-home-value-estimates.html",
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Samadi2026ReviewEN",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "AI in real estate decisions: where AI should stop",
+    "container-title": "a-samadi.com",
+    "URL": "https://a-samadi.com/writing/ai-human-review-real-estate.html",
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          3
+        ]
+      ]
+    }
+  }
+]
