@@ -2,17 +2,21 @@
 
 **I build and test AI for business decisions.**
 
-I’m a technology entrepreneur based in Dubai. As Co-Founder & CTO at [Appraiva](https://a-samadi.com/work/appraiva.html), I connect property images with records and search. As Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html), I lead digital strategy and technology.
+I’m a technology entrepreneur in Dubai, Co-Founder & CTO at [Appraiva](https://a-samadi.com/work/appraiva.html) and Co-Founder & CEO of [Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html).
+
+**Two review rules flagged 15 large errors each. Were they the same 15?** In my [test of 157 historical property sales](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.md), each list held 45 estimates. Only seven large errors appeared on both. Switching rules would drop eight and add eight others.
+
+[Compare two review queues offline](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/review-switch-v1.0.0/Samadi-Review-Switch.html). Keep the decisions fixed and see what missing labels can change.
 
 [Business AI evaluation tools](https://a-samadi.com/tools/)
 
-فارسی · احمدرضا صمدی · [ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/tools/) برای مقایسهٔ هزینه، زمان بازبینی و نرخ خطا
+فارسی · احمدرضا صمدی · [ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/tools/) برای مقایسهٔ هزینه، زمان بازبینی و نرخ خطا · [کدام خطاها از فهرست خارج می‌شوند؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.fa.md)
 
-العربية · أحمدرضا صمدي · [أدوات تقييم الذكاء الاصطناعي في الأعمال](https://a-samadi.com/ar/tools/) لمقارنة تكلفة النتائج ووقت المراجعة ومعدل الأخطاء
+العربية · أحمدرضا صمدي · [أدوات تقييم الذكاء الاصطناعي في الأعمال](https://a-samadi.com/ar/tools/) لمقارنة تكلفة النتائج ووقت المراجعة ومعدل الأخطاء · [أيّ الأخطاء تخرج من القائمة؟](https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.ar.md)
 
-- **Comparing AI agents?** In my fictional pilot, one agent delivers 75 accepted results at 24 cents each. The other delivers 76 at 30 cents each. [Which agent costs less when people finish the rest?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/switch/README.md) Try the [offline AI agent cost calculator](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/switch/Samadi-AI-Agent-Cost-1.0.zip) with your own manual costs.
-- **Building an AI assistant?** [Check which files lost a source](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md) when search changed. Then [replay 171 replies in Promptfoo](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) without a model key. A check for both amounts disagreed with the warning grade on 34 replies. [Inspect the fictional replies offline](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html). No independent human review.
-- **Writing about business AI?** [Which business AI result should I cite?](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) Find the source for 21 questions. In a simulated AI agent evaluation, a tool returned an error during an order change in 236 runs. Of those, 131 still passed. [What would you miss by reviewing only failures?](https://a-samadi.com/studies/ai-time-savings/#tool-errors)
+- [Compare AI agents](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/switch/README.md) with the [offline AI agent cost calculator](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/switch/Samadi-AI-Agent-Cost-1.0.zip).
+- [Check missing sources](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md) · [Replay 171 replies in Promptfoo](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) · [Inspect fictional replies](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html)
+- [Sources for 21 business AI questions](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/versions/README.md) · [Why check simulations that passed?](https://a-samadi.com/studies/ai-time-savings/#tool-errors)
 
 ## Did the AI wait for approval?
 
